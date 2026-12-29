@@ -1,0 +1,79 @@
+{
+  "argv": [
+    "scripts/protenix_gate_a.py",
+    "--adaptive",
+    "--device",
+    "cuda",
+    "--seed",
+    "0",
+    "--checkpoint",
+    "/inputs/protenix_base_default_v1.0.0.pt",
+    "--features",
+    "/inputs/gate_a/1vfb.pt",
+    "--output",
+    "/reports/1vfb.json"
+  ],
+  "arm": {
+    "dataset": "1VFB",
+    "model": "protenix_base_default_v1.0.0",
+    "msa_mode": "single",
+    "synthetic": false
+  },
+  "created_utc": "2026-12-29T17:21:53+00:00",
+  "env": {
+    "boltz": null,
+    "cuda_available": true,
+    "gpu_count": 1,
+    "gpu_name": "NVIDIA A100-SXM4-80GB",
+    "gpu_total_gib": 79.2,
+    "hostname": "d95b1051308e",
+    "platform": "Linux-6.8.0-1070-gcp-x86_64-with-glibc2.36",
+    "python": "3.12.16",
+    "torch": "2.7.1+cu126"
+  },
+  "git_commit": null,
+  "git_dirty": false,
+  "inputs": {
+    "checkpoint_sha256": "2b7d5a8b30494514fc47fd2271a16260528cdba170ba09cc112fdecd8f85ec04",
+    "features_sha256": "7a766626c134ff6ac0b294d4a213d5111a69b61ddc5e58af4581306cc0d7de7d"
+  },
+  "notes": null,
+  "output": "/reports/1vfb.json",
+  "params": {
+    "absolute_panel_error_limit": 0.01,
+    "atol": 1e-05,
+    "baseline": "per-channel spatial mean",
+    "cycles": 10,
+    "device": "cuda",
+    "diffusion_steps": 200,
+    "edges": [
+      0.0,
+      0.01,
+      0.05,
+      0.15,
+      0.4,
+      1.0
+    ],
+    "max_quadrature_nodes_per_score": 888,
+    "max_splits": 24,
+    "minimum_span": 1e-06,
+    "model": "protenix_base_default_v1.0.0",
+    "order": 8,
+    "protenix": "1.1.0",
+    "quadrature": "adaptive-gl-v1",
+    "relative_error_limit": 0.05,
+    "relative_l1_limit": 0.05,
+    "rtol": 1e-05,
+    "scores": [
+      "iptm",
+      "gpde",
+      "complex_pde",
+      "pae_interface",
+      "plddt_interface"
+    ],
+    "seed": 0,
+    "synthetic": false,
+    "validation": "bisect every accepted interval once"
+  },
+  "stage": "protenix_gate_a_adaptive"
+}

@@ -21,6 +21,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest", "ruff", "black"]
+binders = ["biopython==1.87", "scikit-learn==1.7.1"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

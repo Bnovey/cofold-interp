@@ -1,5 +1,9 @@
 # Handoff — operational runbook
 
+> **Historical Boltz-2 runbook.** For the current study, start with the
+> [Protenix guide](../docs/PROTENIX.md) and [Stage 0 report](PROTENIX_STAGE0.md).
+> The VM zone and launch commands below are historical.
+
 How to start the VM, run the pipeline, and avoid known traps.
 
 For the research plan and science context, see `logging.md`. For the original

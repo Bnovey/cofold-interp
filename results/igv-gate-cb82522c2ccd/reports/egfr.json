@@ -1,0 +1,213 @@
+{
+  "status": "FAIL",
+  "scores": {
+    "iptm": {
+      "status": "FAIL",
+      "native": 0.22699616849422455,
+      "replay": 0.22699619829654694,
+      "gradient_l2": {
+        "s": null,
+        "z": 0.0010543048147271129
+      },
+      "baseline": 0.8404920697212219,
+      "span": -0.613495871424675,
+      "quadrature": {
+        "5": {
+          "ig_sum": -0.6885602387104812,
+          "relative_error": 0.12235513029857877,
+          "passes": false,
+          "seconds_per_pass": 3.041129981599988,
+          "peak_allocated_bytes": 41804254720
+        },
+        "32": {
+          "ig_sum": -0.63171755677397,
+          "relative_error": 0.029701398490229746,
+          "passes": true,
+          "seconds_per_pass": 3.0428916616250063,
+          "peak_allocated_bytes": 41804254720
+        },
+        "64": {
+          "ig_sum": -0.6129120039932798,
+          "relative_error": 0.0009517055592228948,
+          "passes": true,
+          "seconds_per_pass": 3.0428822692812503,
+          "peak_allocated_bytes": 41804254720
+        }
+      },
+      "reason": "Relative error must be below 5% at both m=5 and m=32"
+    },
+    "gpde": {
+      "status": "FAIL",
+      "native": 3.292320966720581,
+      "replay": 3.292320966720581,
+      "gradient_l2": {
+        "s": null,
+        "z": 0.0014656601522404795
+      },
+      "baseline": 1.7327197790145874,
+      "span": 1.5596011877059937,
+      "quadrature": {
+        "5": {
+          "ig_sum": 5.283494860497822,
+          "relative_error": 2.387721747166195,
+          "passes": false,
+          "seconds_per_pass": 3.0538025106000077,
+          "peak_allocated_bytes": 42066243584
+        },
+        "32": {
+          "ig_sum": 1.6627331301939523,
+          "relative_error": 0.06612712487072075,
+          "passes": false,
+          "seconds_per_pass": 3.0574473624375003,
+          "peak_allocated_bytes": 42066243584
+        },
+        "64": {
+          "ig_sum": 1.5591309302179874,
+          "relative_error": 0.00030152419202624414,
+          "passes": true,
+          "seconds_per_pass": 3.057643186703128,
+          "peak_allocated_bytes": 42066243584
+        }
+      },
+      "reason": "Relative error must be below 5% at both m=5 and m=32"
+    },
+    "complex_pde": {
+      "status": "PASS",
+      "native": 12.013830184936523,
+      "replay": 12.013830184936523,
+      "gradient_l2": {
+        "s": null,
+        "z": 0.0006730660380816323
+      },
+      "baseline": 1.7275195121765137,
+      "span": 10.28631067276001,
+      "quadrature": {
+        "5": {
+          "ig_sum": 10.561371906800325,
+          "relative_error": 0.026740513950130485,
+          "passes": true,
+          "seconds_per_pass": 3.04162266899998,
+          "peak_allocated_bytes": 41804254720
+        },
+        "32": {
+          "ig_sum": 10.289102919320888,
+          "relative_error": 0.0002714526762517693,
+          "passes": true,
+          "seconds_per_pass": 3.0433728111874956,
+          "peak_allocated_bytes": 41804254720
+        },
+        "64": {
+          "ig_sum": 10.286688804916041,
+          "relative_error": 3.676071704044508e-05,
+          "passes": true,
+          "seconds_per_pass": 3.0431056656249993,
+          "peak_allocated_bytes": 41804254720
+        }
+      }
+    },
+    "pae_interface": {
+      "status": "FAIL",
+      "native": 23.802900314331055,
+      "replay": 23.802900314331055,
+      "gradient_l2": {
+        "s": null,
+        "z": 0.00828738677891798
+      },
+      "baseline": 3.223517894744873,
+      "span": 20.57938241958618,
+      "quadrature": {
+        "5": {
+          "ig_sum": 18.47072901763537,
+          "relative_error": 0.10246436744107175,
+          "passes": false,
+          "seconds_per_pass": 3.041349154999989,
+          "peak_allocated_bytes": 41804254720
+        },
+        "32": {
+          "ig_sum": 20.501269392664465,
+          "relative_error": 0.003795693443520121,
+          "passes": true,
+          "seconds_per_pass": 3.0432831698750107,
+          "peak_allocated_bytes": 41804254720
+        },
+        "64": {
+          "ig_sum": 20.589028166853538,
+          "relative_error": 0.0004687092678824082,
+          "passes": true,
+          "seconds_per_pass": 3.043184485546874,
+          "peak_allocated_bytes": 41804254720
+        }
+      },
+      "reason": "Relative error must be below 5% at both m=5 and m=32"
+    },
+    "plddt_interface": {
+      "status": "PASS",
+      "native": 46.973670959472656,
+      "replay": 46.97367477416992,
+      "gradient_l2": {
+        "s": 0.00977574287708439,
+        "z": 0.010056165098615484
+      },
+      "baseline": 79.99433898925781,
+      "span": -33.02066421508789,
+      "quadrature": {
+        "5": {
+          "ig_sum": -33.661901297395566,
+          "relative_error": 0.019419266618346212,
+          "passes": true,
+          "seconds_per_pass": 3.0505070405999506,
+          "peak_allocated_bytes": 41805872128
+        },
+        "32": {
+          "ig_sum": -33.017830161940914,
+          "relative_error": 8.582665474311257e-05,
+          "passes": true,
+          "seconds_per_pass": 3.0519564965624966,
+          "peak_allocated_bytes": 41805872128
+        },
+        "64": {
+          "ig_sum": -33.02051661445173,
+          "relative_error": 4.469947521344202e-06,
+          "passes": true,
+          "seconds_per_pass": 3.0519336425624957,
+          "peak_allocated_bytes": 41805872128
+        }
+      }
+    }
+  },
+  "settings": {
+    "model": "protenix_base_default_v1.0.0",
+    "protenix": "1.1.0",
+    "device": "cuda",
+    "seed": 0,
+    "scores": [
+      "iptm",
+      "gpde",
+      "complex_pde",
+      "pae_interface",
+      "plddt_interface"
+    ],
+    "steps": [
+      5,
+      32,
+      64
+    ],
+    "relative_error_limit": 0.05,
+    "minimum_span": 1e-06,
+    "atol": 1e-05,
+    "rtol": 1e-05,
+    "baseline": "per-channel spatial mean",
+    "quadrature": "Gauss-Legendre",
+    "synthetic": false,
+    "cycles": 10,
+    "diffusion_steps": 200
+  },
+  "arm": {
+    "dataset": "adaptyv_egfr_r2/begonia.sp.13.EGFR_l88_s11832_mpnn1_model2",
+    "msa_mode": "single",
+    "model": "protenix_base_default_v1.0.0",
+    "synthetic": false
+  },
+  "tokens": 709,
+  "atoms": 5535
+}

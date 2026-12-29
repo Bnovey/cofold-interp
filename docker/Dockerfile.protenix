@@ -1,0 +1,31 @@
+# Build from the repository root, independently of the Boltz image and constraints.
+# docker build -f docker/Dockerfile.protenix -t igv-protenix .
+# docker run --rm -v protenix-cache:/cache/protenix igv-protenix
+FROM python:3.12-slim-bookworm
+
+ENV PROTENIX_ROOT_DIR=/cache/protenix \
+    TORCH_HOME=/cache/protenix/torch \
+    LAYERNORM_TYPE=torch \
+    PYTHONPATH=/app/src:/opt/Protenix \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PIP_NO_CACHE_DIR=1
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    git ca-certificates libgomp1 libxrender1 libxext6 && rm -rf /var/lib/apt/lists/*
+
+# Keep the matching configs package on sys.path. Install just the model and
+# test dependencies for pre-featurized inputs, without the training stack.
+RUN git clone -q --depth 1 --branch v1.1.0 https://github.com/bytedance/Protenix.git /opt/Protenix \
+    && test "$(git -C /opt/Protenix rev-parse HEAD)" = d3b4db6a121dd4584edd85e93744239325a2b72e \
+    && rm -rf /opt/Protenix/.git
+RUN python -m pip install --index-url https://download.pytorch.org/whl/cu126 torch==2.7.1+cu126 \
+    && python -m pip install numpy==2.4.1 scipy==1.18.1 optree==0.17.0 \
+        rdkit==2025.9.3 ml_collections==1.1.0 pytest==9.2.0 \
+    && python -m pip check \
+    && python -c "import torch, protenix; from protenix.model.protenix import Protenix; assert torch.__version__ == '2.7.1+cu126' and protenix.__version__ == '1.1.0'"
+
+WORKDIR /app
+COPY src/ src/
+COPY scripts/protenix_gate_a.py scripts/
+COPY tests/test_protenix_*.py tests/
+ENV IGV_TEST_PROTENIX=1
+CMD ["python", "-m", "pytest", "-q", "tests/"]

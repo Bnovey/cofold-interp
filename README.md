@@ -1,4 +1,27 @@
-# ppi_IG — can one gradient replace a mutation scan?
+# cofold-interp — what drives confidence in a predicted protein complex?
+
+**Current work · Protenix, Stage 0, Step 4 · 2026-12-29**
+
+We're testing whether Integrated Gradients (IG) can explain which internal
+features drive confidence in a predicted structure. A high confidence score
+alone cannot tell us whether two proteins will bind in the lab.
+
+All 15 score–complex combinations passed the check that contributions add
+up to the score change. **13 passed all checks.** For ipTM, the individual
+contributions changed too much on EGFR, and one part of the integration
+path had excessive error on 3HFM. Step 5 and sparse autoencoder training
+remain on hold.
+
+- [Start here — model diagram, score glossary and research roadmap](docs/PROTENIX.md)
+- [Numerical methods, results and reproduction](notes/PROTENIX_STAGE0.md#adaptive-gate-a-results)
+- [EGFR experimental benchmark and AF2 baselines](notes/BINDER_BASELINES.md)
+- [Research plan and decision criteria](notes/PIVOT_SAE_IG_PLAN.md)
+
+The earlier Boltz-2 work below explains why we changed direction.
+See the [follow-up experiments](notes/HANDOFF.md) for the later negative
+results. The two models use separate environments.
+
+## Earlier Boltz-2 study — can one gradient replace a mutation scan?
 
 Antibodies bind to targets, and drug designers want to know which mutations at
 the binding interface make that binding stronger or weaker.
@@ -49,7 +72,7 @@ Boltz-2 and is already known to be weak (Spearman ~0.13, below ProteinMPNN's
 0.30). If it is near zero, the third cannot be good no matter how well the
 shortcut works — so the three have to be read together.
 
-## Status
+## Historical Boltz-2 results
 
 **The memory problem is solved.** Getting the gradient requires a backward pass
 through the whole model, which did not fit on an 80 GB GPU at the size we need
@@ -63,7 +86,7 @@ That brings the requirement from 93.7 GB down to a measured **55.2 GB**, and a
 single backward pass at 730 tokens takes 104 seconds. Details and all
 measurements: [docs/MEMSCALE_RESULTS.md](docs/MEMSCALE_RESULTS.md).
 
-**The correctness problem is resolved.** The Integrated Gradients completeness
+**Initial numerical check on one complex.** The Integrated Gradients completeness
 check (attributions must sum to the total score change) failed at m=16
 integration steps. The cause was quadrature resolution, not half precision: fp32
 fails *worse* than bf16 at the same step count (rel err 1.7205 vs 1.1709). At
@@ -88,10 +111,10 @@ off-manifold. Do not oversell this: CI is [-0.002, 0.656], excluding zero by
 two thousandths. Partial correlation is 0.211 against burial's 0.436. This is
 one unreplicated run on 28 effective positions.
 
-**No end-to-end result yet.** The pipeline has never produced a shortcut-vs-scan
+**Original follow-up proposals.** The pipeline has never produced a shortcut-vs-scan
 number: the brute-force scan has not been run, so "shortcut vs slow way" — the
 headline claim — has no number. The saturation arm (Starr 2020 / 6M0J) is wired
-and tested but has not run on GPU. The next steps are:
+and tested but has not run on GPU. The original plan proposed these steps.
 
 1. Pool 3HFM / 1VFB / 1JRH / 2JEL to test whether the 0.357 replicates at
    larger n (~$12, ~2.5 h).
@@ -135,15 +158,20 @@ docker/Dockerfile     Reproducible GPU environment
 docs/                 Pipeline reference, memory results, cloud how-to
 ```
 
-## Setup
+## Boltz-2 setup
 
 CPU, on a laptop:
 
 ```bash
 pip install -e ".[dev]"    # or: make setup
-make test                  # 549 tests, no GPU needed
 make fetch library         # download the data, build the mutant list
+make test                  # requires cached structures, see below
 ```
+
+The full offline suite expects `1jtg.pdb`, `1vfb.pdb` and
+`4fqi_hlab.pdb` under `data/raw/`. The default fetch target only covers
+one dataset. On a fresh checkout, the [Stage 0 tests](docs/PROTENIX.md#local-checks)
+can run independently of these files.
 
 GPU (stages 02, 03, 04, 07 and the `08_memscale` diagnostic):
 
@@ -180,7 +208,7 @@ One 80 GB GPU is enough with `IGV_TRI_ATTN_CKPT=1 IGV_AUTOCAST=bf16`. Without
 them you need about 94 GB, which no single card of that class has. See
 [docs/CLOUD.md](docs/CLOUD.md) for how to rent one on GCP.
 
-## Two warnings
+## Two warnings for the Boltz-2 environment
 
 **Do not add packages.** Only `torch==2.7.1+cu126` and `boltz==2.2.1` work.
 Installing `boltzgen`, `protenix`, `chai_lab`, `gnina`, or `cuequivariance`

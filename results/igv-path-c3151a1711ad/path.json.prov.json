@@ -1,0 +1,73 @@
+{
+  "argv": [
+    "scripts/protenix_completeness.py",
+    "--inputs",
+    "/inputs",
+    "--original",
+    "/prior/1vfb.json",
+    "--output",
+    "/out/path.json"
+  ],
+  "arm": {
+    "dataset": "1VFB",
+    "model": "protenix_base_default_v1.0.0",
+    "msa_mode": "single",
+    "synthetic": false
+  },
+  "created_utc": "2026-12-29T16:48:55+00:00",
+  "env": {
+    "boltz": null,
+    "cuda_available": true,
+    "gpu_count": 1,
+    "gpu_name": "NVIDIA A100-SXM4-80GB",
+    "gpu_total_gib": 79.2,
+    "hostname": "6ceae7eca351",
+    "platform": "Linux-6.8.0-1070-gcp-x86_64-with-glibc2.36",
+    "python": "3.12.16",
+    "torch": "2.7.1+cu126"
+  },
+  "git_commit": null,
+  "git_dirty": false,
+  "inputs": {
+    "checkpoint_sha256": "2b7d5a8b30494514fc47fd2271a16260528cdba170ba09cc112fdecd8f85ec04",
+    "code": {
+      "protenix_completeness.py": "7ae8e81b7cd027d15459394492f09a0da92f071f57ee5e861e901110009204f0",
+      "protenix_path.py": "39b2e369111491d2f32ecb753a86cc7b32eba08590862e91c0df50fb44c3eabf",
+      "protenix_score.py": "470b9dbc1893fa413750ddbb1418f83cb94525af82144998a9e79d92c540bdf1"
+    },
+    "features_sha256": "7a766626c134ff6ac0b294d4a213d5111a69b61ddc5e58af4581306cc0d7de7d",
+    "report_sha256": "21d1211d6a722a19b430b825a4a7315f56a03324a620bf7f7777f389317722be"
+  },
+  "notes": null,
+  "output": "/out/path.json",
+  "params": {
+    "atol": 1e-05,
+    "baseline": "per-channel spatial mean",
+    "cycles": 10,
+    "device": "cuda",
+    "diagnostic": "forward AD and panel refinement",
+    "diffusion_steps": 200,
+    "max_refinements": 24,
+    "minimum_span": 1e-06,
+    "model": "protenix_base_default_v1.0.0",
+    "protenix": "1.1.0",
+    "quadrature": "Gauss-Legendre",
+    "relative_error_limit": 0.05,
+    "rtol": 1e-05,
+    "scores": [
+      "iptm",
+      "gpde",
+      "complex_pde",
+      "pae_interface",
+      "plddt_interface"
+    ],
+    "seed": 0,
+    "steps": [
+      5,
+      32,
+      64
+    ],
+    "synthetic": false
+  },
+  "stage": "protenix_completeness"
+}

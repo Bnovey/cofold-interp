@@ -1,0 +1,215 @@
+{
+  "status": "FAIL",
+  "scores": {
+    "iptm": {
+      "status": "FAIL",
+      "native": 0.5815953016281128,
+      "replay": 0.5815953016281128,
+      "gradient_l2": {
+        "s": null,
+        "z": 0.00024045252442053157
+      },
+      "baseline": 0.6189727783203125,
+      "span": -0.03737747669219971,
+      "quadrature": {
+        "5": {
+          "ig_sum": -0.08235027139406785,
+          "relative_error": 1.2032057453266636,
+          "passes": false,
+          "seconds_per_pass": 0.5066180739999936,
+          "peak_allocated_bytes": 7936292352
+        },
+        "32": {
+          "ig_sum": -0.09019238442134837,
+          "relative_error": 1.4130142642874175,
+          "passes": false,
+          "seconds_per_pass": 0.4774984640312532,
+          "peak_allocated_bytes": 7936292352
+        },
+        "64": {
+          "ig_sum": 0.0004921430932269359,
+          "relative_error": 1.0131668356662942,
+          "passes": false,
+          "seconds_per_pass": 0.4774473044687504,
+          "peak_allocated_bytes": 7936292352
+        }
+      },
+      "reason": "Relative error must be below 5% at both m=5 and m=32"
+    },
+    "gpde": {
+      "status": "FAIL",
+      "native": 1.4864832162857056,
+      "replay": 1.4864832162857056,
+      "gradient_l2": {
+        "s": null,
+        "z": 0.0015947254974513754
+      },
+      "baseline": 3.358142852783203,
+      "span": -1.8716596364974976,
+      "quadrature": {
+        "5": {
+          "ig_sum": -18.214121788093994,
+          "relative_error": 8.731535281798736,
+          "passes": false,
+          "seconds_per_pass": 0.47872286439999245,
+          "peak_allocated_bytes": 8000255488
+        },
+        "32": {
+          "ig_sum": -0.22547096490874888,
+          "relative_error": 0.879534205625826,
+          "passes": false,
+          "seconds_per_pass": 0.4835239663749995,
+          "peak_allocated_bytes": 8000255488
+        },
+        "64": {
+          "ig_sum": -2.0068928818519245,
+          "relative_error": 0.07225311841820431,
+          "passes": false,
+          "seconds_per_pass": 0.4792578648906254,
+          "peak_allocated_bytes": 8000255488
+        }
+      },
+      "reason": "Relative error must be below 5% at both m=5 and m=32"
+    },
+    "complex_pde": {
+      "status": "FAIL",
+      "native": 4.9746623039245605,
+      "replay": 4.9746623039245605,
+      "gradient_l2": {
+        "s": null,
+        "z": 0.0009399943306670802
+      },
+      "baseline": 3.326007843017578,
+      "span": 1.6486544609069824,
+      "quadrature": {
+        "5": {
+          "ig_sum": 4.037646965124205,
+          "relative_error": 1.4490559185476346,
+          "passes": false,
+          "seconds_per_pass": 0.4776588206000042,
+          "peak_allocated_bytes": 7936292352
+        },
+        "32": {
+          "ig_sum": 1.644718742086499,
+          "relative_error": 0.002387230868449053,
+          "passes": true,
+          "seconds_per_pass": 0.47810973578124916,
+          "peak_allocated_bytes": 7936292352
+        },
+        "64": {
+          "ig_sum": 1.6490216663279813,
+          "relative_error": 0.00022273037177048698,
+          "passes": true,
+          "seconds_per_pass": 0.4796285265625002,
+          "peak_allocated_bytes": 7936292352
+        }
+      },
+      "reason": "Relative error must be below 5% at both m=5 and m=32"
+    },
+    "pae_interface": {
+      "status": "FAIL",
+      "native": 8.294137001037598,
+      "replay": 8.294137001037598,
+      "gradient_l2": {
+        "s": null,
+        "z": 0.009402245567486119
+      },
+      "baseline": 7.825931549072266,
+      "span": 0.46820545196533203,
+      "quadrature": {
+        "5": {
+          "ig_sum": 13.217512664153364,
+          "relative_error": 27.23015539155244,
+          "passes": false,
+          "seconds_per_pass": 0.4764708290000044,
+          "peak_allocated_bytes": 7936292352
+        },
+        "32": {
+          "ig_sum": 0.43761741131469706,
+          "relative_error": 0.06533038118680395,
+          "passes": false,
+          "seconds_per_pass": 0.47718135243750126,
+          "peak_allocated_bytes": 7936292352
+        },
+        "64": {
+          "ig_sum": 0.46673536423027717,
+          "relative_error": 0.0031398347218812624,
+          "passes": true,
+          "seconds_per_pass": 0.47954593451562566,
+          "peak_allocated_bytes": 7936292352
+        }
+      },
+      "reason": "Relative error must be below 5% at both m=5 and m=32"
+    },
+    "plddt_interface": {
+      "status": "FAIL",
+      "native": 77.7672119140625,
+      "replay": 77.76720428466797,
+      "gradient_l2": {
+        "s": 0.0073910096616910245,
+        "z": 0.009502047340063578
+      },
+      "baseline": 81.83065795898438,
+      "span": -4.063453674316406,
+      "quadrature": {
+        "5": {
+          "ig_sum": 2.6907988606444935,
+          "relative_error": 1.6621950380908836,
+          "passes": false,
+          "seconds_per_pass": 0.481629372600014,
+          "peak_allocated_bytes": 7937881600
+        },
+        "32": {
+          "ig_sum": -4.07414016119392,
+          "relative_error": 0.002629902475586077,
+          "passes": true,
+          "seconds_per_pass": 0.4824024510937477,
+          "peak_allocated_bytes": 7937881600
+        },
+        "64": {
+          "ig_sum": -4.063051380844803,
+          "relative_error": 9.900284434040904e-05,
+          "passes": true,
+          "seconds_per_pass": 0.48218137709375064,
+          "peak_allocated_bytes": 7937881600
+        }
+      },
+      "reason": "Relative error must be below 5% at both m=5 and m=32"
+    }
+  },
+  "settings": {
+    "model": "protenix_base_default_v1.0.0",
+    "protenix": "1.1.0",
+    "device": "cuda",
+    "seed": 0,
+    "scores": [
+      "iptm",
+      "gpde",
+      "complex_pde",
+      "pae_interface",
+      "plddt_interface"
+    ],
+    "steps": [
+      5,
+      32,
+      64
+    ],
+    "relative_error_limit": 0.05,
+    "minimum_span": 1e-06,
+    "atol": 1e-05,
+    "rtol": 1e-05,
+    "baseline": "per-channel spatial mean",
+    "quadrature": "Gauss-Legendre",
+    "synthetic": false,
+    "cycles": 10,
+    "diffusion_steps": 200
+  },
+  "arm": {
+    "dataset": "1VFB",
+    "msa_mode": "single",
+    "model": "protenix_base_default_v1.0.0",
+    "synthetic": false
+  },
+  "tokens": 352,
+  "atoms": 2731
+}
