@@ -12,7 +12,7 @@ import time
 import numpy as np
 
 from igv import protenix_adaptive
-from igv.protenix_score import SCORES, confidence_from_seam
+from igv.protenix_score import SCORES, confidence_from_seam, _confidence_outputs, _iptm_rows
 
 MIN_SPAN = 1e-6
 LIMIT = 0.05
@@ -90,7 +90,24 @@ def _measure(device, fn):
     return value, elapsed, peak
 
 
-def _adaptive(score_fn, name, origin, delta, baseline, actual):
+def frame_reader(model, seam):
+    """Read the native winner with the same valid-frame mask and tie rule as ipTM."""
+    import torch
+
+    centers = torch.arange(64, device=seam.z.device, dtype=torch.float32) * 0.5 + 0.25
+
+    @torch.no_grad()
+    def read(s, z):
+        pae = _confidence_outputs(model, *seam._replace(s=s, z=z))[1]
+        rows = _iptm_rows(pae[0].to(z.device), seam.meta, centers)
+        if not rows.isfinite().all():
+            raise InvalidReplay("Non-finite ipTM alignment scores")
+        return int(rows.argmax())
+
+    return read
+
+
+def _adaptive(score_fn, name, origin, delta, baseline, actual, winner, project):
     import torch
 
     def at(t):
@@ -110,13 +127,29 @@ def _adaptive(score_fn, name, origin, delta, baseline, actual):
     direction = {"z": delta[1]}
     if name == "plddt_interface":
         direction["s"] = delta[0]
-    return protenix_adaptive.integrate(value_at, gradients_at, direction, baseline, actual)
+
+    def winner_at(t):
+        return winner(*at(t))
+
+    return protenix_adaptive.integrate(
+        value_at,
+        gradients_at,
+        direction,
+        baseline,
+        actual,
+        winner_at=winner_at if winner is not None else None,
+        project=project,
+    )
 
 
-def check_score(score_fn, name, seam, native, *, adaptive=False):
+def check_score(score_fn, name, seam, native, *, adaptive=False, winner=None, project=None):
     """Check native value and dependency contract before spending time on IG."""
     import torch
 
+    if project is not None and not adaptive:
+        raise ValueError("Projection requires adaptive integration")
+    if winner is not None and (name != "iptm" or not adaptive):
+        raise ValueError("Frame search is defined only for adaptive ipTM")
     if native is None:
         return {"status": "INCONCLUSIVE", "reason": "No eligible pairs, frames or interface"}
     result = {"status": "FAIL"}
@@ -150,7 +183,8 @@ def check_score(score_fn, name, seam, native, *, adaptive=False):
 
         if adaptive:
             info, elapsed, peak = _measure(
-                z.device, lambda: _adaptive(score_fn, name, origin, delta, baseline, actual)
+                z.device,
+                lambda: _adaptive(score_fn, name, origin, delta, baseline, actual, winner, project),
             )
             info.update(seconds=elapsed, peak_allocated_bytes=peak)
             result["adaptive"] = info
@@ -184,16 +218,21 @@ def check_score(score_fn, name, seam, native, *, adaptive=False):
     return result
 
 
-def run_gate(model, seam, *, adaptive=False, record=None):
+def run_gate(model, seam, *, adaptive=False, record=None, frame_aware=False, iptm_only=False):
     """Check one capture. A single case cannot establish a multi-case pass."""
     native = seam.meta["native"]
     results = {}
-    for name in SCORES:
+    if iptm_only and not frame_aware:
+        raise ValueError("Reduced validation is only defined for frame-aware ipTM")
+    for name in (("iptm",) if iptm_only else SCORES):
 
         def replay(s, z):
             return confidence_from_seam(model, *seam._replace(s=s, z=z), name)
 
-        results[name] = check_score(replay, name, seam, native[name], adaptive=adaptive)
+        winner = frame_reader(model, seam) if frame_aware and name == "iptm" else None
+        results[name] = check_score(
+            replay, name, seam, native[name], adaptive=adaptive or frame_aware, winner=winner
+        )
         if record is not None:
             record(name, results[name])
     statuses = {r["status"] for r in results.values()}

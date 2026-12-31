@@ -1,0 +1,39 @@
+{
+  "argv": [
+    "scripts/21_cohort_audit.py"
+  ],
+  "arm": {
+    "score": "colab_iptm_model_0",
+    "source": "Watson"
+  },
+  "created_utc": "2026-12-30T04:05:03+00:00",
+  "env": {
+    "boltz": null,
+    "cuda_available": false,
+    "hostname": "Mac",
+    "platform": "macOS-15.5-arm64-arm-64bit-Mach-O",
+    "python": "3.13.2",
+    "torch": "2.5.1"
+  },
+  "git_commit": "c96e070fa672f564cf45bbbc050c51af4c13ae8a",
+  "git_dirty": true,
+  "inputs": {
+    "egfr": {
+      "1ivo.pdb": "379b94ebbbb3c0653c85edc13bd2d9dddda5c553e95e7558560f5153c89c6e2f",
+      "all_submissions.csv": "47a15837c53e638b0b4eaadbf69f9f32bd84e9b3827f6f494844b83f63a913ab",
+      "destress_binder_only.csv": "a970aec4cc6be6d86b2177e6f5a5bcdc6fe6ac93810ff181be368561785fe4ec",
+      "replicate_summary.csv": "a9209c25f8b891c2ead4cd4fe2573da8e6a5397c8c6b45b3a7e179a8211bf6a8",
+      "result_summary.csv": "b98dd231fa663e10e2768ad0cb7c8b33ba993bc809bd6168390ac87120ce3b7b",
+      "structure_predictions.zip": "02d1728f972a0474db29ea5c96bd917fa7a1e3689e6644fcf3c514b518586491"
+    },
+    "sha256": "ced0e4cdc8b97989066eeb061dd8910cf9b8d919c6535ec6064a0681dc15bfba",
+    "url": "https://zenodo.org/records/15722219/files/final_dataset.csv?download=1"
+  },
+  "notes": null,
+  "output": "results/step5/cohort.json",
+  "params": {
+    "gap": 0.02,
+    "high": 0.8
+  },
+  "stage": "stage0_cohort"
+}

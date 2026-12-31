@@ -1,19 +1,31 @@
 # cofold-interp — what drives confidence in a predicted protein complex?
 
-**Current work · Protenix, Stage 0, Step 4 · 2026-12-29**
+**Current work · Protenix, Stage 0, Step 5 paused · 2026-12-30 UTC**
 
 We're testing whether Integrated Gradients (IG) can explain which internal
 features drive confidence in a predicted structure. A high confidence score
 alone cannot tell us whether two proteins will bind in the lab.
 
-All 15 score–complex combinations passed the check that contributions add
-up to the score change. **13 passed all checks.** For ipTM, the individual
-contributions changed too much on EGFR, and one part of the integration
-path had excessive error on 3HFM. Step 5 and sparse autoencoder training
-remain on hold.
+**[Gate A passed](notes/PROTENIX_STAGE0.md#four-case-validation-results).**
+Splitting the integration path where ipTM changes its reference frame
+resolved the two earlier numerical failures. The validation covered five
+scores across four inputs.
+
+**[The primary dimer test passed](notes/STAGE0_DIMERS.md).** Across three
+held-out dimers, 44.8–46.2% of absolute pair-level ipTM attribution remained
+outside the three structural probes and five principal components. The
+distance probe missed cross-chain geometry on 1ROP, so the remaining credit
+could still reflect geometry. This clears the residual criterion for
+exploring sparse autoencoders. No SAE has been trained.
+
+The run paused before any secondary gPDE result completed. The [assay
+audit](notes/BINDER_BASELINES.md#step-5-expansion--watson-assay-audit)
+identified 379 additional designs. Matching them on native Protenix scores
+and testing for an association with measured binding remain open.
 
 - [Start here — model diagram, score glossary and research roadmap](docs/PROTENIX.md)
-- [Numerical methods, results and reproduction](notes/PROTENIX_STAGE0.md#adaptive-gate-a-results)
+- [Evaluating PLMs and cofolding models with SAE features and IG](docs/MODEL_EVALUATION.md)
+- [Numerical methods, results and reproduction](notes/PROTENIX_STAGE0.md#four-case-validation-results)
 - [EGFR experimental benchmark and AF2 baselines](notes/BINDER_BASELINES.md)
 - [Research plan and decision criteria](notes/PIVOT_SAE_IG_PLAN.md)
 

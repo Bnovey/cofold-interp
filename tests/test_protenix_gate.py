@@ -187,3 +187,24 @@ def test_trained_interface_control(monkeypatch):
                 assert row["status"] == "PASS", row
     finally:
         torch.set_num_threads(previous)
+
+
+def test_cuda_check_requires_computation():
+    torch = pytest.importorskip("torch")
+    check = runpy.run_path(str(SCRIPT))["_check_cuda"]
+    cuda = SimpleNamespace(is_available=lambda: True, get_device_name=lambda: "fixture")
+    synced = []
+    cuda.synchronize = lambda: synced.append(True)
+    stub = SimpleNamespace(cuda=cuda, float32=torch.float32)
+
+    def provide(value):
+        return lambda shape, dtype: SimpleNamespace(
+            to=lambda device: torch.full(shape, value, dtype=dtype)
+        )
+
+    stub.ones = provide(0.0)
+    with pytest.raises(RuntimeError, match="incorrect"):
+        check(stub)
+    stub.ones = provide(1.0)
+    check(stub)
+    assert synced == [True]

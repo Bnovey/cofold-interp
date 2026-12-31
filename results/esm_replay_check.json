@@ -1,0 +1,9 @@
+{
+  "max_logit_replay_error": 1.4709987354422083e-05,
+  "checkpoint_sha256": "46f002a9870c9bdecd0ea887acb1f9a38a6b561e8f8bf8a6990b679b9d31b928",
+  "fair_esm": "2.0.0",
+  "layer": 6,
+  "context_length": 32,
+  "min_gradient_norm": 0.6702831984701402,
+  "n": 128
+}

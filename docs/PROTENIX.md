@@ -1,9 +1,9 @@
 # What drives Protenix confidence?
 
-**Stage 0, Step 4 · 2026-12-29.** We can account for the total change in
-all five scores on three complexes. Two ipTM checks still fail when we
-look more closely at where the change comes from. We paused before
-interpreting those contributions biologically.
+**Stage 0, Step 5 paused · 2026-12-30 UTC.** All five scores passed
+the numerical checks across four inputs. The [primary ipTM experiment](../notes/STAGE0_DIMERS.md)
+also passed the residual criterion on three held-out dimers. What the
+remaining credit represents is still an open question.
 
 Our longer-term question is whether two confident predictions can have
 different explanations, and whether those differences help distinguish
@@ -141,7 +141,7 @@ on a finer grid. The original failure remains on record.
 
 ## What passed and what remains open
 
-**All 15 totals passed. 13 of 15 passed every check.** The table covers
+**First adaptive run.** All 15 totals passed and 13 of 15 passed every check. The table covers
 one seed and one predicted structure per case. The full
 [CUDA results](../notes/PROTENIX_STAGE0.md#adaptive-gate-a-results)
 include both resolutions and the number of measurements.
@@ -154,18 +154,27 @@ include both resolutions and the number of measurements.
 
 The EGFR number measures change across the full pair array. It does
 not identify which pairs moved. On 3HFM, about 93% of the local error
-came from the section 40–70% of the way along the path. We have no
-record of the winning alignment at each sample for either case.
-The 1VFB explanation remains a hypothesis for these two failures.
+came from the section 40–70% of the way along the path. A [follow-up diagnostic](../notes/PROTENIX_STAGE0.md#iptm-frame-switch-diagnostic)
+found 10 changes in the winning alignment on EGFR and 8 on 3HFM. When
+the winner changes, ipTM can stay smooth to the eye while its gradient
+jumps. Sampling on opposite sides of those jumps explains most of both
+errors. The [new integration rule](../notes/PROTENIX_STAGE0.md#prospective-iptm-integration-at-frame-changes)
+looks for changes before assigning credit. It splits the path at each
+detected change and adds up the contributions from the individual sections.
+The [four-case CUDA validation](../notes/PROTENIX_STAGE0.md#four-case-validation-results)
+passed. EGFR attribution drift fell to 0.000468% and refined local
+error on 3HFM fell to 0.003613%. All five scores passed on the new
+4FQI heavy and light chain pair. The other four scores on each earlier
+case retained their verified results.
 
 ## Where this fits in the project
 
 | Stage | Question | Status |
 |---|---|---|
 | 0, Steps 1–3 | Can we read the model and establish experimental baselines? | Adapter and first EGFR benchmark complete |
-| **0, Step 4** | **Can we trust the numerical attribution?** | **Paused here. Investigate the two ipTM failures** |
-| 0, Step 5 | How much confidence comes from features related to geometry and burial? Does the rest carry useful information? | On hold pending numerical validation and sufficient matched examples |
-| 1 | Can sparse autoencoders (SAEs) separate the representations into interpretable features? | Conditional on a useful signal in Step 5 |
+| 0, Step 4 | Can we trust the numerical attribution? | Gate A passed on all four inputs |
+| **0, Step 5** | How much confidence comes from features related to geometry and burial? Does the rest carry useful information? | [Dimer ipTM check passed](../notes/STAGE0_DIMERS.md). Dimer gPDE and experimental comparisons pending |
+| 1 | Can sparse autoencoders (SAEs) separate the representations into interpretable features? | Residual criterion met. Training deferred |
 | 2 | Do changes to individual features affect confidence as IG predicts? | Planned |
 | 3 | Can those features flag confident predictions that fail in the lab? | Planned, requires held-out targets |
 | 4 | Do the findings extend to another model? | Optional |
@@ -173,9 +182,14 @@ The 1VFB explanation remains a hypothesis for these two failures.
 The [EGFR benchmark](../notes/BINDER_BASELINES.md) is a separate analysis
 of published **AlphaFold 2** predictions and experimental binding calls.
 Among 92 high-confidence designs classified as de novo, 10 had detectable
-binding and 82 did not. Those data give us at most ten disjoint positive
-and negative pairs before matching. The three Protenix test cases
+binding and 82 did not. [Ten disjoint pairs](../notes/BINDER_BASELINES.md#step-5--matched-cohort-feasibility)
+match exactly at published AF2 precision. Protenix must be scored
+separately to select the final pairs. The four Protenix test cases
 establish numerical behavior only. They do not measure binder discrimination.
+
+The [second assay audit](../notes/BINDER_BASELINES.md#step-5-expansion--watson-assay-audit)
+identified four additional targets. The provisional matches use published
+ColabFold scores. A native Protenix comparison has yet to be run.
 
 For next steps see the [research plan](../notes/PIVOT_SAE_IG_PLAN.md#9-immediate-next-steps).
 
@@ -188,7 +202,8 @@ without starting a VM. Use a separate Python environment from Boltz-2.
 python3 -m pip install -e '.[dev,binders]'
 python3 scripts/protenix_gate_a.py --adaptive --dry-run
 python3 -m pytest -q -m 'not network' tests/test_protenix_*.py \
-  tests/test_cloud_protenix.py tests/test_ig_audit.py tests/test_binders.py
+  tests/test_cloud_protenix.py tests/test_ig_audit.py tests/test_binders.py \
+  tests/test_feature_ig.py tests/test_subspace_ig.py
 ```
 
 Tests that require PyTorch, the upstream model or cached benchmark data

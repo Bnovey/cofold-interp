@@ -8,6 +8,8 @@ import numpy as np
 
 EDGES = (0.0, 0.01, 0.05, 0.15, 0.4, 1.0)
 ORDER = 8
+SCAN_INTERVALS = 128
+BISECTIONS = 8
 MAX_SPLITS = 24
 LOCAL_LIMIT = 0.01
 DRIFT_LIMIT = 0.05
@@ -27,6 +29,55 @@ def protocol():
         "validation": "bisect every accepted interval once",
         "relative_l1_limit": DRIFT_LIMIT,
     }
+
+
+SCAN = sorted(set(EDGES).union(k / SCAN_INTERVALS for k in range(SCAN_INTERVALS + 1)))
+MAX_PROBES = len(SCAN) + MAX_SPLITS * BISECTIONS
+
+
+def frame_protocol():
+    return dict(
+        scan_intervals=SCAN_INTERVALS,
+        bisections=BISECTIONS,
+        max_probes=MAX_PROBES,
+        split="bracket midpoint",
+        shared_split_budget=True,
+    )
+
+
+def frame_grid(winner_at):
+    """Identify observed winner changes before evaluating any quadrature nodes."""
+    samples = {}
+    changes = []
+
+    def probe(x):
+        if len(samples) >= MAX_PROBES:
+            raise FloatingPointError("ipTM frame search exceeded probe budget")
+        winner = winner_at(x)
+        if type(winner) is not int or winner < 0:
+            raise ValueError("Invalid ipTM winner")
+        samples[x] = winner
+
+    def visit(a, b, depth):
+        if samples[a] == samples[b]:
+            return
+        mid = (a + b) / 2
+        if depth:
+            probe(mid)
+            visit(a, mid, depth - 1)
+            visit(mid, b, depth - 1)
+        else:
+            if len(changes) >= MAX_SPLITS:
+                raise FloatingPointError("ipTM frame search exceeded split budget")
+            changes.append(dict(left=a, right=b, split=mid, old=samples[a], new=samples[b]))
+
+    for x in SCAN:
+        probe(x)
+    for a, b in zip(SCAN, SCAN[1:]):
+        visit(a, b, BISECTIONS)
+    edges = sorted([*EDGES, *(c["split"] for c in changes)])
+    trace = [[x, samples[x]] for x in sorted(samples)]
+    return edges, dict(changes=changes, trace=trace, probes=len(samples))
 
 
 def _summarize(panels, maps, span):
@@ -66,12 +117,16 @@ def failure(result, limit):
     return None
 
 
-def integrate(value_at, gradients_at, delta, baseline, endpoint):
+def integrate(value_at, gradients_at, delta, baseline, endpoint, *, winner_at=None, project=None):
     """Adapt one score independently, then test a fixed finer grid without retries.
 
     Each leaf holds one FP64 signed IG tensor per active stream. Discard a
     parent before evaluating its children. The verification pass streams
     into one accumulator. No gradient graph survives a call to gradients_at.
+
+    Optional project(delta, integrated_gradients) returns fresh signed site
+    maps linear in the gradients. Only accepted panels enter the two sums.
+    Projection diagnostics are separate from the original Gate A decision.
     """
     import torch
 
@@ -99,17 +154,25 @@ def integrate(value_at, gradients_at, delta, baseline, endpoint):
             for k, acc in maps.items():
                 acc.add_(grads[k], alpha=float(weight))
             del grads
+        groups = {} if project is None else project(delta, maps)
         for k, acc in maps.items():
             acc.mul_(delta[k])
         total = sum(float(t.sum()) for t in maps.values())
         if not math.isfinite(total):
             raise FloatingPointError("Non-finite panel integral")
-        return {"a": a, "b": b, "span": change, "residual": total - change}, maps
+        return {"a": a, "b": b, "span": change, "residual": total - change}, maps, groups
 
-    leaves = [panel(a, b) for a, b in zip(EDGES, EDGES[1:])]
+    def accumulate(target, groups):
+        for key, group in groups.items():
+            if key not in target:
+                target[key] = torch.zeros_like(group)
+            target[key].add_(group)
+
+    edges, frames = (EDGES, None) if winner_at is None else frame_grid(winner_at)
+    leaves = [panel(a, b) for a, b in zip(edges, edges[1:])]
     discarded = []
-    while len(discarded) < MAX_SPLITS:
-        errors = [abs(p["residual"]) for p, _ in leaves]
+    while len(leaves) < INITIAL + MAX_SPLITS:
+        errors = [abs(p["residual"]) for p, _, _ in leaves]
         if sum(errors) / abs(span) < LOCAL_LIMIT:
             break
         index = int(np.argmax(errors))
@@ -120,27 +183,33 @@ def integrate(value_at, gradients_at, delta, baseline, endpoint):
         leaves[index:index] = [panel(a, mid), panel(mid, b)]
 
     primary = zeros()
-    panels = [p for p, _ in leaves]
-    for _, maps in leaves:
+    panels = [p for p, _, _ in leaves]
+    primary_groups = {}
+    for _, maps, groups in leaves:
+        accumulate(primary_groups, groups)
         for k in primary:
             primary[k].add_(maps[k])
-    del leaves, maps
+    del leaves, maps, groups
     result = {
         "primary": _summarize(panels, primary, span),
         "discarded": discarded,
         "quadrature_nodes": count,
         "interior_boundary_evaluations": len(values) - 2,
     }
+    if frames is not None:
+        result["frame_search"] = frames
     if result["primary"]["absolute_panel_residual_over_span"] >= LOCAL_LIMIT:
         return result
 
     refined = zeros()
+    refined_groups = {}
     finer = []
     for p in panels:
         a, b = p["a"], p["b"]
         mid = (a + b) / 2
         for left, right in ((a, mid), (mid, b)):
-            info, maps = panel(left, right)
+            info, maps, groups = panel(left, right)
+            accumulate(refined_groups, groups)
             finer.append(info)
             for k in refined:
                 refined[k].add_(maps[k])
@@ -151,10 +220,16 @@ def integrate(value_at, gradients_at, delta, baseline, endpoint):
         quadrature_nodes=count,
         interior_boundary_evaluations=len(values) - 2,
     )
+    if project is not None:
+        result["projection"] = {
+            "primary": project.summarize(primary_groups),
+            "refined": project.summarize(refined_groups),
+            "stability": _compare(primary_groups, refined_groups),
+        }
     return result
 
 
-def verify_pass(row, name, limit, min_span, atol, rtol):
+def verify_pass(row, name, limit, min_span, atol, rtol, *, frame_tokens=None):
     """Check evidence behind a downloaded PASS without loading tensors or Torch."""
 
     def require(ok):
@@ -177,8 +252,18 @@ def verify_pass(row, name, limit, min_span, atol, rtol):
         require(0 < item["reference_l1"] < math.inf and item["difference_l1"] >= 0)
         require(item["relative_l1"] == item["difference_l1"] / item["reference_l1"])
 
-    intervals = list(zip(EDGES, EDGES[1:]))
-    require(len(info["discarded"]) <= MAX_SPLITS)
+    edges = EDGES
+    if frame_tokens is not None:
+        require(name == "iptm" and "frame_search" in info)
+        search = info["frame_search"]
+        samples = dict(search["trace"])
+        require(all(0 <= i < frame_tokens for i in samples.values()))
+        edges, expected = frame_grid(samples.get)
+        require(expected == search)
+    else:
+        require("frame_search" not in info)
+    intervals = list(zip(edges, edges[1:]))
+    require(len(info["discarded"]) + len(intervals) <= INITIAL + MAX_SPLITS)
     for p in info["discarded"]:
         a, b = p["a"], p["b"]
         i = intervals.index((a, b))

@@ -1,5 +1,9 @@
 # Logging — gradient attribution on Boltz-2, measured against experiment
 
+For the subsequent Protenix study, see the [Stage 0 numerical log](PROTENIX_STAGE0.md),
+[primary dimer results and pause point](STAGE0_DIMERS.md) and [assay audit](BINDER_BASELINES.md).
+The Boltz-2 record below covers the earlier work.
+
 Two validation arms. **Alanine scanning** (SKEMPI, sections 1-8) asks which
 *positions* matter and is confounded by side-chain size; **saturation**
 (Starr 2020 on 6M0J, section 10) asks how each of the 20 *amino acids*

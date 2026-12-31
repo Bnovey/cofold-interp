@@ -94,3 +94,53 @@ def test_shared_endpoint_contract(seam):
     for native, expected in [(None, "INCONCLUSIVE"), (3, "FAIL"), (4, "INCONCLUSIVE")]:
         row = check_score(lambda s, z: z.sum(), "iptm", seam, native, adaptive=True)
         assert row["status"] == expected and "adaptive" not in row
+
+
+def test_frame_split_preserves_signed_map_and_verifies_trace(seam):
+    # Both rows vary linearly along the path, but the credit for the two
+    # entries reverses sharply. Integrating each row separately is exact.
+    import torch
+
+    def rows(s, z):
+        x, y = z[0, 1, 0] - 1, z[1, 0, 0] - 1
+        return torch.stack([x, -10 * x + 12 * y - 0.303])
+
+    def score(s, z):
+        return rows(s, z).max(dim=0).values
+
+    row = check_score(
+        score,
+        "iptm",
+        seam,
+        float(score(seam.s, seam.z)),
+        adaptive=True,
+        winner=lambda s, z: int(rows(s, z).argmax()),
+    )
+    assert row["status"] == "PASS"
+    info = row["adaptive"]
+    (change,) = info["frame_search"]["changes"]
+    assert change["left"] <= 0.303 <= change["right"]
+    assert change["right"] - change["left"] <= 1 / 32768
+    assert info["quadrature_nodes"] == 144
+    assert info["stability"]["z"]["relative_l1"] < 1e-6
+    assert info["stability"]["z"]["reference_l1"] == pytest.approx(22 * 0.697 - 0.303, abs=0.001)
+    assert any(p["b"] == change["split"] for p in info["primary"]["panels"])
+    args = (row, "iptm", LIMIT, MIN_SPAN, ATOL, RTOL)
+    rule.verify_pass(*args, frame_tokens=2)
+    with pytest.raises(ValueError):
+        rule.verify_pass(*args)
+    change["split"] = 0.5
+    with pytest.raises(ValueError):
+        rule.verify_pass(*args, frame_tokens=2)
+
+
+def test_frame_search_finds_third_winner_and_fails_closed():
+    # Both changes lie inside one scan interval with different end winners.
+    edges, info = rule.frame_grid(lambda a: 0 if a < 0.251 else 1 if a < 0.256 else 2)
+    assert [(c["old"], c["new"]) for c in info["changes"]] == [(0, 1), (1, 2)]
+    assert len(edges) == len(rule.EDGES) + 2
+    assert info["probes"] <= rule.MAX_PROBES
+    edges, info = rule.frame_grid(lambda _: 0)
+    assert edges == list(rule.EDGES) and info["probes"] == 133
+    with pytest.raises(FloatingPointError, match="budget"):
+        rule.frame_grid(lambda a: int(128 * a) % 2)

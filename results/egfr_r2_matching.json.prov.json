@@ -1,0 +1,47 @@
+{
+  "argv": [
+    "scripts/17_binder_matching.py"
+  ],
+  "arm": {
+    "dataset": "adaptyv_egfr_round2",
+    "model": "AF2",
+    "target": "EGFR"
+  },
+  "created_utc": "2026-12-30T03:26:20+00:00",
+  "env": {
+    "boltz": null,
+    "cuda_available": false,
+    "hostname": "Mac",
+    "platform": "macOS-15.5-arm64-arm-64bit-Mach-O",
+    "python": "3.13.2",
+    "torch": "2.5.1"
+  },
+  "git_commit": "c96e070fa672f564cf45bbbc050c51af4c13ae8a",
+  "git_dirty": true,
+  "inputs": {
+    "gate_sha256": "dfcd5679a812274c5b0f4cc44075c3dcaa08750ad91ce9071c62d3ffc17f1097",
+    "sha256": {
+      "1ivo.pdb": "379b94ebbbb3c0653c85edc13bd2d9dddda5c553e95e7558560f5153c89c6e2f",
+      "all_submissions.csv": "47a15837c53e638b0b4eaadbf69f9f32bd84e9b3827f6f494844b83f63a913ab",
+      "destress_binder_only.csv": "a970aec4cc6be6d86b2177e6f5a5bcdc6fe6ac93810ff181be368561785fe4ec",
+      "replicate_summary.csv": "a9209c25f8b891c2ead4cd4fe2573da8e6a5397c8c6b45b3a7e179a8211bf6a8",
+      "result_summary.csv": "b98dd231fa663e10e2768ad0cb7c8b33ba993bc809bd6168390ac87120ce3b7b",
+      "structure_predictions.zip": "02d1728f972a0474db29ea5c96bd917fa7a1e3689e6644fcf3c514b518586491"
+    }
+  },
+  "notes": null,
+  "output": "results/egfr_r2_matching.json",
+  "params": {
+    "high_iptm_min": 0.8,
+    "primary_max_gap": 0.02,
+    "scipy": "1.15.3",
+    "sensitivity_gaps": [
+      0.0,
+      0.005,
+      0.01,
+      0.02,
+      0.05
+    ]
+  },
+  "stage": "binder_matching"
+}

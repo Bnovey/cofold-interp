@@ -118,3 +118,89 @@ The analysis uses BioPython 1.87
 and scikit-learn 1.7.1. The tied-score average precision convention is
 checked against scikit-learn and differs from the older conservative tie
 ordering used by the SKEMPI scripts.
+
+## Step 5 · Matched cohort feasibility
+
+Before running the matching check, use the same measured round 2 de novo
+cohort and AF2 ipTM ≥ 0.80. Within a target, match one binder to one
+measured negative without reusing either. Maximize the number of pairs
+first, then minimize the total absolute ipTM difference. Sort by design
+ID before assignment to make ties reproducible. No structure measurements
+or IG values enter matching.
+
+Use a maximum absolute gap of 0.02 as an exploratory choice. Report 0,
+0.005, 0.01 and 0.05 as sensitivity checks. Also repeat the primary
+analysis requiring both designs to have the same submitter, and separately
+exclude the EGFR case used for numerical development. These are feasibility
+checks. The final cohort must be selected using the relevant Protenix
+configuration's own scores, without substituting AF2 scores for missing
+values. Interpret the plan's 50–100 balanced cases as 25–50 distinct pairs.
+
+### Pairing results on 2026-12-30 UTC
+
+All 10 high-confidence binders had distinct measured negatives at the
+same published AF2 ipTM. The release reports these scores to two decimal
+places, so an exact match here means equal rounded values. Counting the
+smaller class at each score independently verified the 10-pair maximum.
+The positives occur at 0.89 (2), 0.91 (1), 0.92 (2), 0.93 (4) and 0.94 (1).
+The same-submitter check at a gap of 0.02 yields eight pairs. Excluding
+the development case alone leaves nine exact pairs. These checks describe
+overlapping subsets and must not be added together.
+
+The development case had AF2 ipTM 0.92 and [single-sequence Protenix
+ipTM 0.227](../results/igv-gate-83b109ceef52/reports/egfr.json) at seed 0.
+One case cannot estimate agreement between the two models. In particular,
+the 20 AF2-matched designs are unsuitable as a fixed Protenix evaluation
+set. Screening only AF2-high examples could also miss Protenix-high cases.
+
+Across all 176 measured de novo designs there are 11 positives. With the
+known below-threshold case, the same single-sequence configuration could
+yield **at most 10 pairs** even before requiring close scores. That leaves
+a shortfall of **at least 15 pairs** at the low end of the planned sample.
+Next, add independent targets with measured positive and negative calls
+before allocating a larger GPU run. Score candidates first and rematch
+within target and model configuration before computing IG. The AF2 audit
+does not test discrimination or the geometry/burial decomposition.
+
+Run `python3 scripts/17_binder_matching.py` from the repository root
+with the pinned benchmark cached. See the [aggregate report](../results/egfr_r2_matching.json). The accompanying `.pairs.csv` file is one
+deterministic assignment among possible ties and contains no sequences.
+
+## Step 5 expansion · Watson assay audit
+
+The [public meta-analysis release](https://zenodo.org/records/15722219)
+contains five sources labeled Watson et al. The [original study](https://www.bakerlab.org/wp-content/uploads/2023/07/s41586-023-06415-8_reference.pdf)
+describes single-point biolayer interferometry for the de novo campaigns.
+The hit criterion was at least 50% of the positive-control response at
+10 µM. Some designs had insufficient material for that concentration.
+Use the published binary labels and interpret a negative as below the
+screen criterion. Concentration-specific exclusions need the original
+per-design measurements. Keep these assays separate from EGFR.
+
+The [audit](../scripts/21_cohort_audit.py) checked the pinned CSV for
+unique IDs and binder sequences, target identity, one target sequence per
+target, complete calls and exact sequence overlap with measured EGFR designs
+(none). Separate MDM2 because those designs scaffold a known p53 motif.
+The release lacks native scores for our frozen Protenix configuration.
+
+| Target | Positive | Negative | Upper bound on pairs | ColabFold pairs |
+|---|---:|---:|---:|---:|
+| IL7Ra | 31 | 63 | 31 | 30 |
+| InsulinR | 18 | 77 | 18 | 18 |
+| Pdl1 | 12 | 83 | 12 | 12 |
+| TrkA | 6 | 89 | 6 | 6 |
+| Primary total | 67 | 312 | 67 | 66 |
+| MDM2, excluded | 55 | 41 | 41 | 39 |
+
+The exploratory last column uses the release's `colab_iptm_model_0`,
+threshold 0.80, maximum gap 0.02, within-target matching and no reuse.
+The full 379-design primary pool remains eligible for native scoring.
+No binding discrimination result follows from the pair counts. Check
+related targets before splitting. Each held-out target must be absent
+from probe fitting and classifier training. The [dimer test](STAGE0_DIMERS.md)
+addresses the independent residual question.
+
+Run `python3 scripts/21_cohort_audit.py` with the EGFR data cached. It
+downloads the pinned CSV if needed, checks its SHA-256 and writes
+[the cohort report](../results/step5/cohort.json) plus provenance. Only aggregate counts are
+included in the report.

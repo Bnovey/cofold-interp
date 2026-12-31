@@ -1,0 +1,86 @@
+{
+  "source": "Adaptyv Bio EGFR round 2 (ODbL), author-classified de novo, AF2",
+  "settings": {
+    "high_iptm_min": 0.8,
+    "primary_max_gap": 0.02,
+    "sensitivity_gaps": [
+      0.0,
+      0.005,
+      0.01,
+      0.02,
+      0.05
+    ],
+    "scipy": "1.15.3"
+  },
+  "measured": 176,
+  "measured_positive": 11,
+  "high_positive": 10,
+  "high_negative": 82,
+  "primary": {
+    "pairs": 10,
+    "designs": 20,
+    "max_gap": 0.0,
+    "mean_gap": 0.0,
+    "mean_signed_gap": 0.0
+  },
+  "sensitivity": [
+    {
+      "limit": 0.0,
+      "pairs": 10,
+      "designs": 20,
+      "max_gap": 0.0,
+      "mean_gap": 0.0,
+      "mean_signed_gap": 0.0
+    },
+    {
+      "limit": 0.005,
+      "pairs": 10,
+      "designs": 20,
+      "max_gap": 0.0,
+      "mean_gap": 0.0,
+      "mean_signed_gap": 0.0
+    },
+    {
+      "limit": 0.01,
+      "pairs": 10,
+      "designs": 20,
+      "max_gap": 0.0,
+      "mean_gap": 0.0,
+      "mean_signed_gap": 0.0
+    },
+    {
+      "limit": 0.02,
+      "pairs": 10,
+      "designs": 20,
+      "max_gap": 0.0,
+      "mean_gap": 0.0,
+      "mean_signed_gap": 0.0
+    },
+    {
+      "limit": 0.05,
+      "pairs": 10,
+      "designs": 20,
+      "max_gap": 0.0,
+      "mean_gap": 0.0,
+      "mean_signed_gap": 0.0
+    }
+  ],
+  "same_submitter": {
+    "pairs": 8,
+    "designs": 16,
+    "max_gap": 0.019999999999999907,
+    "mean_gap": 0.007499999999999979,
+    "mean_signed_gap": -0.0024999999999999745
+  },
+  "excluding_development_case": {
+    "pairs": 9,
+    "designs": 18,
+    "max_gap": 0.0,
+    "mean_gap": 0.0,
+    "mean_signed_gap": 0.0
+  },
+  "development_case": {
+    "af2_iptm": 0.92,
+    "protenix_single_sequence_iptm": 0.22699588537216187
+  }
+}

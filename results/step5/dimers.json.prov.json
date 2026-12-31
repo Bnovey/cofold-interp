@@ -1,0 +1,50 @@
+{
+  "argv": [
+    "scripts/20_dimer_ig.py"
+  ],
+  "arm": {
+    "fit": [
+      "1G6U",
+      "1UTG"
+    ],
+    "model": "protenix_base_default_v1.0.0",
+    "msa_mode": "single",
+    "random_seed": 73,
+    "seed": 0,
+    "test": [
+      "2ZTA",
+      "1AFO",
+      "1ROP"
+    ]
+  },
+  "created_utc": "2026-12-30T04:21:22+00:00",
+  "env": {
+    "boltz": null,
+    "cuda_available": false,
+    "hostname": "Mac",
+    "platform": "macOS-15.5-arm64-arm-64bit",
+    "python": "3.12.6",
+    "torch": "2.7.1"
+  },
+  "git_commit": "c96e070fa672f564cf45bbbc050c51af4c13ae8a",
+  "git_dirty": true,
+  "inputs": {
+    "1AFO": "70d1907bfece9408698829e8d73d1f8917a1aa38cd97012649c0a7441dc6e2b7",
+    "1G6U": "393c714f773ef4d054019885059ef3ab7c8c8aa2a28003695f693e1ef0b9312f",
+    "1ROP": "5c954b8c6e24cc87867d6e361a28f529e64200a399095df7da5242b74139400e",
+    "1UTG": "183db356387ed89dfa5ed74b2afc7023d6cef78f72f4d527b95564d579d3bd3a",
+    "20_dimer_ig.py": "6a9d842fb883d5a9703df278491c837188eb4c7663dfd5f51e1b179c131e41e7",
+    "2ZTA": "3bdd021e7eb876c90d8bddb3e920c411b09a7f7bda760a51700c638e036b752b",
+    "checkpoint": "2b7d5a8b30494514fc47fd2271a16260528cdba170ba09cc112fdecd8f85ec04",
+    "feature_ig.py": "b1d89659956cdff425cf1294cac6dd54b5975520e56360b7bae2a8a49c9dedf9",
+    "geometry_probes.py": "bcf9f9c9d5ff07d31327073ff8402e7b46f2ea177adec4fad1045c6f17a6d5ae",
+    "protenix_adaptive.py": "e1d4a7c810dcb47e405b7c60bd9c874bcb3fe8f29a34499904d87b263b46df58",
+    "protenix_gate.py": "b34774a9c3eac154dc5dbe8eb3f1142281a9bbdeb5f85b3dce80224b9e495efd",
+    "protenix_score.py": "470b9dbc1893fa413750ddbb1418f83cb94525af82144998a9e79d92c540bdf1",
+    "subspace_ig.py": "a721f8ac3d542b1362e566ecab5c5c90118c91c68ab96ef10b6fb05583d0afe9"
+  },
+  "notes": null,
+  "output": "results/step5/dimers.json",
+  "params": {},
+  "stage": "stage0_dimer_ig"
+}

@@ -101,7 +101,7 @@ def _sha256(path):
         return hashlib.file_digest(fh, "sha256").hexdigest()
 
 
-def gate_settings(adaptive, device, seed, synthetic):
+def gate_settings(adaptive, device, seed, synthetic, *, frame_aware=False, iptm_only=False):
     settings = {
         "model": MODEL,
         "protenix": VERSION,
@@ -115,11 +115,30 @@ def gate_settings(adaptive, device, seed, synthetic):
         "baseline": "per-channel spatial mean",
         "synthetic": synthetic,
     }
-    if adaptive:
+    if iptm_only and not frame_aware:
+        raise ValueError("ipTM-only runs require frame search")
+    if adaptive or frame_aware:
         settings.update(protenix_adaptive.protocol())
+        if frame_aware:
+            settings.update(
+                quadrature="adaptive-gl-frames-v2", iptm_search=protenix_adaptive.frame_protocol()
+            )
+            if iptm_only:
+                settings["scores"] = ["iptm"]
     else:
         settings.update(quadrature="Gauss-Legendre", steps=list(STEPS))
     return settings
+
+
+def _check_cuda(torch):
+    """Exercise CPU transfer, device allocation, kernels and synchronization in this process."""
+    if not torch.cuda.is_available():
+        raise RuntimeError("CUDA requested but unavailable")
+    matrix = torch.ones((256, 256), dtype=torch.float32).to("cuda")
+    if not bool(((matrix @ matrix) == 256).all().item()):
+        raise RuntimeError("CUDA matrix check returned incorrect values")
+    torch.cuda.synchronize()
+    print("CUDA computation passed on", torch.cuda.get_device_name(), flush=True)
 
 
 def main(argv=None):
@@ -130,15 +149,61 @@ def main(argv=None):
     parser.add_argument("--checkpoint", type=Path)
     parser.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
     parser.add_argument("--seed", type=int, default=0)
-    parser.add_argument("--adaptive", action="store_true", help="Use the prospective adaptive rule")
+    protocol = parser.add_mutually_exclusive_group()
+    protocol.add_argument(
+        "--iptm-diagnostic", type=Path, help="Replay grids from an adaptive report"
+    )
+    protocol.add_argument(
+        "--adaptive", action="store_true", help="Use the prospective adaptive rule"
+    )
+    protocol.add_argument(
+        "--frame-aware", action="store_true", help="Split adaptive ipTM panels at alignment changes"
+    )
+    parser.add_argument(
+        "--iptm-only", action="store_true", help="Only re-evaluate ipTM with --frame-aware"
+    )
     parser.add_argument("--output", type=Path)
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args(argv)
-    settings = gate_settings(args.adaptive, args.device, args.seed, args.synthetic)
+    if args.iptm_only and not args.frame_aware:
+        parser.error("--iptm-only requires --frame-aware")
+    adaptive = args.adaptive or args.frame_aware
+    settings = gate_settings(
+        adaptive,
+        args.device,
+        args.seed,
+        args.synthetic,
+        frame_aware=args.frame_aware,
+        iptm_only=args.iptm_only,
+    )
+    if args.iptm_diagnostic:
+        from igv import protenix_switches as switches
+
+        if not args.features or not args.output or args.synthetic:
+            parser.error("Use --features and a new --output for the diagnostic")
+        original = json.loads(args.iptm_diagnostic.read_text())
+        settings = gate_settings(True, args.device, args.seed, False)
+        if any(original["settings"].get(k) != v for k, v in settings.items()):
+            parser.error("Expected a matching adaptive Gate A report")
+        settings = dict(
+            model=MODEL,
+            protenix=VERSION,
+            device=args.device,
+            seed=args.seed,
+            synthetic=False,
+            scores=["iptm"],
+            diagnostic="frozen-grid-switch-v1",
+            order=switches.ORDER,
+            depth=switches.DEPTH,
+            max_probes=switches.MAX_PROBES,
+            max_switches=switches.MAX_SWITCHES,
+        )
     if args.dry_run:
         print(json.dumps(settings, indent=2))
+        if args.iptm_diagnostic:
+            return 0
         print("Require matching forward scores and expected FP32 gradients.")
-        if args.adaptive:
+        if adaptive:
             print(
                 "Both grids need <5% global and <1% summed local error, with <5% L1 drift per stream."
             )
@@ -154,6 +219,8 @@ def main(argv=None):
         parser.error("Missing --features file")
     label = "smoke" if args.synthetic else f"gate_a_{args.features.stem}"
     suffix = "_adaptive" if args.adaptive else ""
+    if args.frame_aware:
+        suffix = "_frames_iptm" if args.iptm_only else "_frames"
     output = args.output or Path("results") / f"protenix_{label}{suffix}.json"
     progress = Path(str(output) + ".partial.jsonl")
     if {output.resolve(), provenance.sidecar_path(output).resolve(), progress.resolve()} & {
@@ -162,6 +229,13 @@ def main(argv=None):
         parser.error("Output must be distinct from input files")
 
     inputs = {"checkpoint_sha256": _sha256(args.checkpoint)}
+    if args.iptm_diagnostic:
+        if any(
+            p.exists() or p.is_symlink()
+            for p in (output, progress, provenance.sidecar_path(output))
+        ):
+            parser.error("Choose a fresh diagnostic output")
+        inputs["report_sha256"] = _sha256(args.iptm_diagnostic)
     if inputs["checkpoint_sha256"] != CHECKPOINT_SHA256:
         parser.error(f"Expected {MODEL} checkpoint with SHA256 {CHECKPOINT_SHA256}")
     os.environ["LAYERNORM_TYPE"] = "torch"
@@ -171,8 +245,13 @@ def main(argv=None):
     except ImportError as exc:
         parser.error(f"{exc}. Use the isolated Protenix image or scripts/check_protenix_head.sh")
 
-    if args.device == "cuda" and not torch.cuda.is_available():
-        parser.error("CUDA requested but unavailable")
+    if args.device == "cuda":
+        try:
+            _check_cuda(torch)
+        except RuntimeError as exc:
+            # Only this exit code permits a fresh container before any model work.
+            print(f"CUDA preflight failed before model load: {exc}", file=sys.stderr, flush=True)
+            return os.EX_TEMPFAIL
     if args.device == "cpu":
         torch.set_num_threads(1)
     bundle = (
@@ -211,22 +290,47 @@ def main(argv=None):
     }
     output.parent.mkdir(parents=True, exist_ok=True)
 
+    if args.iptm_diagnostic:
+        if original["arm"] != arm or original["tokens"] != len(seam.s):
+            parser.error("Diagnostic input does not match original arm")
+        with progress.open("x") as journal:
+
+            def save(item):
+                print(json.dumps(item, allow_nan=False), file=journal, flush=True)
+                print(args.features.stem, item["primary"]["b"], len(item["switches"]), flush=True)
+
+            result = switches.diagnose(model, seam, original["scores"]["iptm"], save)
+        report = dict(settings=settings, arm=arm, tokens=len(seam.s), diagnostic=result)
+        output.write_text(json.dumps(report, allow_nan=False, indent=2) + "\n")
+        provenance.write(
+            output, "protenix_iptm_diagnostic", inputs=inputs, params=settings, arm=arm
+        )
+        progress.unlink()
+        return 0
+
     def record(name, row):
         with progress.open("a") as f:
             f.write(json.dumps({name: row}, allow_nan=False) + "\n")
         print(name, row["status"], row.get("reason", ""), flush=True)
 
-    if args.adaptive:
+    if adaptive:
         progress.write_text(json.dumps(dict(settings=settings, inputs=inputs, arm=arm)) + "\n")
-    report = run_gate(model, seam, adaptive=args.adaptive, record=record if args.adaptive else None)
+    report = run_gate(
+        model,
+        seam,
+        adaptive=adaptive,
+        record=record if adaptive else None,
+        frame_aware=args.frame_aware,
+        iptm_only=args.iptm_only,
+    )
     report.update(settings=settings, arm=arm, tokens=len(seam.s), atoms=seam.x_pred.shape[1])
     output.write_text(json.dumps(report, allow_nan=False, indent=2) + "\n")
     provenance.write(output, "protenix_gate_a" + suffix, inputs=inputs, params=settings, arm=arm)
-    if args.adaptive:
+    if adaptive:
         progress.unlink()
     label = "Synthetic smoke" if args.synthetic else "Single case"
     print(f"{label} {report['status']}  {output}")
-    if not args.adaptive:
+    if not adaptive:
         for name, row in report["scores"].items():
             print(name, row["status"], row.get("reason", ""))
     return {"PASS": 0, "FAIL": 1, "INCONCLUSIVE": 2}[report["status"]]

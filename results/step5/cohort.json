@@ -1,0 +1,53 @@
+{
+  "primary": {
+    "measured": 379,
+    "positive": 67,
+    "negative": 312,
+    "upper_bound": 67,
+    "colabfold_pairs": 66
+  },
+  "by_target": {
+    "IL7Ra": {
+      "measured": 94,
+      "positive": 31,
+      "negative": 63,
+      "upper_bound": 31,
+      "colabfold_pairs": 30
+    },
+    "InsulinR": {
+      "measured": 95,
+      "positive": 18,
+      "negative": 77,
+      "upper_bound": 18,
+      "colabfold_pairs": 18
+    },
+    "Mdm2": {
+      "measured": 96,
+      "positive": 55,
+      "negative": 41,
+      "upper_bound": 41,
+      "colabfold_pairs": 39
+    },
+    "Pdl1": {
+      "measured": 95,
+      "positive": 12,
+      "negative": 83,
+      "upper_bound": 12,
+      "colabfold_pairs": 12
+    },
+    "TrkA": {
+      "measured": 95,
+      "positive": 6,
+      "negative": 89,
+      "upper_bound": 6,
+      "colabfold_pairs": 6
+    }
+  },
+  "removed_egfr_overlap": 0,
+  "measured": 475,
+  "positive": 122,
+  "negative": 353,
+  "upper_bound": 108,
+  "colabfold_pairs": 105,
+  "native_protenix_pairs": null
+}

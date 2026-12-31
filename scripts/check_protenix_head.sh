@@ -20,11 +20,19 @@ uv pip install --python "$python" --torch-backend cpu \
     rdkit==2025.9.3 ml_collections==1.1.0 pytest==9.2.0
 export IGV_TEST_PROTENIX=1 PYTHONPATH="$PWD/src:$source_dir" LAYERNORM_TYPE=torch
 "$python" -m pytest -q tests/test_protenix_*.py
-if [[ "${1:-}" == "--prepare" ]]; then
+if [[ "${1:-}" == "--prepare" || "${1:-}" == "--dimers" ]]; then
     uv pip install --python "$python" biotite==1.4.0 biopython==1.85 pandas==2.3.1 \
         pyyaml==6.0.2 modelcif==1.4 gemmi==0.6.7 pdbeccdutils==1.0.0 tqdm==4.67.1 \
         fair-esm==2.0.0 scikit-learn==1.7.1 requests
-    "$python" scripts/prepare_protenix_gate.py "${@:2}"
+    if [[ "$1" == "--dimers" ]]; then
+        "$python" scripts/19_capture_dimers.py
+        "$python" scripts/20_dimer_ig.py
+        "$python" scripts/22_verify_dimers.py
+    else
+        "$python" scripts/prepare_protenix_gate.py "${@:2}"
+    fi
+elif [[ "${1:-}" == "--subspace-smoke" ]]; then
+    "$python" scripts/18_subspace_ig.py "${@:2}"
 elif (( $# )); then
     "$python" scripts/protenix_gate_a.py --device cpu "$@"
 fi

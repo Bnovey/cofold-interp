@@ -1,0 +1,62 @@
+{
+  "argv": [
+    "scripts/protenix_gate_a.py",
+    "--device",
+    "cuda",
+    "--seed",
+    "0",
+    "--iptm-diagnostic",
+    "/inputs/3hfm.json",
+    "--checkpoint",
+    "/inputs/protenix_base_default_v1.0.0.pt",
+    "--features",
+    "/inputs/gate_a/3hfm.pt",
+    "--output",
+    "/reports/3hfm.json"
+  ],
+  "arm": {
+    "dataset": "3HFM",
+    "model": "protenix_base_default_v1.0.0",
+    "msa_mode": "single",
+    "synthetic": false
+  },
+  "created_utc": "2026-12-29T20:00:57+00:00",
+  "env": {
+    "boltz": null,
+    "cuda_available": true,
+    "gpu_count": 1,
+    "gpu_name": "NVIDIA A100-SXM4-80GB",
+    "gpu_total_gib": 79.2,
+    "hostname": "b1de5c4a07ce",
+    "platform": "Linux-6.8.0-1070-gcp-x86_64-with-glibc2.36",
+    "python": "3.12.16",
+    "torch": "2.7.1+cu126"
+  },
+  "git_commit": null,
+  "git_dirty": false,
+  "inputs": {
+    "checkpoint_sha256": "2b7d5a8b30494514fc47fd2271a16260528cdba170ba09cc112fdecd8f85ec04",
+    "features_sha256": "2f50a056670fecaaaed56fec41a23476f0f5457d6eb960b6d72fb298e5adc573",
+    "report_sha256": "b4cf2a8098071f0a8a2b3b69d289722aeaad1ac5e95664486d4714a2d953feb7"
+  },
+  "notes": null,
+  "output": "/reports/3hfm.json",
+  "params": {
+    "cycles": 10,
+    "depth": 8,
+    "device": "cuda",
+    "diagnostic": "frozen-grid-switch-v1",
+    "diffusion_steps": 200,
+    "max_probes": 192,
+    "max_switches": 32,
+    "model": "protenix_base_default_v1.0.0",
+    "order": 8,
+    "protenix": "1.1.0",
+    "scores": [
+      "iptm"
+    ],
+    "seed": 0,
+    "synthetic": false
+  },
+  "stage": "protenix_iptm_diagnostic"
+}

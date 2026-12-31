@@ -23,7 +23,10 @@ REFERENCE_SHA = "e95e6f68eb94395d3967723203c231006f10647c17e9cccd402cc936cffc788
 HOLDOUT_SHA = "92a6153cd4970117914d0767ee52838c860b1c9e6a05833b3f390bf502a2b3e1"
 
 
-def fixtures(holdout=False):
+FRAME_HOLDOUT_SHA = "d3a23d95d5a2817cd1cee12a9cccb73884b1d1d74de2af03aa9dccc1b5679b76"
+
+
+def fixtures(holdout=False, frame_holdout=False):
     from Bio.PDB import PDBParser
     from Bio.SeqUtils import seq1
 
@@ -36,6 +39,13 @@ def fixtures(holdout=False):
                 raise ValueError(f"Unexpected residue in chain {cid}")
             result[cid] = seq
         return result
+
+    if frame_holdout:
+        raw = (RAW / "4fqi_hlab.pdb").read_bytes()
+        if hashlib.sha256(raw).hexdigest() != FRAME_HOLDOUT_SHA:
+            raise ValueError("4FQI source changed")
+        yield "4fqi_hl", "4FQI_HL", chains(raw, "HL"), raw
+        return
 
     if holdout:
         raw = (RAW / "3hfm.pdb").read_bytes()
@@ -97,7 +107,7 @@ def prepare_ccd(root):
     return _sha256(path)
 
 
-def prepare(root, holdout=False):
+def prepare(root, holdout=False, frame_holdout=False):
     import numpy as np
     import torch
     from protenix.data.inference.infer_dataloader import InferenceDataset
@@ -109,7 +119,7 @@ def prepare(root, holdout=False):
     if _sha256(checkpoint) != CHECKPOINT_SHA256:
         raise ValueError(f"Unexpected base checkpoint at {checkpoint}")
     ccd_sha = prepare_ccd(root)
-    cases = list(fixtures(holdout))
+    cases = list(fixtures(holdout, frame_holdout))
     records = [
         {
             "name": case,
@@ -191,8 +201,10 @@ def prepare(root, holdout=False):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--holdout", action="store_true", help="Prepare only the unseen 3HFM case")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--frame-holdout", action="store_true", help="Prepare only 4FQI H and L")
+    mode.add_argument("--holdout", action="store_true", help="Prepare only the unseen 3HFM case")
     args = parser.parse_args()
     with tempfile.TemporaryDirectory() as root:
         os.environ["PROTENIX_ROOT_DIR"] = root
-        prepare(Path(root), args.holdout)
+        prepare(Path(root), args.holdout, args.frame_holdout)

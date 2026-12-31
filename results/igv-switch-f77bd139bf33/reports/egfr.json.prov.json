@@ -1,0 +1,62 @@
+{
+  "argv": [
+    "scripts/protenix_gate_a.py",
+    "--device",
+    "cuda",
+    "--seed",
+    "0",
+    "--iptm-diagnostic",
+    "/inputs/egfr.json",
+    "--checkpoint",
+    "/inputs/protenix_base_default_v1.0.0.pt",
+    "--features",
+    "/inputs/gate_a/egfr.pt",
+    "--output",
+    "/reports/egfr.json"
+  ],
+  "arm": {
+    "dataset": "adaptyv_egfr_r2/begonia.sp.13.EGFR_l88_s11832_mpnn1_model2",
+    "model": "protenix_base_default_v1.0.0",
+    "msa_mode": "single",
+    "synthetic": false
+  },
+  "created_utc": "2026-12-29T19:52:03+00:00",
+  "env": {
+    "boltz": null,
+    "cuda_available": true,
+    "gpu_count": 1,
+    "gpu_name": "NVIDIA A100-SXM4-80GB",
+    "gpu_total_gib": 79.2,
+    "hostname": "ada98edee56f",
+    "platform": "Linux-6.8.0-1070-gcp-x86_64-with-glibc2.36",
+    "python": "3.12.16",
+    "torch": "2.7.1+cu126"
+  },
+  "git_commit": null,
+  "git_dirty": false,
+  "inputs": {
+    "checkpoint_sha256": "2b7d5a8b30494514fc47fd2271a16260528cdba170ba09cc112fdecd8f85ec04",
+    "features_sha256": "c07e62b09a3b04183888528b5b65043b7c942130b59ed469437c231d15f1e401",
+    "report_sha256": "dfcd5679a812274c5b0f4cc44075c3dcaa08750ad91ce9071c62d3ffc17f1097"
+  },
+  "notes": null,
+  "output": "/reports/egfr.json",
+  "params": {
+    "cycles": 10,
+    "depth": 8,
+    "device": "cuda",
+    "diagnostic": "frozen-grid-switch-v1",
+    "diffusion_steps": 200,
+    "max_probes": 192,
+    "max_switches": 32,
+    "model": "protenix_base_default_v1.0.0",
+    "order": 8,
+    "protenix": "1.1.0",
+    "scores": [
+      "iptm"
+    ],
+    "seed": 0,
+    "synthetic": false
+  },
+  "stage": "protenix_iptm_diagnostic"
+}

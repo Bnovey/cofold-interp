@@ -1,7 +1,9 @@
 # Stage 0 · Protenix confidence head and IG validation
 
-**Current decision, 2026-12-29.** [Adaptive Gate A](#adaptive-gate-a-results)
-passed 13 of 15 checks. The two ipTM failures keep Step 5 on hold.
+**Current decision, 2026-12-30 UTC.** [Gate A passed](#four-case-validation-results).
+All eight new checks and 12 unchanged controls passed. The [Step 5 CPU check](#step-5-local-subspace-check)
+and [primary dimer experiment](STAGE0_DIMERS.md) passed. The dimer study
+paused on entry to the secondary gPDE check.
 The [introductory guide](../docs/PROTENIX.md) explains the model, the
 scores and the distinction between completeness and stable attributions.
 
@@ -598,3 +600,217 @@ The JSON reports contain the settings and scalar measurements. Each
 `.prov.json` sidecar records the environment and input hashes. The CUDA
 container had no Git metadata, so the manifest identifies the exact source
 files sent to the VM.
+
+## ipTM frame-switch diagnostic
+
+This is a retrospective check of the two failures above. It cannot turn
+either result into a Gate A pass. Prepare the two-case archive locally with
+`python3 scripts/cloud/protenix_gcp.py --iptm-diagnostic`. The paid mode adds
+`--run --discard-local-ssd` and caps the remote command at 35 minutes.
+It uses the saved primary panels and their exact halves, skipping the
+discarded parents. The launcher checks the feature bytes against the prior
+manifest and checks the new endpoints, panel residuals, integrated sums
+and L1 norms against the adaptive reports.
+
+[The diagnostic](../src/igv/protenix_switches.py) records which valid
+alignment row wins at each boundary and GL8 node. Row indices count valid
+frames from zero. They are not PDB residue numbers. When adjacent samples
+disagree, bisect the bracket eight times and interpolate the competing
+scores to estimate the crossing. If a third row wins during bisection,
+follow both changes. The per-case limits are 192 extra forward probes
+and 32 gradient jumps. The report flags budget exhaustion. A short-lived
+winner between samples with the same winner can go undetected.
+
+At a crossing, differentiate the incoming row minus the outgoing row
+with respect to z and multiply elementwise by the path displacement.
+That gives the jump in the signed IG integrand. Its contribution to
+quadrature error is the jump times the excess quadrature weight after
+the crossing compared with the actual length after it. Sum these signed
+estimates before taking absolute values.
+
+- For EGFR compare the observed primary minus refined tensor with the
+  predicted difference. Divide the L1 norm left over by the refined norm.
+- For 3HFM subtract the predicted signed error separately on each refined
+  panel. Sum the absolute remainders and divide by the absolute score change.
+
+These remainders measure how well a step approximation explains the
+original errors. Smooth variation, missed switches and crossing-location
+uncertainty can all contribute to the remainder. Neither remainder is a
+validation measurement for a new integration rule.
+
+### Findings on 2026-12-29
+
+Both failures reproduced within the replay tolerances. Neither probe budget
+was exhausted. The [EGFR trace](../results/igv-switch-f77bd139bf33/reports/egfr.json)
+shows 10 switches. Two near 0.215 and 0.335 fall in the interval with the
+largest map difference (0.15–0.40). Across the whole path, subtracting
+the estimated switch contribution from the difference between the two
+signed maps leaves an L1 norm of 0.02668 out of 0.45130. Relative to the
+refined map, the original drift was 7.472% and the remainder was 0.442%.
+
+The [3HFM trace](../results/igv-switch-f77bd139bf33/reports/3hfm.json)
+shows eight switches. Three near 0.440, 0.473 and 0.566 occur in the
+problem interval (0.40–0.70). Their estimated signed error was −0.010461
+versus −0.010613 observed there. Across all refined intervals the sum of
+absolute residuals was 1.724% of the score change. After accounting for
+the jumps the remainder was 0.024%.
+
+The [input manifest](../results/igv-switch-f77bd139bf33/reports/SHA256SUMS)
+matched the local files. We independently checked the switch brackets,
+GL8 weights, signed scalar estimates and local totals from the traces.
+The GPU computed the tensor norms before discarding the maps. The VM
+ran from 19:34:12 to 20:01:53 UTC and GCP confirmed shutdown.
+
+**Decision.** Keep Gate A at 13/15. The next candidate is to locate
+winner changes before integration and split the path there, retaining
+the native maximum. Specify the search budget, validation grid and fresh
+test case before running another validation. All three cases have now
+informed method development.
+
+## Prospective ipTM integration at frame changes
+
+Frozen on 2026-12-29 before evaluating the new rule. Use seed 0 and the
+same checkpoint, native maximum, per-channel mean baseline, fixed coordinates,
+masks, FP32 replay and signed FP64 integration. No diagnostic traces or
+previous crossing locations are inputs.
+
+1. Probe the winning valid alignment row at the 129 points k/128 and the
+   existing panel boundaries. For adjacent winners that differ, bisect
+   eight times, following both sides if a third winner appears. Use the
+   midpoint of each final bracket as an integration boundary. There are
+   133 initial probes and at most 192 extra probes. More than 24 changes
+   or exceeding the probe budget fails the check. Equal sampled winners
+   can still conceal a brief intervening change.
+2. Charge these boundaries against the original 24 splits. Spend remaining
+   splits on the worst local residual as before. Evaluate the true maximum
+   at every node. Freeze the resulting GL8 panels and independently bisect
+   each once with fresh GL8 nodes. No retries. Both grids need global error
+   below 5% and summed absolute panel error below 1%. Signed attribution
+   drift must be below 5% for each active stream. The 888-node cap remains.
+3. Recheck ipTM on 1VFB, EGFR and 3HFM. Use the unchanged adaptive method
+   for the other four scores, retaining their 12 original results. Test
+   all five scores on a new numerical holdout, the H and L chains alone
+   from the cached 4FQI structure. This short two-chain case tests numerical
+   behavior on a different input, not binding or target generalization.
+   Require all eight new checks and the 12 unchanged checks. Missing,
+   failed or inconclusive evidence keeps Step 5 on hold. Historical
+   failures stand regardless of the outcome.
+
+### Running the four-case check
+
+With the three earlier inputs and pinned checkpoint in place, run the
+following locally from the project root. The first command needs the
+cached `data/raw/4fqi_hlab.pdb`. It extracts only H and L in that order
+(230 tokens total). The second command checks the tensor digests and
+the 12 prior control results, then builds the private transfer archive.
+Neither command starts a VM.
+
+```sh
+bash scripts/check_protenix_head.sh --prepare --frame-holdout
+python3 scripts/cloud/protenix_gcp.py --frame-aware
+```
+
+The paid run adds `--run --discard-local-ssd` to the second command and
+caps the remote command at 90 minutes. It writes a new results directory.
+The case runner accepts `--frame-aware` for all scores and an additional
+`--iptm-only` for the three previous cases. The legacy `--adaptive` option
+continues to reproduce the first adaptive protocol.
+
+Each new ipTM report records the probe locations, winning valid-row
+indices and final brackets under `scores.iptm.adaptive.frame_search`.
+The verifier reconstructs the search and both integration grids from the
+trace. The dry run, synthetic tests and trained CPU fixture exercise
+the implementation. Only the four-case CUDA run can validate the change.
+
+### First launch of the four-case check
+
+On 2026-12-29 the original zone lacked capacity. A temporary A100 80 GB
+in us-central1-a started at 22:58 UTC and was deleted with its boot disk
+by 23:13 UTC. The container identified the GPU, then the first case logged
+an NVML initialization warning and CUDA reported the device busy or
+unavailable when transferring the model. No forward pass or IG measurement
+was completed. The underlying reason for loss of device access is unknown.
+This is an infrastructure failure. The previous numerical result stands.
+
+The case process now checks GPU memory transfer, matrix multiplication
+and synchronization before loading weights. Only a failed preflight can
+start a fresh container, at most twice within the same command cap and
+before any model work on that case. Numerical failures never trigger a retry.
+
+## Four-case validation results
+
+**Gate A passed on 2026-12-30 UTC.** The run on the original 80 GB A100
+in us-central1-c completed all eight planned checks. It included one
+ipTM check for each earlier case and all five scores for the new 4FQI
+H/L case. We separately reverified the 12 unchanged non-ipTM results
+from the [first adaptive run](#adaptive-gate-a-results). Together these
+cover all 20 score–case combinations. The original 13/15 result stands.
+
+All errors and drift values below are percentages. P and R denote
+primary and refined grids. Global error measures the mismatch in the total,
+local error sums absolute panel residuals, and drift compares the signed
+attribution maps. The limits are 5%, 1% and 5% respectively. The
+switch count includes only observed changes. Other scores skip that scan.
+
+| Case | Score | Switches | Nodes | Global P | Local P | Global R | Local R | z drift | s drift |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| [1VFB](../results/igv-gate-44d0d92272dd/reports/1vfb.json) | iptm | 6 | 264 | 0.031705 | 0.069134 | 0.018300 | 0.059759 | 0.005124 | — |
+| [EGFR](../results/igv-gate-44d0d92272dd/reports/egfr.json) | iptm | 10 | 360 | 0.000500 | 0.001980 | 0.000715 | 0.002352 | 0.000468 | — |
+| [3HFM](../results/igv-gate-44d0d92272dd/reports/3hfm.json) | iptm | 8 | 312 | 0.001040 | 0.003187 | 0.000482 | 0.003613 | 0.002919 | — |
+| [4FQI_HL](../results/igv-gate-44d0d92272dd/reports/4fqi_hl.json) | iptm | 8 | 312 | 0.367479 | 0.367644 | 0.003645 | 0.007684 | 0.309979 | — |
+| [4FQI_HL](../results/igv-gate-44d0d92272dd/reports/4fqi_hl.json) | gpde | — | 120 | 0.291058 | 0.386630 | 0.002436 | 0.002731 | 0.523208 | — |
+| [4FQI_HL](../results/igv-gate-44d0d92272dd/reports/4fqi_hl.json) | complex_pde | — | 120 | 0.132873 | 0.132935 | 0.004569 | 0.004921 | 0.143792 | — |
+| [4FQI_HL](../results/igv-gate-44d0d92272dd/reports/4fqi_hl.json) | pae_interface | — | 120 | 0.338297 | 0.661088 | 0.022895 | 0.023573 | 0.417189 | — |
+| [4FQI_HL](../results/igv-gate-44d0d92272dd/reports/4fqi_hl.json) | plddt_interface | — | 120 | 0.192464 | 0.193929 | 0.006965 | 0.007539 | 0.315959 | 0.096633 |
+
+The two earlier failures cleared their original thresholds. EGFR pair
+attribution drift was 0.000468% after 10 detected switches. Refined
+local error on 3HFM was 0.003613% after eight switches. On the new
+holdout the largest local error was 0.661088% for primary interface PAE.
+
+The [manifest](../results/igv-gate-44d0d92272dd/reports/SHA256SUMS)
+matched the local inputs and source. The verifier checked provenance,
+endpoint agreement, dependencies, the recorded search and both grids,
+panel residuals and signed-map norms. The VM ran from 00:15:48 to
+01:08:27 UTC. The runner requested local SSD discard and GCP confirmed
+the stopped state.
+
+These checks support numerical attribution on four fixed inputs with
+one seed. They do not establish how well the method generalizes or
+whether it predicts experimental binding. Step 5 requires enough matched
+examples to evaluate that question. The later [dimer analysis](STAGE0_DIMERS.md) addresses the separate residual criterion.
+
+## Step 5 local subspace check
+
+On 2026-12-30 UTC the [CPU runner](../scripts/18_subspace_ig.py) passed
+with the trained base checkpoint, the eight-token artificial fixture,
+seed 0 and fixed-coordinate ipTM. It used a five-dimensional PCA basis
+fitted to that same fixture and one random orthonormal basis of equal rank
+(seed 73). These are numerical controls. Neither identifies a physical
+property or tests generalization.
+
+The split uses the [same adaptive panels](../src/igv/protenix_adaptive.py)
+as the native calculation, including frame changes. Each panel contributes
+two signed maps per basis, one value per ordered pair. Discarded panels
+contribute nothing. The two maps must sum to native IG on each grid
+(relative tolerance 1e−9, absolute tolerance 1e−10). Separately, each map
+must change by less than 5% in relative L1 under refinement. A missing
+scale is inconclusive. Native Gate A status remains separate.
+
+The run used 144 quadrature nodes. The endpoint change was −0.002188303.
+The refined native sum was −0.002188302. Both bases met the accounting
+tolerance on both grids. The largest map drift was 0.00281%. This check
+does not count toward Gate 0. The next test needs directions fitted on
+separate development examples and validated against structural labels.
+
+Run from the repository root with the local checkpoint, Git, uv and
+network access for the pinned upstream environment.
+
+```sh
+bash scripts/check_protenix_head.sh --subspace-smoke \
+  --checkpoint data/protenix/protenix_base_default_v1.0.0.pt
+```
+
+This writes [the smoke report](../results/stage0_subspace_smoke.json) and its provenance
+sidecar. For analytic checks without upstream Protenix, run
+`PYTHONPATH=src python3 -m pytest -q tests/test_subspace_ig.py` with PyTorch.

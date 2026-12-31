@@ -1,0 +1,41 @@
+{
+  "argv": [
+    "scripts/22_verify_dimers.py",
+    "--iptm-only"
+  ],
+  "arm": {
+    "fit": [
+      "1G6U",
+      "1UTG"
+    ],
+    "model": "protenix_base_default_v1.0.0",
+    "msa_mode": "single",
+    "random_seed": 73,
+    "seed": 0,
+    "test": [
+      "2ZTA",
+      "1AFO",
+      "1ROP"
+    ]
+  },
+  "created_utc": "2026-12-31T02:38:27+00:00",
+  "env": {
+    "boltz": null,
+    "cuda_available": false,
+    "hostname": "Mac",
+    "platform": "macOS-15.5-arm64-arm-64bit",
+    "python": "3.12.6",
+    "torch": "2.7.1"
+  },
+  "git_commit": "c96e070fa672f564cf45bbbc050c51af4c13ae8a",
+  "git_dirty": true,
+  "inputs": {
+    "report": "1c1fe219ca5350276b96dc76d63f6bcb026a9165a1cce5093455bd67d2541fec"
+  },
+  "notes": null,
+  "output": "results/step5/cross_chain.json",
+  "params": {
+    "iptm_only": true
+  },
+  "stage": "dimer_probe_sensitivity"
+}

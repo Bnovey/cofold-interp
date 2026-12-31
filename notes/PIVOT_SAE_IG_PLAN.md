@@ -3,20 +3,35 @@
 Original plan dated 2026-12-27, based on `6aacd73`.
 See the [model diagram and roadmap](../docs/PROTENIX.md) for an introduction.
 
-Status: **Stage 0 paused. Adaptive Gate A passed 13 of 15 checks on 2026-12-29.**
-The [CPU audit](PROTENIX_STAGE0.md) and [EGFR baselines](BINDER_BASELINES.md)
-are complete. In the [two CUDA cases](PROTENIX_STAGE0.md#gate-a-results-on-gcp),
-replay and gradient checks passed for every score. Only 2 of 10 score-case
-combinations met both completeness thresholds. Gate 0 remains unmet.
-The [1VFB diagnostic](PROTENIX_STAGE0.md#1vfb-completeness-diagnostic)
-on 2026-12-29 localized the failure to numerical integration. The fixed
-rules undersample changes in the maximizing ipTM row and an early gPDE peak.
-The [prospective amendment](PROTENIX_STAGE0.md#adaptive-gate-a) adds a
-bounded integration rule, a separate attribution stability check and 3HFM
-as a holdout. [CUDA results](PROTENIX_STAGE0.md#adaptive-gate-a-results)
-show all 15 global completeness checks passed on both grids. EGFR ipTM
-failed attribution stability and 3HFM ipTM failed the refined local error
-check. Step 5 and SAE training remain on hold.
+## Current investigation · Stage 0, Step 5
+
+**Paused 2026-12-30 UTC.** The [small-dimer ipTM test](STAGE0_DIMERS.md)
+passed the residual criterion for Gate 0 branch (b). This is a limited
+feasibility result. Secondary gPDE checks and the native Protenix
+binding comparison are unfinished. See the [expanded cohort audit](BINDER_BASELINES.md#step-5-expansion--watson-assay-audit).
+
+**What does Protenix use when it gives a complex high confidence?** Start
+with a narrower question. How much of the change in ipTM can we trace to
+pair features that encode distances and burial? Is the remaining contribution
+stable, and does it help distinguish measured binding from non-detection
+when the model is equally confident?
+
+- **Numerical check complete.** [Gate A passed](PROTENIX_STAGE0.md#four-case-validation-results)
+  on four fixed inputs across five scores. This validates the integration
+  method on those inputs. It says nothing yet about experimental binding.
+- **Primary ipTM result.** The [dimer experiment](STAGE0_DIMERS.md) found
+  substantial and stable attribution outside the eight selected directions
+  on all three test cases. Adding the three structural probes to five PCs
+  changed the absolute residual fraction by at most 1.12 percentage points.
+  In particular the distance probe generalized poorly to 1ROP cross-chain
+  pairs. The residual may still contain unmeasured geometry.
+- **The binding question remains open.** No SAE has been trained. Generation
+  studies and publication work are deferred. The [broader framework](../docs/MODEL_EVALUATION.md)
+  is background for later stages.
+
+See [next actions](#9-immediate-next-steps). Sections 1–5 preserve the
+original rationale and hypotheses. Section 6 records the protocol and
+amendments. Later stages are conditional.
 
 > `notes/PLAN.md` is the original proposal and remains unmodified. This document
 > records the post-Phase-5 strategic discussion, honest critique, model
@@ -301,9 +316,9 @@ Every GPU spend is gated behind a cheap falsifiable check, following the
 discipline established in Phase 5.
 
 ### Stage 0 — De-Risking, Environment, Dataset & Subspace-IG Pre-Gate
-**Cost:** Local (free) + **~$3–5 A100** | **Goal:** Prove the Protenix-v1 seam
-works, establish honest wet-lab binder baselines, and test H1/H2/H3 with cheap
-PCA/linear probes *before* training any SAE.
+**Goal.** Verify confidence replay, establish experimental baselines and
+test linear explanations before training any SAE. See the [budget note](#8-budget--timeline-estimate)
+before planning more GPU work.
 
 **Amendment, 2026-12-27, before trained-model runs.** The original Gate A
 required nonzero gradients on both streams for every score. The [CPU audit](PROTENIX_STAGE0.md)
@@ -349,7 +364,7 @@ feed single updates. Final singles do not feed back into pair updates.
    - Retain the single-target result as exploratory. Additional targets
      are needed for held-out evaluation and enough matched de novo pairs.
      AF2 confidence cannot establish which examples will have high Protenix ipTM.
-4. **Gate A-protenix (original and adaptive protocols both failed).**
+4. **Gate A-protenix (passed after splitting at frame changes).**
    - [Adaptive results, 2026-12-29](PROTENIX_STAGE0.md#adaptive-gate-a-results).
      All 15 totals passed. EGFR ipTM attribution drift was 7.47% (limit 5%).
      Refined 3HFM ipTM local error was 1.72% (limit 1%).
@@ -384,26 +399,94 @@ feed single updates. Final singles do not feed back into pair updates.
      full change. Require <5% relative L1 change in signed attributions
      separately for each active stream. A failed or inconclusive result,
      missing case or incomplete run keeps Step 5 on hold.
-5. **Subspace-IG Pre-Gate (on hold, original cost estimate ~$3–4).**
-   - Run frozen Protenix-v1 (`base` with MSA `env`/`all`/single-seq, plus
-     `mini_esm`) on **~50–100 wet-lab binder successes vs. high-`ipTM` failures**
-     (matched on target & `ipTM` range!) plus `1JTG` WT + 10 SKEMPI mutants (5
-     hot spots, 5 neutral).
-   - Decompose `s` and interface `z` via PCA/SVD + linear biophysical probes
-     into **(i) geometry/burial subspace** vs. **(ii) orthogonal residual
-     subspace**.
-   - Measure:
-     - What fraction of `ipTM`/`gPDE` IG through `z` lives in the geometry subspace vs.
-       orthogonal subspace?
-     - Do `base` (MSA) vs. `mini_esm` (no MSA) differ in how much mutational
-       shift $\|\Delta s\|, \|\Delta z\|$ survives to the confidence head (early
-       readout on **H1**)?
-     - Does even coarse subspace-IG (e.g., epitope-contact mass vs. off-epitope
-       / hydrophobic-burial mass) separate wet-lab successes from high-`ipTM`
-       failures?
+   - **Second amendment, 2026-12-29.** [Split ipTM at detected alignment
+     changes](PROTENIX_STAGE0.md#prospective-iptm-integration-at-frame-changes).
+     Recheck ipTM on the three existing inputs and run all five scores
+     on the previously unseen 4FQI heavy and light chain pair. Require
+     all eight new checks plus the 12 unchanged, verified non-ipTM results.
+     The numerical thresholds and historical decisions stay fixed.
+
+#### Step 5 · Subspace IG
+
+**5a · Numerical check passed on an artificial input.** The [trained CPU
+check](PROTENIX_STAGE0.md#step-5-local-subspace-check) verified the split
+on both grids. The [real-dimer results](STAGE0_DIMERS.md) cover ipTM.
+
+Start with fixed-coordinate ipTM
+and the full directed pair representation `z`. Keep the spatial mean
+baseline, masks, coordinates, `s_inputs` and frame-aware path from Gate A.
+There is no gradient from final `s` to ipTM at this boundary. Repeat with
+gPDE after the ipTM check, using its own adaptive path.
+
+For each directed pair, let Δz be the change from baseline, G the integrated
+gradient before multiplying by Δz, and B a matrix of orthonormal rows.
+Compute two signed contributions.
+
+```text
+inside  = dot(Δz Bᵀ, G Bᵀ)
+outside = dot(Δz − (Δz Bᵀ) B, G)
+inside + outside = dot(Δz, G)
+```
+
+The [implementation](../src/igv/subspace_ig.py) projects each panel before
+multiplication, discards superseded panels and accumulates both maps on
+each grid. The saved Gate A totals cannot reconstruct G. Check native
+completeness and stability as before. Separately check that each split
+sums back to native IG and that each signed pair map changes by <5% in
+relative L1 on refinement. A zero reference norm is inconclusive. Include
+diagonal, same-chain and distant pairs in the total. Break out interface
+pairs only after accounting for the whole score.
+
+**5b · Test what the directions encode.** The [probe measurements](STAGE0_DIMERS.md#probe-results) are complete for the small-dimer test. Use five principal components
+(PCs) as a variance baseline and random orthonormal directions of equal
+rank as a control. Fit separate linear probes for representative-atom
+distance and residue burial, then orthonormalize their coefficient vectors
+in native channel units. For a directed pair (i,j), use the distance in Å
+between Protenix representative atoms and two separate burial labels, one
+for i and one for j. Compute burial as relative solvent accessibility in
+the isolated chain minus accessibility in the complex at the same predicted
+coordinates, using the [existing surface protocol](BINDER_BASELINES.md). Evaluate probe accuracy on unseen targets.
+Only describe a span as distance- or burial-related if it predicts those
+measurements out of sample. The first five PCs have no such meaning by
+default. A residual can reflect missing geometry, noise or other structure.
+
+Fit on development targets only. Freeze the descriptors, normalization,
+rank, random seeds, interface mask and evaluation rules before the held-out
+analysis. For each basis report signed sums and the fraction
+`Σ|outside| / (Σ|inside| + Σ|outside|)`, taking absolute values per directed
+pair. This fraction measures credit after pooling channels within a pair.
+Keep activation variance, signed attribution variance and this fraction
+separate. Specify the variance estimator, minimum useful effect and
+uncertainty rule before applying the original Gate 0 criteria below.
+
+**5c · Assemble the experimental comparison.** Aim for 25–50 distinct
+matched pairs (50–100 measured designs). The [EGFR audit](BINDER_BASELINES.md#step-5--matched-cohort-feasibility)
+found ten pairs at equal rounded AF2 ipTM. Even the best case for the
+current single-sequence Protenix arm needs at least 15 more pairs from
+other targets. The [additional cohort](BINDER_BASELINES.md#step-5-expansion--watson-assay-audit)
+contains four targets and 379 designs after exclusions. Its 66 provisional
+pairs use ColabFold. The Protenix count is unknown. Score eligible designs with each frozen configuration
+first. Match within target on that configuration's own high ipTM without
+reuse, before computing IG. Keep development examples out of evaluation.
+Record assay, detection threshold, missing measurements and exclusions.
+Use measured non-detection as the negative label.
+
+**5d · Test added information.** Compare confidence and the [structural
+panel](BINDER_BASELINES.md) with and without the IG summaries. Report
+within-pair differences and held-out AUROC for measured detection, with
+uncertainty clustered by target. Keep a single-target pilot exploratory.
+Report numerical exclusions by class and target. Insufficient data or
+unstable maps leave the decision open. Neither counts as evidence for
+or against an SAE.
+
+The original secondary comparisons remain pending. Compare base with
+single sequence, `env` and `all` MSAs and compare separately with
+`mini_esm`. The latter changes model as well as inputs. Retain the
+planned 1JTG reference and ten SKEMPI variants for the activation-shift
+analysis of `s` and `z`. Freeze the comparisons before evaluating them.
 
 > **GATE 0 (Go / No-Go before training any SAE):**
-> - **PASS:** Adaptive Gate A passes all three cases including attribution stability, **and** Subspace-IG
+> - **PASS:** Gate A passes the four-case protocol including attribution stability, **and** Subspace-IG
 >   reveals at least one non-trivial signal across (a) high-`ipTM` binder
 >   success vs. failure separation, (b) non-geometric / orthogonal IG variance,
 >   or (c) clear MSA vs. `mini_esm` activation/IG divergence.
@@ -554,7 +637,7 @@ design on real experimental outcomes, evaluated against tough baselines.
 
 ## 7. Mandatory Controls & Honesty Checks (Pre-Registered)
 
-Every figure and claim in the paper must clear these checks:
+Apply each control at the stage where it becomes relevant.
 
 | Control | Why It Is Mandatory |
 |---|---|
@@ -570,6 +653,12 @@ Every figure and claim in the paper must clear these checks:
 
 ## 8. Budget & Timeline Estimate
 
+**Historical estimates only.** The original table predates the extra
+diagnostics, frame search and independent refinement pass. Re-estimate
+from measured runtime per case and the number of eligible matched pairs
+before a new paid run. These numbers are neither actual spend nor a
+current budget authorization.
+
 | Stage | Est. Time | Est. GPU Spend (A100) | Cumulative |
 |---|---|---|---|
 | Stage 0 (Protenix seam, binder loader, Gate A, Subspace-IG) | 2–3 days | ~$3–5 | ~$5 |
@@ -578,19 +667,35 @@ Every figure and claim in the paper must clear these checks:
 | Stage 3 (Wet-lab binder filtering + conditional steering) | 3–4 days | ~$10–20 | ~$75 |
 | Stage 4 (Cross-model check on Boltz-2 / OpenFold3) | 2–3 days | ~$10–20 | ~$95 |
 
-Total expected GPU spend: **~$55–95**, with clear kill gates at **$5** (Gate 0),
+Original estimate of total GPU spend: **~$55–95**, with clear kill gates at **$5** (Gate 0),
 **$35** (Gate 1), and **$55** (Gate 2).
 
 ---
 
 ## 9. Immediate Next Steps
 
+- [x] Audit the EGFR matched sample and quantify the shortfall.
+- [x] Implement the two-way split on both adaptive grids and test the accounting.
+- [x] Fit distance and burial probes on two dimers. Test them on three
+  held-out dimers and compare with PCA and random directions.
+- [x] Record ipTM integration time, memory, completeness, signed-map drift
+  and the residual decision on both grids. [Branch (b) passed](STAGE0_DIMERS.md).
+- [x] Audit the additional assay cohort for exact sequence duplicates and
+  differences in experimental protocol.
+- [ ] When work resumes, finish the three secondary gPDE checks and verify
+  the full report. The paused checkpoint preserves all three ipTM results.
+- [ ] Before testing branch (a), freeze target splits, matching, effect
+  thresholds and uncertainty rules. Screen with native Protenix scores
+  and evaluate IG on eligible matched pairs.
+- [ ] The MSA and variant comparisons in branch (c) remain deferred.
+
+### Completed setup and numerical validation
+
 - [x] Inspect `bytedance/Protenix` (`v1.1.0`) source: verify `ConfidenceHead` seam,
   tensor shapes, FP32 rules, and Apache 2.0 v1 checkpoint URLs (`base`, `mini`,
   `mini_esm`).
 - [x] Check public releases. Jedryszek et al. released code and weights. PairSAE remains unconfirmed.
 - [x] Evaluate the first public binder dataset and record structural baselines.
-- [ ] Expand beyond EGFR before target-held-out or balanced matched analyses.
 - [x] Draft the isolated Dockerfile, confidence adapter and CPU tests.
 - [x] Verify trained checkpoint loading and frozen inference on synthetic CPU inputs.
 - [x] Implement Gate A and record the synthetic completeness failure.
@@ -599,4 +704,6 @@ Total expected GPU spend: **~$55–95**, with clear kill gates at **$5** (Gate 0
 - [x] Diagnose the 1VFB integration error with independent gradients, finite differences and local integration.
 - [x] Implement capped adaptive integration, signed attribution stability checks and a held-out 3HFM fixture locally.
 - [x] Validate all 15 score-case combinations on CUDA. Adaptive Gate A failed on two ipTM checks. The table above predates the additional validation cost.
-- [ ] Investigate ipTM on EGFR and 3HFM before Step 5. Keep the current results and thresholds fixed. Any further validation needs a separate prospective decision.
+- [x] Trace EGFR and 3HFM ipTM on the original grids and quantify the contribution of alignment switches.
+- [x] Implement bounded alignment search and split integration intervals at detected changes. Freeze the procedure, validation grid and 4FQI H/L holdout before testing.
+- [x] Validate the eight new score-case combinations on CUDA and verify the 12 prior controls before proceeding to Step 5.

@@ -1,0 +1,36 @@
+{
+  "argv": [
+    "scripts/18_subspace_ig.py",
+    "--checkpoint",
+    "data/protenix/protenix_base_default_v1.0.0.pt"
+  ],
+  "arm": {
+    "device": "cpu",
+    "model": "protenix_base_default_v1.0.0",
+    "pca_fit": "same_fixture",
+    "protenix": "1.1.0",
+    "random_seed": 73,
+    "rank": 5,
+    "score": "iptm",
+    "seed": 0,
+    "synthetic": true
+  },
+  "created_utc": "2026-12-30T03:49:11+00:00",
+  "env": {
+    "boltz": null,
+    "cuda_available": false,
+    "hostname": "Mac",
+    "platform": "macOS-15.5-arm64-arm-64bit",
+    "python": "3.12.6",
+    "torch": "2.7.1"
+  },
+  "git_commit": "c96e070fa672f564cf45bbbc050c51af4c13ae8a",
+  "git_dirty": true,
+  "inputs": {
+    "checkpoint_sha256": "2b7d5a8b30494514fc47fd2271a16260528cdba170ba09cc112fdecd8f85ec04"
+  },
+  "notes": null,
+  "output": "results/stage0_subspace_smoke.json",
+  "params": {},
+  "stage": "stage0_subspace_smoke"
+}
