@@ -1,6 +1,7 @@
 {
   "argv": [
-    "scripts/20_dimer_ig.py"
+    "scripts/20_dimer_ig.py",
+    "--resume"
   ],
   "arm": {
     "fit": [
@@ -17,7 +18,7 @@
       "1ROP"
     ]
   },
-  "created_utc": "2026-12-30T04:21:22+00:00",
+  "created_utc": "2026-12-31T02:52:01+00:00",
   "env": {
     "boltz": null,
     "cuda_available": false,
@@ -26,7 +27,7 @@
     "python": "3.12.6",
     "torch": "2.7.1"
   },
-  "git_commit": "c96e070fa672f564cf45bbbc050c51af4c13ae8a",
+  "git_commit": "f3a1393c7024daae21a9eb7a1f66aab8148159e9",
   "git_dirty": true,
   "inputs": {
     "1AFO": "70d1907bfece9408698829e8d73d1f8917a1aa38cd97012649c0a7441dc6e2b7",

@@ -1,0 +1,1292 @@
+{
+  "results": {
+    "4DJG": {
+      "base": 0.8708031177520752,
+      "frame": 68,
+      "models": {
+        "4": {
+          "ig": [
+            {
+              "feature": 235,
+              "local": -0.0013119078743926932,
+              "full_actual": -0.001995980739593506,
+              "ig": -0.04728414267934832,
+              "ig_agrees": true,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": -0.00014102458953857422,
+                  "original_frame_shift": -0.00014102458953857422,
+                  "winner": 68,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": -0.0008699893951416016,
+                  "original_frame_shift": -0.0008699893951416016,
+                  "winner": 68,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": -0.001995980739593506,
+                  "original_frame_shift": -0.001995980739593506,
+                  "winner": 68,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                }
+              ]
+            },
+            {
+              "feature": 422,
+              "local": -0.005054580378524893,
+              "full_actual": -0.005330204963684082,
+              "ig": -0.045154367797772946,
+              "ig_agrees": true,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": -0.0005095005035400391,
+                  "original_frame_shift": -0.0005095005035400391,
+                  "winner": 68,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": -0.0026139020919799805,
+                  "original_frame_shift": -0.0026139020919799805,
+                  "winner": 68,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": -0.005330204963684082,
+                  "original_frame_shift": -0.005330204963684082,
+                  "winner": 68,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                }
+              ]
+            },
+            {
+              "feature": 15,
+              "local": -0.002083429036246143,
+              "full_actual": -0.0020938515663146973,
+              "ig": -0.0329296692135814,
+              "ig_agrees": true,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": -0.00020903348922729492,
+                  "original_frame_shift": -0.00020903348922729492,
+                  "winner": 68,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": -0.0010561943054199219,
+                  "original_frame_shift": -0.0010561943054199219,
+                  "winner": 68,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": -0.0020938515663146973,
+                  "original_frame_shift": -0.0020938515663146973,
+                  "winner": 68,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                }
+              ]
+            }
+          ],
+          "activity": [
+            {
+              "feature": 304,
+              "local": -0.0036523311083324498,
+              "full_actual": -0.003113865852355957,
+              "ig": -0.029642612599904007,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 235,
+              "local": -0.0013119078743926932,
+              "full_actual": -0.001995980739593506,
+              "ig": -0.04728414267934832,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 295,
+              "local": 0.0016540343329525839,
+              "full_actual": 0.004039764404296875,
+              "ig": -0.005723794621186609,
+              "ig_agrees": false,
+              "local_agrees": true
+            }
+          ],
+          "control": [
+            {
+              "feature": 366,
+              "local": -0.0012366627369543057,
+              "full_actual": -0.001999795436859131,
+              "ig": 0.008746827388446626,
+              "ig_agrees": false,
+              "local_agrees": true
+            },
+            {
+              "feature": 507,
+              "local": 0.0017176910824068866,
+              "full_actual": 0.0016417503356933594,
+              "ig": 0.013999865919943823,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 115,
+              "local": -0.0004084418501402245,
+              "full_actual": -0.00045758485794067383,
+              "ig": -0.005005576513534663,
+              "ig_agrees": true,
+              "local_agrees": true
+            }
+          ]
+        },
+        "6": {
+          "ig": [
+            {
+              "feature": 432,
+              "local": -0.0011979140349978913,
+              "full_actual": -0.0013073086738586426,
+              "ig": -0.030670024444521982,
+              "ig_agrees": true,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": -0.00012093782424926758,
+                  "original_frame_shift": -0.00012093782424926758,
+                  "winner": 68,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": -0.0006269216537475586,
+                  "original_frame_shift": -0.0006269216537475586,
+                  "winner": 68,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": -0.0013073086738586426,
+                  "original_frame_shift": -0.0013073086738586426,
+                  "winner": 68,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                }
+              ]
+            },
+            {
+              "feature": 240,
+              "local": 0.0012544734826177542,
+              "full_actual": 0.00028967857360839844,
+              "ig": -0.0280076985561935,
+              "ig_agrees": false,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": 0.00011748075485229492,
+                  "original_frame_shift": 0.00011748075485229492,
+                  "winner": 68,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": 0.00040853023529052734,
+                  "original_frame_shift": 0.00040853023529052734,
+                  "winner": 68,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": 0.00028967857360839844,
+                  "original_frame_shift": 0.00028967857360839844,
+                  "winner": 68,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                }
+              ]
+            },
+            {
+              "feature": 21,
+              "local": -0.0023299859904742015,
+              "full_actual": -0.0026860833168029785,
+              "ig": -0.02706361498154828,
+              "ig_agrees": true,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": -0.00023651123046875,
+                  "original_frame_shift": -0.00023651123046875,
+                  "winner": 68,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": -0.0012530088424682617,
+                  "original_frame_shift": -0.0012530088424682617,
+                  "winner": 68,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": -0.0026860833168029785,
+                  "original_frame_shift": -0.0026860833168029785,
+                  "winner": 68,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                }
+              ]
+            }
+          ],
+          "activity": [
+            {
+              "feature": 766,
+              "local": -0.004641307136049481,
+              "full_actual": -0.005572021007537842,
+              "ig": -0.026780563562193573,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 240,
+              "local": 0.0012544734826177542,
+              "full_actual": 0.00028967857360839844,
+              "ig": -0.0280076985561935,
+              "ig_agrees": false,
+              "local_agrees": true
+            },
+            {
+              "feature": 47,
+              "local": -0.002389108084586003,
+              "full_actual": -0.002911210060119629,
+              "ig": -0.024941102195994193,
+              "ig_agrees": true,
+              "local_agrees": true
+            }
+          ],
+          "control": [
+            {
+              "feature": 229,
+              "local": 0.0006708979140685322,
+              "full_actual": 0.0006413459777832031,
+              "ig": 0.0026057121923022796,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 567,
+              "local": -0.0028877270258362213,
+              "full_actual": -0.00248032808303833,
+              "ig": -0.0022114613558496337,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 181,
+              "local": 0.0005716995510732304,
+              "full_actual": 0.0006136894226074219,
+              "ig": 0.004991956165805459,
+              "ig_agrees": true,
+              "local_agrees": true
+            }
+          ]
+        }
+      }
+    },
+    "1UDV": {
+      "base": 0.1722606122493744,
+      "frame": 123,
+      "models": {
+        "4": {
+          "ig": [
+            {
+              "feature": 878,
+              "local": -0.000741880093993271,
+              "full_actual": -0.0006580203771591187,
+              "ig": -0.018534670467616216,
+              "ig_agrees": true,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": -7.349252700805664e-05,
+                  "original_frame_shift": -7.349252700805664e-05,
+                  "winner": 123,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": -0.0003519207239151001,
+                  "original_frame_shift": -0.0003519207239151001,
+                  "winner": 123,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": -0.0006580203771591187,
+                  "original_frame_shift": -0.0006580203771591187,
+                  "winner": 123,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                }
+              ]
+            },
+            {
+              "feature": 682,
+              "local": 0.00046936521355238174,
+              "full_actual": 0.00046697258949279785,
+              "ig": 0.016218919446644938,
+              "ig_agrees": true,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": 4.915893077850342e-05,
+                  "original_frame_shift": 4.915893077850342e-05,
+                  "winner": 123,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": 0.0002599954605102539,
+                  "original_frame_shift": 0.0002599954605102539,
+                  "winner": 123,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": 0.00046697258949279785,
+                  "original_frame_shift": 0.00046697258949279785,
+                  "winner": 123,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                }
+              ]
+            },
+            {
+              "feature": 178,
+              "local": 0.012820649810549988,
+              "full_actual": 0.021688133478164673,
+              "ig": 0.014826807310932595,
+              "ig_agrees": true,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": 0.0013569891452789307,
+                  "original_frame_shift": 0.0013569891452789307,
+                  "winner": 123,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": 0.008425310254096985,
+                  "original_frame_shift": 0.008425310254096985,
+                  "winner": 123,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": 0.021688133478164673,
+                  "original_frame_shift": 0.021688133478164673,
+                  "winner": 123,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                }
+              ]
+            }
+          ],
+          "activity": [
+            {
+              "feature": 178,
+              "local": 0.012820649810549988,
+              "full_actual": 0.021688133478164673,
+              "ig": 0.014826807310932595,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 295,
+              "local": -0.0011005794008380775,
+              "full_actual": -0.00042629241943359375,
+              "ig": 0.0016419906169664212,
+              "ig_agrees": false,
+              "local_agrees": true
+            },
+            {
+              "feature": 304,
+              "local": -0.005088329541422153,
+              "full_actual": -0.0033529549837112427,
+              "ig": -0.004536315194704783,
+              "ig_agrees": true,
+              "local_agrees": true
+            }
+          ],
+          "control": [
+            {
+              "feature": 213,
+              "local": 0.00044995010382037543,
+              "full_actual": 0.0004598349332809448,
+              "ig": 0.0019985197556597477,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 41,
+              "local": 0.0001694395607042741,
+              "full_actual": 0.018258079886436462,
+              "ig": 0.0022728608222458238,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 80,
+              "local": -0.006108777243604183,
+              "full_actual": -0.004873543977737427,
+              "ig": 0.006413998996206386,
+              "ig_agrees": false,
+              "local_agrees": true
+            }
+          ]
+        },
+        "6": {
+          "ig": [
+            {
+              "feature": 432,
+              "local": -0.00015636124059050524,
+              "full_actual": -0.0004525035619735718,
+              "ig": 0.03419083731541505,
+              "ig_agrees": false,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": -1.7896294593811035e-05,
+                  "original_frame_shift": -1.7896294593811035e-05,
+                  "winner": 123,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": -0.00014229118824005127,
+                  "original_frame_shift": -0.00014229118824005127,
+                  "winner": 123,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": -0.0004525035619735718,
+                  "original_frame_shift": -0.0004525035619735718,
+                  "winner": 123,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                }
+              ]
+            },
+            {
+              "feature": 403,
+              "local": 0.04123146445571568,
+              "full_actual": 0.051261380314826965,
+              "ig": 0.023458580282506247,
+              "ig_agrees": true,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": 0.004221796989440918,
+                  "original_frame_shift": 0.004221796989440918,
+                  "winner": 123,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": 0.02312612533569336,
+                  "original_frame_shift": 0.02312612533569336,
+                  "winner": 123,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": 0.051261380314826965,
+                  "original_frame_shift": 0.051261380314826965,
+                  "winner": 123,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                }
+              ]
+            },
+            {
+              "feature": 817,
+              "local": -0.0051884289290285955,
+              "full_actual": -0.003605365753173828,
+              "ig": 0.015698782796995457,
+              "ig_agrees": false,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": -0.0004986375570297241,
+                  "original_frame_shift": -0.0004986375570297241,
+                  "winner": 123,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": -0.002121448516845703,
+                  "original_frame_shift": -0.002121448516845703,
+                  "winner": 123,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": -0.003605365753173828,
+                  "original_frame_shift": -0.003605365753173828,
+                  "winner": 123,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                }
+              ]
+            }
+          ],
+          "activity": [
+            {
+              "feature": 337,
+              "local": -0.009493036832271914,
+              "full_actual": -0.007649049162864685,
+              "ig": -0.0006792119639861817,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 59,
+              "local": -0.025997116267852574,
+              "full_actual": -0.0034140050411224365,
+              "ig": -0.010286589284013839,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 454,
+              "local": 0.0011942474521064372,
+              "full_actual": 0.0020220428705215454,
+              "ig": 0.003264194408630872,
+              "ig_agrees": true,
+              "local_agrees": true
+            }
+          ],
+          "control": [
+            {
+              "feature": 159,
+              "local": 0.0003067800229533653,
+              "full_actual": 0.00025175511837005615,
+              "ig": 0.005246689983745914,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 854,
+              "local": -0.0004752957769458986,
+              "full_actual": -0.0004895031452178955,
+              "ig": 0.0002808376309926838,
+              "ig_agrees": false,
+              "local_agrees": true
+            },
+            {
+              "feature": 524,
+              "local": -0.004443835913400961,
+              "full_actual": -0.004276543855667114,
+              "ig": -0.016055066098005572,
+              "ig_agrees": true,
+              "local_agrees": true
+            }
+          ]
+        }
+      }
+    },
+    "4RZK": {
+      "base": 0.7928040623664856,
+      "frame": 78,
+      "models": {
+        "4": {
+          "ig": [
+            {
+              "feature": 235,
+              "local": -0.018484896012343974,
+              "full_actual": -0.02698427438735962,
+              "ig": -0.07653988659228825,
+              "ig_agrees": true,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": -0.0019257664680480957,
+                  "original_frame_shift": -0.0019257664680480957,
+                  "winner": 78,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": -0.011263370513916016,
+                  "original_frame_shift": -0.011269211769104004,
+                  "winner": 168,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": -0.02698427438735962,
+                  "original_frame_shift": -0.027074813842773438,
+                  "winner": 168,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                }
+              ]
+            },
+            {
+              "feature": 782,
+              "local": 0.04125700878559743,
+              "full_actual": 0.03448730707168579,
+              "ig": 0.059842684070311264,
+              "ig_agrees": true,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": 0.0040506720542907715,
+                  "original_frame_shift": 0.0040506720542907715,
+                  "winner": 78,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": 0.018853843212127686,
+                  "original_frame_shift": 0.01883840560913086,
+                  "winner": 168,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": 0.03448730707168579,
+                  "original_frame_shift": 0.0344310998916626,
+                  "winner": 168,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                }
+              ]
+            },
+            {
+              "feature": 761,
+              "local": -0.025918242429155355,
+              "full_actual": -0.011374831199645996,
+              "ig": -0.05029712472631233,
+              "ig_agrees": true,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": -0.0025949478149414062,
+                  "original_frame_shift": -0.0025949478149414062,
+                  "winner": 78,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": -0.006778299808502197,
+                  "original_frame_shift": -0.013042330741882324,
+                  "winner": 79,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": -0.011374831199645996,
+                  "original_frame_shift": -0.02625173330307007,
+                  "winner": 79,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                }
+              ]
+            }
+          ],
+          "activity": [
+            {
+              "feature": 304,
+              "local": -0.011518767631049903,
+              "full_actual": -0.010093271732330322,
+              "ig": -0.022010203194150528,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 235,
+              "local": -0.018484896012343974,
+              "full_actual": -0.02698427438735962,
+              "ig": -0.07653988659228825,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 178,
+              "local": 0.028150403073135086,
+              "full_actual": 0.04210948944091797,
+              "ig": 0.023252644524472788,
+              "ig_agrees": true,
+              "local_agrees": true
+            }
+          ],
+          "control": [
+            {
+              "feature": 783,
+              "local": -0.018812839258589502,
+              "full_actual": -0.017516374588012695,
+              "ig": -0.05123084537276843,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 456,
+              "local": -0.0013098972828897485,
+              "full_actual": -0.001659393310546875,
+              "ig": -0.005029237273698563,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 297,
+              "local": 0.011267738340572684,
+              "full_actual": 0.012811362743377686,
+              "ig": 0.020407975612889637,
+              "ig_agrees": true,
+              "local_agrees": true
+            }
+          ]
+        },
+        "6": {
+          "ig": [
+            {
+              "feature": 47,
+              "local": -0.015800545581282383,
+              "full_actual": -0.019018888473510742,
+              "ig": -0.0418302246993743,
+              "ig_agrees": true,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": -0.0016085505485534668,
+                  "original_frame_shift": -0.0016085505485534668,
+                  "winner": 78,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": -0.008655250072479248,
+                  "original_frame_shift": -0.008655250072479248,
+                  "winner": 78,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": -0.019018888473510742,
+                  "original_frame_shift": -0.019018888473510742,
+                  "winner": 78,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                }
+              ]
+            },
+            {
+              "feature": 766,
+              "local": -0.008383519198884876,
+              "full_actual": -0.010769248008728027,
+              "ig": -0.03949425704081591,
+              "ig_agrees": true,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": -0.0008602738380432129,
+                  "original_frame_shift": -0.0008602738380432129,
+                  "winner": 78,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": -0.004762053489685059,
+                  "original_frame_shift": -0.004762053489685059,
+                  "winner": 78,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": -0.010769248008728027,
+                  "original_frame_shift": -0.010769248008728027,
+                  "winner": 78,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                }
+              ]
+            },
+            {
+              "feature": 232,
+              "local": -0.00994971049705401,
+              "full_actual": -0.010212123394012451,
+              "ig": -0.034915978063477175,
+              "ig_agrees": true,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": -0.0009974241256713867,
+                  "original_frame_shift": -0.0009974241256713867,
+                  "winner": 78,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": -0.005038201808929443,
+                  "original_frame_shift": -0.005038201808929443,
+                  "winner": 78,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": -0.010212123394012451,
+                  "original_frame_shift": -0.010213732719421387,
+                  "winner": 168,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                }
+              ]
+            }
+          ],
+          "activity": [
+            {
+              "feature": 337,
+              "local": 0.012359171348872948,
+              "full_actual": 0.03972727060317993,
+              "ig": -0.0019201123404666046,
+              "ig_agrees": false,
+              "local_agrees": true
+            },
+            {
+              "feature": 296,
+              "local": 8.305080270613191e-06,
+              "full_actual": -0.001685500144958496,
+              "ig": 0.00645934548398005,
+              "ig_agrees": false,
+              "local_agrees": null
+            },
+            {
+              "feature": 240,
+              "local": 0.007021102218688613,
+              "full_actual": 0.0029889941215515137,
+              "ig": -0.0034042917955774054,
+              "ig_agrees": false,
+              "local_agrees": true
+            }
+          ],
+          "control": [
+            {
+              "feature": 464,
+              "local": 0.0027570064806468316,
+              "full_actual": 0.0014815926551818848,
+              "ig": 0.00940443268099858,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 210,
+              "local": -0.0006611984728096632,
+              "full_actual": -0.0012091398239135742,
+              "ig": 0.004623561131612315,
+              "ig_agrees": false,
+              "local_agrees": true
+            },
+            {
+              "feature": 193,
+              "local": -0.0017895998867749165,
+              "full_actual": -0.000634610652923584,
+              "ig": -0.004546019328226517,
+              "ig_agrees": true,
+              "local_agrees": true
+            }
+          ]
+        }
+      }
+    },
+    "5Z28": {
+      "base": 0.1086537092924118,
+      "frame": 78,
+      "models": {
+        "4": {
+          "ig": [
+            {
+              "feature": 288,
+              "local": -0.0014615151328585324,
+              "full_actual": -0.001098141074180603,
+              "ig": 0.05163003311363396,
+              "ig_agrees": false,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": -0.0001408308744430542,
+                  "original_frame_shift": -0.0001408308744430542,
+                  "winner": 78,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": -0.0006176531314849854,
+                  "original_frame_shift": -0.0006176531314849854,
+                  "winner": 78,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": -0.001098141074180603,
+                  "original_frame_shift": -0.001098141074180603,
+                  "winner": 78,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                }
+              ]
+            },
+            {
+              "feature": 682,
+              "local": 0.00020438665366128166,
+              "full_actual": 0.0007257461547851562,
+              "ig": 0.0466962945302132,
+              "ig_agrees": true,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": 2.8781592845916748e-05,
+                  "original_frame_shift": 2.8781592845916748e-05,
+                  "winner": 78,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": 0.0002673789858818054,
+                  "original_frame_shift": 0.0002673789858818054,
+                  "winner": 78,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": 0.0007257461547851562,
+                  "original_frame_shift": 0.0007257461547851562,
+                  "winner": 78,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                }
+              ]
+            },
+            {
+              "feature": 109,
+              "local": 0.005819164783919385,
+              "full_actual": 0.008033990859985352,
+              "ig": -0.04548522885113665,
+              "ig_agrees": false,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": 0.000604681670665741,
+                  "original_frame_shift": 0.000604681670665741,
+                  "winner": 78,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": 0.0034844353795051575,
+                  "original_frame_shift": 0.0034844353795051575,
+                  "winner": 78,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": 0.008033990859985352,
+                  "original_frame_shift": 0.008033990859985352,
+                  "winner": 78,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                }
+              ]
+            }
+          ],
+          "activity": [
+            {
+              "feature": 304,
+              "local": -0.003627481656979545,
+              "full_actual": -0.0013466253876686096,
+              "ig": -0.012936527585213284,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 178,
+              "local": -0.0019159379196501632,
+              "full_actual": 0.04532957077026367,
+              "ig": -0.008650107645909557,
+              "ig_agrees": false,
+              "local_agrees": false
+            },
+            {
+              "feature": 295,
+              "local": -0.0059109352949984085,
+              "full_actual": -0.0059263259172439575,
+              "ig": 0.015160813027723326,
+              "ig_agrees": false,
+              "local_agrees": true
+            }
+          ],
+          "control": [
+            {
+              "feature": 893,
+              "local": 0.0002824739033069635,
+              "full_actual": 0.00029152631759643555,
+              "ig": -0.0022086524597303633,
+              "ig_agrees": false,
+              "local_agrees": true
+            },
+            {
+              "feature": 186,
+              "local": -0.0044680740348879205,
+              "full_actual": -0.004364728927612305,
+              "ig": -0.0027754554242313384,
+              "ig_agrees": true,
+              "local_agrees": true
+            },
+            {
+              "feature": 566,
+              "local": -0.003678312354863886,
+              "full_actual": -0.0019327402114868164,
+              "ig": -0.00503024177167347,
+              "ig_agrees": true,
+              "local_agrees": true
+            }
+          ]
+        },
+        "6": {
+          "ig": [
+            {
+              "feature": 817,
+              "local": -0.0022486077565985864,
+              "full_actual": -0.0009217336773872375,
+              "ig": 0.0630886109365958,
+              "ig_agrees": false,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": -0.00020782649517059326,
+                  "original_frame_shift": -0.00020782649517059326,
+                  "winner": 78,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": -0.0007427111268043518,
+                  "original_frame_shift": -0.0007427111268043518,
+                  "winner": 78,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": -0.0009217336773872375,
+                  "original_frame_shift": -0.0009217336773872375,
+                  "winner": 78,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                }
+              ]
+            },
+            {
+              "feature": 296,
+              "local": 0.0018861728817654586,
+              "full_actual": 0.003469705581665039,
+              "ig": -0.04188431704031786,
+              "ig_agrees": false,
+              "local_agrees": true,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": 0.00020250678062438965,
+                  "original_frame_shift": 0.00020250678062438965,
+                  "winner": 78,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": 0.0013203620910644531,
+                  "original_frame_shift": 0.0013203620910644531,
+                  "winner": 78,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": 0.003469705581665039,
+                  "original_frame_shift": 0.003469705581665039,
+                  "winner": 78,
+                  "ig_agrees": false,
+                  "local_agrees": true
+                }
+              ]
+            },
+            {
+              "feature": 193,
+              "local": -0.0007224626281869737,
+              "full_actual": 0.0002589374780654907,
+              "ig": -0.03984151312490971,
+              "ig_agrees": false,
+              "local_agrees": false,
+              "steps": [
+                {
+                  "fraction": 0.1,
+                  "actual": -6.224960088729858e-05,
+                  "original_frame_shift": -6.224960088729858e-05,
+                  "winner": 78,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 0.5,
+                  "actual": -0.00011195242404937744,
+                  "original_frame_shift": -0.00011195242404937744,
+                  "winner": 78,
+                  "ig_agrees": true,
+                  "local_agrees": true
+                },
+                {
+                  "fraction": 1.0,
+                  "actual": 0.0002589374780654907,
+                  "original_frame_shift": 0.0002589374780654907,
+                  "winner": 78,
+                  "ig_agrees": false,
+                  "local_agrees": false
+                }
+              ]
+            }
+          ],
+          "activity": [
+            {
+              "feature": 337,
+              "local": -0.0016495173471438762,
+              "full_actual": -0.0011902675032615662,
+              "ig": 0.004357204419779394,
+              "ig_agrees": false,
+              "local_agrees": true
+            },
+            {
+              "feature": 296,
+              "local": 0.0018861728817654586,
+              "full_actual": 0.003469705581665039,
+              "ig": -0.04188431704031786,
+              "ig_agrees": false,
+              "local_agrees": true
+            },
+            {
+              "feature": 313,
+              "local": -0.0011452158779399807,
+              "full_actual": -7.933378219604492e-05,
+              "ig": 0.003916837869116634,
+              "ig_agrees": false,
+              "local_agrees": true
+            }
+          ],
+          "control": [
+            {
+              "feature": 464,
+              "local": 0.001770677971532589,
+              "full_actual": 0.004566557705402374,
+              "ig": -0.04459124992803554,
+              "ig_agrees": false,
+              "local_agrees": true
+            },
+            {
+              "feature": 457,
+              "local": -0.001556672503218091,
+              "full_actual": -0.0008465126156806946,
+              "ig": 0.024615908131571235,
+              "ig_agrees": false,
+              "local_agrees": true
+            },
+            {
+              "feature": 351,
+              "local": 0.0015372345286780633,
+              "full_actual": 0.0016125887632369995,
+              "ig": 0.016592576955680383,
+              "ig_agrees": true,
+              "local_agrees": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -5,9 +5,12 @@ knowing which internal features contributed to the score tell us anything
 about an independent outcome? If so, does using that information in one
 round improve the next?
 
-The CPU prototype covers the attribution calculation and the comparison
-between rounds. The tests use constructed inputs. No protein SAE has
-been trained here and no improvement in generation has been demonstrated.
+The CPU prototype tests comparisons between rounds on constructed inputs.
+The [reconstruction pilot](../notes/STAGE1_SAE.md) found many unused
+features. A [smaller joint dictionary](../notes/STAGE1_AUXK.md) met the
+feature-use target. Its [first ipTM attribution](../notes/STAGE1_FEATURE_IG.md)
+showed that even untrained dictionaries can pass the signed error check.
+No improvement in generation has been demonstrated.
 The first application is [Step 5 of the Protenix plan](../notes/PIVOT_SAE_IG_PLAN.md#6-staged-execution-plan--pre-registered-gates).
 A protein language model (PLM) is a possible second application.
 

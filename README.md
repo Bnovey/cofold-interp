@@ -1,6 +1,9 @@
 # cofold-interp — what drives confidence in a predicted protein complex?
 
-**Current work · Protenix, Stage 0, Step 5 paused · 2026-12-30 UTC**
+**Current work · Protenix, Stage 1 pilot · 2026-12-31 UTC**
+
+[Resume the confidence study](notes/STAGE1_HANDOFF.md) for the latest
+results on what repeats across training runs and what remains open.
 
 We're testing whether Integrated Gradients (IG) can explain which internal
 features drive confidence in a predicted structure. A high confidence score
@@ -16,9 +19,75 @@ held-out dimers, 44.8–46.2% of absolute pair-level ipTM attribution remained
 outside the three structural probes and five principal components. The
 distance probe missed cross-chain geometry on 1ROP, so the remaining credit
 could still reflect geometry. This clears the residual criterion for
-exploring sparse autoencoders. No SAE has been trained.
+exploring sparse autoencoders (SAEs).
 
-The run paused before any secondary gPDE result completed. The [assay
+**[The first SAE pilot missed Gate 1](notes/STAGE1_SAE.md).** Two small
+training dimers were enough to test the code. Both dictionaries cleared
+the overall reconstruction threshold on three held-out dimers, but 92.8%
+of single features and 63.5% of joint features never fired on the training
+set after fitting. The limit is under 10%.
+
+The [crosscoder follow-up](notes/STAGE1_USAGE.md) found that most of the
+loss in feature use occurred in the first epoch. Standardizing scores
+spread activations more evenly but reduced overall reconstruction on
+the other dimer in both directions. We kept the original baseline.
+
+**[The smaller crosscoder met two development checks](notes/STAGE1_AUXK.md).**
+With 896 entries and up to 32 per pair, ordinary training left 5.6% unused
+and reached overall reconstruction R² of 0.890 on one new dimer. The
+extra AuxK training loss helped feature use only at this setting.
+
+**[The first feature attribution check exposed a weakness in Gate 1](notes/STAGE1_FEATURE_IG.md).**
+On 1MHO even untrained dictionaries cleared the signed error threshold.
+Positive and negative errors cancel when added together. Counting their
+sizes first puts about 53% of the trained dictionaries' absolute attribution
+in the error term. All four dictionaries cleared the overall reconstruction
+target on [four new validation dimers](notes/STAGE1_FEATURE_IG.md#validation-results).
+Their pair reconstruction was weaker. The 24-dimer panel also includes
+16 future training cases and four reserved test cases. Gate 1 remains open.
+
+**[Confidence validation gave mixed results](notes/STAGE1_FEATURE_IG.md#confidence-validation-results).**
+The trained dictionaries reduced absolute attribution error compared
+with both untrained controls on all four dimers. They improved on PCA on
+three, while PCA performed slightly better on 5Z28. All four native ipTM
+scores replayed exactly.
+
+**[Confidence follow-up](notes/STAGE1_CONFIDENCE_CHECKS.md).** The earlier
+comparison used the same 32 principal components for every pair. Selecting
+the 32 largest coefficients separately for each pair gave lower error
+than both ordinary SAEs on all four cases. Resetting individual features
+showed that IG rankings did not consistently identify larger ipTM shifts
+than simply ranking features by activation. Confidence remains the priority.
+
+**[Which way does confidence move?](notes/CONFIDENCE_DIRECTION.md)**
+On the same 24 feature resets, the local gradient predicted the direction
+correctly 23 times and full-path IG did so 16 times.
+
+**[Can we pick influential features?](notes/CONFIDENCE_RANKING.md)**
+After averaging the two training runs, local-gradient picks moved ipTM
+more than IG and matched random controls on all four development complexes.
+The most active features won on two complexes.
+
+**[Do the same features come back?](notes/CONFIDENCE_MATCHING.md)**
+The two SAEs showed similar activation patterns for 19 of 24 local picks.
+Eight picks were partly explained by the first amino acid in each pair.
+Among 16 distinct repeated matches, half moved confidence in opposite
+directions. A feature's activation pattern alone cannot tell us what its
+reset will do to the score.
+
+**[What do the remaining features respond to?](notes/CONFIDENCE_PATTERNS.md)**
+Combining sequence and predicted geometry helped explain seven of the
+16 remaining picks. Four more showed recurring preferences. Two SAEs
+learned features that go quiet around lysine, yet their confidence effects
+could point in opposite directions.
+
+**[The contact pilot](notes/STAGE1_CONTACTS.md)** traced 29,334
+cross-chain pairs and compared predictions with experimental structures.
+On 1UDV the learned features improved on PCA for both outputs despite
+poor interface accuracy. Untrained dictionaries also showed overlapping
+feature rankings, so overlap alone cannot identify a shared mechanism.
+
+All three secondary gPDE checks passed. The [assay
 audit](notes/BINDER_BASELINES.md#step-5-expansion--watson-assay-audit)
 identified 379 additional designs. Matching them on native Protenix scores
 and testing for an association with measured binding remain open.

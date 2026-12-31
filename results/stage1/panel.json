@@ -1,0 +1,41 @@
+{
+  "fit": {
+    "cases": [
+      "4J8C",
+      "4GOD",
+      "3FF5",
+      "4YNH",
+      "6J4K",
+      "6PCE",
+      "5D3A",
+      "1MU4",
+      "2D8D",
+      "4PUH",
+      "1WZ3",
+      "2HKN",
+      "1QC7",
+      "5MPY",
+      "4MT8",
+      "2DCT"
+    ],
+    "sha256": "545b72efd02e2de07e4de96a906ae8491903aff22b942a3cdf488733b1268284"
+  },
+  "validation": {
+    "cases": [
+      "4DJG",
+      "1UDV",
+      "4RZK",
+      "5Z28"
+    ],
+    "sha256": "8997c36ae16205dbb054a57f1bd8cc521ab8c416e7881e235079c49e7a0b669d"
+  },
+  "test": {
+    "cases": [
+      "1ZUY",
+      "6GDJ",
+      "1B8Z",
+      "3U1C"
+    ],
+    "sha256": "7cd7364aaa495670604513c27d4a4955fa953f6ff1b7ca2a6cc4ae8b6352b8af"
+  }
+}

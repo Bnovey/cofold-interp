@@ -19,6 +19,11 @@ from prepare_protenix_gate import prepare_ccd
 
 DATA = Path("data/protenix/step5")
 WEIGHTS = DATA.parent / f"{gate.MODEL}.pt"
+# Explicit opt-in only. Preserve the five original Stage 0 defaults.
+DEVELOPMENT = {
+    "1ARR": "0fdf4f78537033f9f3c8a1dbd6047128258c84628d3307ac4361a03ccc1585f1",
+    "1MHO": "e8d68cec814c9ea6f79506c672fe37772c066e9a2bbfec13aa893b34c07adbae",
+}
 PDB = {
     "1G6U": "1446c2e3875ee7a9d094ec403747ac094ba20b1a7325d4b8005d05d29fbf3f55",
     "2ZTA": "c71d709f5d11a73156f2610cd94dead5812b1e045e8581b8d23c04ff4de749a2",
@@ -112,7 +117,7 @@ def capture(root, codes, seed):
         )
         provenance.write(
             output,
-            "stage0_dimer",
+            "stage1_development" if code in DEVELOPMENT else "stage0_dimer",
             inputs=dict(
                 pdb_sha256=PDB[code],
                 checkpoint_sha256=gate.CHECKPOINT_SHA256,
@@ -129,7 +134,9 @@ def capture(root, codes, seed):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--cases", nargs="+", choices=list(PDB), default=list(PDB))
+    defaults = list(PDB)
+    PDB.update(DEVELOPMENT)
+    parser.add_argument("--cases", nargs="+", choices=list(PDB), default=defaults)
     parser.add_argument("--seed", type=int, default=0)
     args = parser.parse_args()
     with tempfile.TemporaryDirectory() as tmp:

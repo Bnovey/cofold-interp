@@ -1,0 +1,1344 @@
+{
+  "results": {
+    "4DJG": {
+      "checks": {
+        "pairs": 2704,
+        "baseline": 0.006230860742851804,
+        "max_pair_error": {
+          "primary": 2.601252546696742e-13,
+          "refined": 7.438494264988549e-15
+        },
+        "replay_error": 6.419891887710083e-06
+      },
+      "structure": {
+        "selected": "AB",
+        "assignments": {
+          "AB": {
+            "dockq": 0.8073653515999596,
+            "resolved": 2303,
+            "positives": 59,
+            "prevalence": 0.025618758141554496,
+            "average_precision": 0.928369333039005
+          },
+          "BA": {
+            "dockq": 0.8054393714333381,
+            "resolved": 2303,
+            "positives": 59,
+            "prevalence": 0.025618758141554496,
+            "average_precision": 0.9287173874382632
+          }
+        }
+      },
+      "metrics": {
+        "4": {
+          "pairs": 2704,
+          "grids": {
+            "primary": {
+              "feature_l1": 195.09333232685066,
+              "residual_l1": 407.1639297197234,
+              "residual_sum": 33.610401674488884,
+              "native_sum": 47.086277331811864,
+              "max_pair_error": 4.440892098500626e-16,
+              "feature_sum": 13.475875657322977,
+              "pooled_feature_l1": 149.4245744639265,
+              "signed_residual_fraction": 0.18362830090502433,
+              "local_l1_residual_fraction": 0.676063130125007
+            },
+            "refined": {
+              "feature_l1": 195.09333232685128,
+              "residual_l1": 407.16392971972465,
+              "residual_sum": 33.610401674489125,
+              "native_sum": 47.08627733181241,
+              "max_pair_error": 4.996003610813204e-16,
+              "feature_sum": 13.4758756573233,
+              "pooled_feature_l1": 149.42457446392703,
+              "signed_residual_fraction": 0.18362830090502485,
+              "local_l1_residual_fraction": 0.6760631301250069
+            }
+          },
+          "relative_l1_drift": {
+            "features": 6.742821614540561e-15,
+            "residual": 5.315911885190882e-15
+          },
+          "overlap": {
+            "eligible": 2704,
+            "shared": 0.2903846153846154,
+            "permuted": 0.055635771900493694,
+            "sign_agreement": 0.2536933265410087
+          }
+        },
+        "5": {
+          "pairs": 2704,
+          "grids": {
+            "primary": {
+              "feature_l1": 195.92253937740415,
+              "residual_l1": 406.13993910661316,
+              "residual_sum": 38.53101111750333,
+              "native_sum": 47.086277331811864,
+              "max_pair_error": 4.440892098500626e-16,
+              "feature_sum": 8.55526621430854,
+              "pooled_feature_l1": 152.76620235031675,
+              "signed_residual_fraction": 0.2014196151580901,
+              "local_l1_residual_fraction": 0.674581050340932
+            },
+            "refined": {
+              "feature_l1": 195.9225393774048,
+              "residual_l1": 406.1399391066145,
+              "residual_sum": 38.53101111750354,
+              "native_sum": 47.08627733181241,
+              "max_pair_error": 5.551115123125783e-16,
+              "feature_sum": 8.55526621430888,
+              "pooled_feature_l1": 152.76620235031726,
+              "signed_residual_fraction": 0.20141961515809043,
+              "local_l1_residual_fraction": 0.6745810503409321
+            }
+          },
+          "relative_l1_drift": {
+            "features": 6.548609099957868e-15,
+            "residual": 5.467053450455565e-15
+          },
+          "overlap": {
+            "eligible": 2704,
+            "shared": 0.2834319526627219,
+            "permuted": 0.05377249024018767,
+            "sign_agreement": 0.23225469728601253
+          }
+        },
+        "6": {
+          "pairs": 2704,
+          "grids": {
+            "primary": {
+              "feature_l1": 205.5275976903918,
+              "residual_l1": 410.5604424951149,
+              "residual_sum": 19.465236503974285,
+              "native_sum": 47.086277331811864,
+              "max_pair_error": 5.551115123125783e-16,
+              "feature_sum": 27.62104082783758,
+              "pooled_feature_l1": 153.36439989224186,
+              "signed_residual_fraction": 0.11262672831961386,
+              "local_l1_residual_fraction": 0.6663989815018864
+            },
+            "refined": {
+              "feature_l1": 205.52759769039255,
+              "residual_l1": 410.5604424951161,
+              "residual_sum": 19.465236503974413,
+              "native_sum": 47.08627733181241,
+              "max_pair_error": 4.440892098500626e-16,
+              "feature_sum": 27.62104082783801,
+              "pooled_feature_l1": 153.36439989224223,
+              "signed_residual_fraction": 0.11262672831961429,
+              "local_l1_residual_fraction": 0.6663989815018863
+            }
+          },
+          "relative_l1_drift": {
+            "features": 6.812338627107824e-15,
+            "residual": 5.311417780722741e-15
+          },
+          "overlap": {
+            "eligible": 2704,
+            "shared": 0.3625,
+            "permuted": 0.12721308121214242,
+            "sign_agreement": 0.1958783921648643
+          }
+        },
+        "7": {
+          "pairs": 2704,
+          "grids": {
+            "primary": {
+              "feature_l1": 206.53562674156504,
+              "residual_l1": 406.1019218008624,
+              "residual_sum": 20.481687197671693,
+              "native_sum": 47.086277331811864,
+              "max_pair_error": 6.938893903907228e-16,
+              "feature_sum": 26.604590134140157,
+              "pooled_feature_l1": 154.56627381533855,
+              "signed_residual_fraction": 0.11700614551088323,
+              "local_l1_residual_fraction": 0.6628746846598781
+            },
+            "refined": {
+              "feature_l1": 206.53562674156578,
+              "residual_l1": 406.1019218008636,
+              "residual_sum": 20.481687197671814,
+              "native_sum": 47.08627733181241,
+              "max_pair_error": 5.551115123125783e-16,
+              "feature_sum": 26.604590134140597,
+              "pooled_feature_l1": 154.56627381533895,
+              "signed_residual_fraction": 0.11700614551088359,
+              "local_l1_residual_fraction": 0.662874684659878
+            }
+          },
+          "relative_l1_drift": {
+            "features": 6.752647257227806e-15,
+            "residual": 5.3900796009965935e-15
+          },
+          "overlap": {
+            "eligible": 2704,
+            "shared": 0.3659023668639053,
+            "permuted": 0.14481944894261406,
+            "sign_agreement": 0.16090559935314333
+          }
+        },
+        "pca32": {
+          "pairs": 2704,
+          "grids": {
+            "primary": {
+              "feature_l1": 157.49966949348183,
+              "residual_l1": 499.19700639046977,
+              "residual_sum": 17.81828503930591,
+              "native_sum": 47.086277331811864,
+              "max_pair_error": 1.1657341758564144e-15,
+              "feature_sum": 29.267992292505948,
+              "pooled_feature_l1": 70.8057608973066,
+              "signed_residual_fraction": 0.20105474593261366,
+              "local_l1_residual_fraction": 0.7601637479259687
+            },
+            "refined": {
+              "feature_l1": 157.49966949348263,
+              "residual_l1": 499.19700639047153,
+              "residual_sum": 17.818285039306097,
+              "native_sum": 47.08627733181241,
+              "max_pair_error": 1.0547118733938987e-15,
+              "feature_sum": 29.26799229250633,
+              "pooled_feature_l1": 70.8057608973073,
+              "signed_residual_fraction": 0.2010547459326138,
+              "local_l1_residual_fraction": 0.7601637479259684
+            }
+          },
+          "relative_l1_drift": {
+            "features": 8.287799216840704e-15,
+            "residual": 5.672678987167461e-15
+          }
+        },
+        "untrained0": {
+          "pairs": 2704,
+          "grids": {
+            "primary": {
+              "feature_l1": 157.0838738157224,
+              "residual_l1": 604.1400263347681,
+              "residual_sum": 51.82647797908886,
+              "native_sum": 47.086277331811864,
+              "max_pair_error": 5.551115123125783e-16,
+              "feature_sum": -4.740200647276996,
+              "pooled_feature_l1": 136.3559033818775,
+              "signed_residual_fraction": 0.2754055805026545,
+              "local_l1_residual_fraction": 0.793643008601454
+            },
+            "refined": {
+              "feature_l1": 157.0838738157228,
+              "residual_l1": 604.1400263347703,
+              "residual_sum": 51.82647797908931,
+              "native_sum": 47.08627733181241,
+              "max_pair_error": 6.661338147750939e-16,
+              "feature_sum": -4.740200647276891,
+              "pooled_feature_l1": 136.35590338187777,
+              "signed_residual_fraction": 0.2754055805026559,
+              "local_l1_residual_fraction": 0.7936430086014542
+            }
+          },
+          "relative_l1_drift": {
+            "features": 4.7939453643131504e-15,
+            "residual": 6.134351613930457e-15
+          },
+          "overlap": {
+            "eligible": 2704,
+            "shared": 0.18173076923076922,
+            "permuted": 0.027111708273519837,
+            "sign_agreement": 0.3890923890923891
+          }
+        },
+        "untrained1": {
+          "pairs": 2704,
+          "grids": {
+            "primary": {
+              "feature_l1": 160.6962844256814,
+              "residual_l1": 612.2846949397069,
+              "residual_sum": 32.26312652014085,
+              "native_sum": 47.086277331811864,
+              "max_pair_error": 4.996003610813204e-16,
+              "feature_sum": 14.823150811671004,
+              "pooled_feature_l1": 139.48200380875676,
+              "signed_residual_fraction": 0.18785468012022175,
+              "local_l1_residual_fraction": 0.7921083587883212
+            },
+            "refined": {
+              "feature_l1": 160.69628442568188,
+              "residual_l1": 612.2846949397093,
+              "residual_sum": 32.263126520141306,
+              "native_sum": 47.08627733181241,
+              "max_pair_error": 5.551115123125783e-16,
+              "feature_sum": 14.82315081167112,
+              "pooled_feature_l1": 139.482003808757,
+              "signed_residual_fraction": 0.1878546801202236,
+              "local_l1_residual_fraction": 0.7921083587883213
+            }
+          },
+          "relative_l1_drift": {
+            "features": 5.3975406156951975e-15,
+            "residual": 6.25751250440698e-15
+          },
+          "overlap": {
+            "eligible": 2704,
+            "shared": 0.21678994082840236,
+            "permuted": 0.0665274817495886,
+            "sign_agreement": 0.19242579324462641
+          }
+        }
+      },
+      "reductions": {
+        "4": {
+          "primary": {
+            "pca32": 0.1843622367373704,
+            "untrained0": 0.32604377797986794,
+            "untrained1": 0.3350088070389906
+          },
+          "refined": {
+            "pca32": 0.18436223673737073,
+            "untrained0": 0.3260437779798683,
+            "untrained1": 0.33500880703899116
+          }
+        },
+        "6": {
+          "primary": {
+            "pca32": 0.1775582841256539,
+            "untrained0": 0.3204217158298104,
+            "untrained1": 0.3294615300884767
+          },
+          "refined": {
+            "pca32": 0.17755828412565433,
+            "untrained0": 0.3204217158298108,
+            "untrained1": 0.32946153008847734
+          }
+        },
+        "5": {
+          "primary": {
+            "pca32": 0.18641351228590453,
+            "untrained0": 0.3277387337326305,
+            "untrained1": 0.33668121633089865
+          },
+          "refined": {
+            "pca32": 0.18641351228590475,
+            "untrained0": 0.3277387337326306,
+            "untrained1": 0.336681216330899
+          }
+        },
+        "7": {
+          "primary": {
+            "pca32": 0.18648966920444388,
+            "untrained0": 0.3278016617031234,
+            "untrained1": 0.3367433072276089
+          },
+          "refined": {
+            "pca32": 0.18648966920444443,
+            "untrained0": 0.32780166170312386,
+            "untrained1": 0.3367433072276096
+          }
+        }
+      }
+    },
+    "1UDV": {
+      "checks": {
+        "pairs": 7921,
+        "baseline": 0.006488635381541258,
+        "max_pair_error": {
+          "primary": 5.051514762044462e-15,
+          "refined": 4.385380947269368e-15
+        },
+        "replay_error": 6.264921494358866e-06
+      },
+      "structure": {
+        "selected": "AB",
+        "assignments": {
+          "AB": {
+            "dockq": 0.03026424493774264,
+            "resolved": 7568,
+            "positives": 52,
+            "prevalence": 0.006871035940803382,
+            "average_precision": 0.012187273333686714
+          },
+          "BA": {
+            "dockq": 0.03019697213196931,
+            "resolved": 7568,
+            "positives": 52,
+            "prevalence": 0.006871035940803382,
+            "average_precision": 0.012207307374362802
+          }
+        }
+      },
+      "metrics": {
+        "4": {
+          "pairs": 7921,
+          "grids": {
+            "primary": {
+              "feature_l1": 581.1933397369147,
+              "residual_l1": 1082.2108497383983,
+              "residual_sum": 61.960612850320395,
+              "native_sum": 35.4481388828197,
+              "max_pair_error": 4.440892098500626e-16,
+              "feature_sum": -26.5124739675007,
+              "pooled_feature_l1": 402.72777034100204,
+              "signed_residual_fraction": 0.13333798539312708,
+              "local_l1_residual_fraction": 0.650600050538384
+            },
+            "refined": {
+              "feature_l1": 581.1933397369144,
+              "residual_l1": 1082.2108497383979,
+              "residual_sum": 61.96061285032035,
+              "native_sum": 35.44813888281965,
+              "max_pair_error": 2.498001805406602e-16,
+              "feature_sum": -26.51247396750071,
+              "pooled_feature_l1": 402.7277703410018,
+              "signed_residual_fraction": 0.13333798539312708,
+              "local_l1_residual_fraction": 0.650600050538384
+            }
+          },
+          "relative_l1_drift": {
+            "features": 2.137623482988164e-15,
+            "residual": 1.3949089030356914e-15
+          },
+          "overlap": {
+            "eligible": 7921,
+            "shared": 0.20752430248705972,
+            "permuted": 0.05302588729656628,
+            "sign_agreement": 0.30307823336172285
+          }
+        },
+        "5": {
+          "pairs": 7921,
+          "grids": {
+            "primary": {
+              "feature_l1": 578.2804390282838,
+              "residual_l1": 1062.990300120198,
+              "residual_sum": 60.19714677222692,
+              "native_sum": 35.4481388828197,
+              "max_pair_error": 2.7755575615628914e-16,
+              "feature_sum": -24.749007889407224,
+              "pooled_feature_l1": 395.4784807671376,
+              "signed_residual_fraction": 0.13210525894766373,
+              "local_l1_residual_fraction": 0.6476629813504716
+            },
+            "refined": {
+              "feature_l1": 578.2804390282832,
+              "residual_l1": 1062.9903001201976,
+              "residual_sum": 60.19714677222687,
+              "native_sum": 35.44813888281965,
+              "max_pair_error": 3.0531133177191805e-16,
+              "feature_sum": -24.749007889407245,
+              "pooled_feature_l1": 395.4784807671374,
+              "signed_residual_fraction": 0.1321052589476637,
+              "local_l1_residual_fraction": 0.6476629813504717
+            }
+          },
+          "relative_l1_drift": {
+            "features": 2.1383612413359916e-15,
+            "residual": 1.4036176709969537e-15
+          },
+          "overlap": {
+            "eligible": 7921,
+            "shared": 0.21966923368261584,
+            "permuted": 0.053099451771255676,
+            "sign_agreement": 0.33298850574712646
+          }
+        },
+        "6": {
+          "pairs": 7921,
+          "grids": {
+            "primary": {
+              "feature_l1": 573.778862727515,
+              "residual_l1": 1091.5516891781713,
+              "residual_sum": 72.2531533544535,
+              "native_sum": 35.4481388828197,
+              "max_pair_error": 2.498001805406602e-16,
+              "feature_sum": -36.8050144716338,
+              "pooled_feature_l1": 391.40333032057873,
+              "signed_residual_fraction": 0.15583337211584067,
+              "local_l1_residual_fraction": 0.6554564725477935
+            },
+            "refined": {
+              "feature_l1": 573.7788627275149,
+              "residual_l1": 1091.551689178171,
+              "residual_sum": 72.25315335445346,
+              "native_sum": 35.44813888281965,
+              "max_pair_error": 2.498001805406602e-16,
+              "feature_sum": -36.80501447163381,
+              "pooled_feature_l1": 391.40333032057845,
+              "signed_residual_fraction": 0.1558333721158407,
+              "local_l1_residual_fraction": 0.6554564725477935
+            }
+          },
+          "relative_l1_drift": {
+            "features": 2.2350132960090168e-15,
+            "residual": 1.3926605992566587e-15
+          },
+          "overlap": {
+            "eligible": 7921,
+            "shared": 0.2510036611538947,
+            "permuted": 0.06139961114873153,
+            "sign_agreement": 0.48807967005331454
+          }
+        },
+        "7": {
+          "pairs": 7921,
+          "grids": {
+            "primary": {
+              "feature_l1": 565.3483587806387,
+              "residual_l1": 1085.6812729845217,
+              "residual_sum": 56.70512404567941,
+              "native_sum": 35.4481388828197,
+              "max_pair_error": 3.3306690738754696e-16,
+              "feature_sum": -21.25698516285972,
+              "pooled_feature_l1": 385.764027399169,
+              "signed_residual_fraction": 0.12815610729135188,
+              "local_l1_residual_fraction": 0.6575783087695346
+            },
+            "refined": {
+              "feature_l1": 565.3483587806384,
+              "residual_l1": 1085.6812729845208,
+              "residual_sum": 56.70512404567939,
+              "native_sum": 35.44813888281965,
+              "max_pair_error": 3.0531133177191805e-16,
+              "feature_sum": -21.256985162859742,
+              "pooled_feature_l1": 385.76402739916875,
+              "signed_residual_fraction": 0.1281561072913519,
+              "local_l1_residual_fraction": 0.6575783087695346
+            }
+          },
+          "relative_l1_drift": {
+            "features": 2.259821001828952e-15,
+            "residual": 1.3951727667105858e-15
+          },
+          "overlap": {
+            "eligible": 7921,
+            "shared": 0.23683878298194672,
+            "permuted": 0.06204827462251468,
+            "sign_agreement": 0.4566098081023454
+          }
+        },
+        "pca32": {
+          "pairs": 7921,
+          "grids": {
+            "primary": {
+              "feature_l1": 367.3898317339692,
+              "residual_l1": 1165.306996934575,
+              "residual_sum": 44.494334404939195,
+              "native_sum": 35.4481388828197,
+              "max_pair_error": 5.828670879282072e-16,
+              "feature_sum": -9.046195522119492,
+              "pooled_feature_l1": 73.9847300438046,
+              "signed_residual_fraction": 0.3755459634321155,
+              "local_l1_residual_fraction": 0.7602984328915711
+            },
+            "refined": {
+              "feature_l1": 367.3898317339688,
+              "residual_l1": 1165.306996934575,
+              "residual_sum": 44.49433440493918,
+              "native_sum": 35.44813888281965,
+              "max_pair_error": 4.440892098500626e-16,
+              "feature_sum": -9.046195522119529,
+              "pooled_feature_l1": 73.98473004380457,
+              "signed_residual_fraction": 0.37554596343211555,
+              "local_l1_residual_fraction": 0.7602984328915713
+            }
+          },
+          "relative_l1_drift": {
+            "features": 2.631673257832696e-15,
+            "residual": 1.3994125374215814e-15
+          }
+        },
+        "untrained0": {
+          "pairs": 7921,
+          "grids": {
+            "primary": {
+              "feature_l1": 483.8430361436507,
+              "residual_l1": 1360.1104716576067,
+              "residual_sum": 34.34851391501223,
+              "native_sum": 35.4481388828197,
+              "max_pair_error": 2.498001805406602e-16,
+              "feature_sum": 1.0996249678074914,
+              "pooled_feature_l1": 386.39233010195915,
+              "signed_residual_fraction": 0.08163817324477943,
+              "local_l1_residual_fraction": 0.7376056206967017
+            },
+            "refined": {
+              "feature_l1": 483.8430361436506,
+              "residual_l1": 1360.110471657606,
+              "residual_sum": 34.348513915012184,
+              "native_sum": 35.44813888281965,
+              "max_pair_error": 2.7755575615628914e-16,
+              "feature_sum": 1.0996249678074843,
+              "pooled_feature_l1": 386.3923301019589,
+              "signed_residual_fraction": 0.08163817324477939,
+              "local_l1_residual_fraction": 0.7376056206967015
+            }
+          },
+          "relative_l1_drift": {
+            "features": 1.4610909377217544e-15,
+            "residual": 1.4588438907434323e-15
+          },
+          "overlap": {
+            "eligible": 7921,
+            "shared": 0.17464966544628205,
+            "permuted": 0.030087114676060105,
+            "sign_agreement": 0.24215700448171174
+          }
+        },
+        "untrained1": {
+          "pairs": 7921,
+          "grids": {
+            "primary": {
+              "feature_l1": 453.36304131517636,
+              "residual_l1": 1360.6468882901333,
+              "residual_sum": 56.35099778107982,
+              "native_sum": 35.4481388828197,
+              "max_pair_error": 3.885780586188048e-16,
+              "feature_sum": -20.90285889826011,
+              "pooled_feature_l1": 359.55742783788656,
+              "signed_residual_fraction": 0.13548895456305488,
+              "local_l1_residual_fraction": 0.7500768689762252
+            },
+            "refined": {
+              "feature_l1": 453.36304131517613,
+              "residual_l1": 1360.646888290133,
+              "residual_sum": 56.35099778107976,
+              "native_sum": 35.44813888281965,
+              "max_pair_error": 2.7755575615628914e-16,
+              "feature_sum": -20.902858898260106,
+              "pooled_feature_l1": 359.5574278378864,
+              "signed_residual_fraction": 0.13548895456305482,
+              "local_l1_residual_fraction": 0.7500768689762252
+            }
+          },
+          "relative_l1_drift": {
+            "features": 1.4911473176411945e-15,
+            "residual": 1.4651608304805423e-15
+          },
+          "overlap": {
+            "eligible": 7921,
+            "shared": 0.14813786138113874,
+            "permuted": 0.033339108815064473,
+            "sign_agreement": 0.28873359468212034
+          }
+        }
+      },
+      "reductions": {
+        "4": {
+          "primary": {
+            "pca32": 0.07130837402913315,
+            "untrained0": 0.20432136044105587,
+            "untrained1": 0.2046350459828954
+          },
+          "refined": {
+            "pca32": 0.07130837402913359,
+            "untrained0": 0.20432136044105575,
+            "untrained1": 0.2046350459828955
+          }
+        },
+        "6": {
+          "primary": {
+            "pca32": 0.06329259838859835,
+            "untrained0": 0.19745365400513015,
+            "untrained1": 0.19777004704734413
+          },
+          "refined": {
+            "pca32": 0.06329259838859858,
+            "untrained0": 0.19745365400512993,
+            "untrained1": 0.19777004704734402
+          }
+        },
+        "5": {
+          "primary": {
+            "pca32": 0.08780235344293685,
+            "untrained0": 0.21845296961451932,
+            "untrained1": 0.2187610839605767
+          },
+          "refined": {
+            "pca32": 0.0878023534429373,
+            "untrained0": 0.2184529696145192,
+            "untrained1": 0.2187610839605768
+          }
+        },
+        "7": {
+          "primary": {
+            "pca32": 0.06833025473932153,
+            "untrained0": 0.20176978590469208,
+            "untrained1": 0.20208447737028168
+          },
+          "refined": {
+            "pca32": 0.0683302547393223,
+            "untrained0": 0.2017697859046923,
+            "untrained1": 0.20208447737028212
+          }
+        }
+      }
+    },
+    "4RZK": {
+      "checks": {
+        "pairs": 8100,
+        "baseline": 0.00108737951185828,
+        "max_pair_error": {
+          "primary": 1.0202949596305189e-13,
+          "refined": 7.327471962526033e-15
+        },
+        "replay_error": 4.642909468111078e-06
+      },
+      "structure": {
+        "selected": "BA",
+        "assignments": {
+          "AB": {
+            "dockq": 0.9359865758730143,
+            "resolved": 7569,
+            "positives": 32,
+            "prevalence": 0.004227771171885322,
+            "average_precision": 0.9826388888888888
+          },
+          "BA": {
+            "dockq": 0.9374077485466251,
+            "resolved": 7569,
+            "positives": 32,
+            "prevalence": 0.004227771171885322,
+            "average_precision": 0.9824486301369864
+          }
+        }
+      },
+      "metrics": {
+        "4": {
+          "pairs": 8100,
+          "grids": {
+            "primary": {
+              "feature_l1": 173.48347353075013,
+              "residual_l1": 273.4455383443933,
+              "residual_sum": 16.802624651611595,
+              "native_sum": 26.592655576892028,
+              "max_pair_error": 6.106226635438361e-16,
+              "feature_sum": 9.79003092528044,
+              "pooled_feature_l1": 123.58484564808819,
+              "signed_residual_fraction": 0.1196874950146283,
+              "local_l1_residual_fraction": 0.6118321502493657
+            },
+            "refined": {
+              "feature_l1": 173.48347353075056,
+              "residual_l1": 273.445538344394,
+              "residual_sum": 16.802624651611623,
+              "native_sum": 26.592655576892216,
+              "max_pair_error": 6.106226635438361e-16,
+              "feature_sum": 9.790030925280593,
+              "pooled_feature_l1": 123.58484564808859,
+              "signed_residual_fraction": 0.11968749501462811,
+              "local_l1_residual_fraction": 0.6118321502493658
+            }
+          },
+          "relative_l1_drift": {
+            "features": 6.010715507026621e-15,
+            "residual": 6.246541210777391e-15
+          },
+          "overlap": {
+            "eligible": 8100,
+            "shared": 0.24619753086419754,
+            "permuted": 0.0831065172991922,
+            "sign_agreement": 0.19185638351218534
+          }
+        },
+        "5": {
+          "pairs": 8100,
+          "grids": {
+            "primary": {
+              "feature_l1": 169.59673546217945,
+              "residual_l1": 273.02658067906424,
+              "residual_sum": 21.217954450935444,
+              "native_sum": 26.592655576892028,
+              "max_pair_error": 5.551115123125783e-16,
+              "feature_sum": 5.374701125956579,
+              "pooled_feature_l1": 122.25920790052349,
+              "signed_residual_fraction": 0.14788384508860264,
+              "local_l1_residual_fraction": 0.6168373213125986
+            },
+            "refined": {
+              "feature_l1": 169.59673546217988,
+              "residual_l1": 273.0265806790649,
+              "residual_sum": 21.217954450935462,
+              "native_sum": 26.592655576892216,
+              "max_pair_error": 7.771561172376096e-16,
+              "feature_sum": 5.374701125956749,
+              "pooled_feature_l1": 122.25920790052386,
+              "signed_residual_fraction": 0.14788384508860236,
+              "local_l1_residual_fraction": 0.6168373213125986
+            }
+          },
+          "relative_l1_drift": {
+            "features": 6.1576532425216274e-15,
+            "residual": 6.072233908888002e-15
+          },
+          "overlap": {
+            "eligible": 8100,
+            "shared": 0.25049382716049384,
+            "permuted": 0.08302823045267489,
+            "sign_agreement": 0.18570724494825036
+          }
+        },
+        "6": {
+          "pairs": 8100,
+          "grids": {
+            "primary": {
+              "feature_l1": 182.1518465805567,
+              "residual_l1": 283.2324951251843,
+              "residual_sum": 15.113642277113424,
+              "native_sum": 26.592655576892028,
+              "max_pair_error": 7.771561172376096e-16,
+              "feature_sum": 11.479013299778611,
+              "pooled_feature_l1": 134.83403363152206,
+              "signed_residual_fraction": 0.10079277444968408,
+              "local_l1_residual_fraction": 0.6085991077548331
+            },
+            "refined": {
+              "feature_l1": 182.15184658055722,
+              "residual_l1": 283.232495125185,
+              "residual_sum": 15.113642277113433,
+              "native_sum": 26.592655576892216,
+              "max_pair_error": 4.996003610813204e-16,
+              "feature_sum": 11.479013299778785,
+              "pooled_feature_l1": 134.8340336315226,
+              "signed_residual_fraction": 0.10079277444968378,
+              "local_l1_residual_fraction": 0.608599107754833
+            }
+          },
+          "relative_l1_drift": {
+            "features": 6.889599263636908e-15,
+            "residual": 6.07081563301708e-15
+          },
+          "overlap": {
+            "eligible": 8100,
+            "shared": 0.2854320987654321,
+            "permuted": 0.10346139308032312,
+            "sign_agreement": 0.21678200692041522
+          }
+        },
+        "7": {
+          "pairs": 8100,
+          "grids": {
+            "primary": {
+              "feature_l1": 181.19951640928636,
+              "residual_l1": 282.0228684783936,
+              "residual_sum": 13.734948366066789,
+              "native_sum": 26.592655576892028,
+              "max_pair_error": 5.551115123125783e-16,
+              "feature_sum": 12.85770721082524,
+              "pooled_feature_l1": 132.20502830412937,
+              "signed_residual_fraction": 0.09411368070248388,
+              "local_l1_residual_fraction": 0.6088282381836474
+            },
+            "refined": {
+              "feature_l1": 181.19951640928684,
+              "residual_l1": 282.0228684783943,
+              "residual_sum": 13.734948366066808,
+              "native_sum": 26.592655576892216,
+              "max_pair_error": 4.996003610813204e-16,
+              "feature_sum": 12.857707210825406,
+              "pooled_feature_l1": 132.20502830412988,
+              "signed_residual_fraction": 0.09411368070248367,
+              "local_l1_residual_fraction": 0.6088282381836473
+            }
+          },
+          "relative_l1_drift": {
+            "features": 6.913761036707329e-15,
+            "residual": 6.0766111114990784e-15
+          },
+          "overlap": {
+            "eligible": 8100,
+            "shared": 0.27874074074074073,
+            "permuted": 0.10775302545343698,
+            "sign_agreement": 0.21286207812915228
+          }
+        },
+        "pca32": {
+          "pairs": 8100,
+          "grids": {
+            "primary": {
+              "feature_l1": 110.73884760089724,
+              "residual_l1": 317.10940607866235,
+              "residual_sum": 4.9147045490063075,
+              "native_sum": 26.592655576892028,
+              "max_pair_error": 8.881784197001252e-16,
+              "feature_sum": 21.67795102788572,
+              "pooled_feature_l1": 45.8349414005187,
+              "signed_residual_fraction": 0.09684214455199182,
+              "local_l1_residual_fraction": 0.7411726081653333
+            },
+            "refined": {
+              "feature_l1": 110.73884760089759,
+              "residual_l1": 317.1094060786629,
+              "residual_sum": 4.9147045490063235,
+              "native_sum": 26.592655576892216,
+              "max_pair_error": 9.992007221626409e-16,
+              "feature_sum": 21.677951027885893,
+              "pooled_feature_l1": 45.834941400518986,
+              "signed_residual_fraction": 0.09684214455199157,
+              "local_l1_residual_fraction": 0.741172608165333
+            }
+          },
+          "relative_l1_drift": {
+            "features": 8.017275522708806e-15,
+            "residual": 5.737486771000782e-15
+          }
+        },
+        "untrained0": {
+          "pairs": 8100,
+          "grids": {
+            "primary": {
+              "feature_l1": 132.21183767414604,
+              "residual_l1": 394.2692704309725,
+              "residual_sum": 26.90462948981957,
+              "native_sum": 26.592655576892028,
+              "max_pair_error": 5.551115123125783e-16,
+              "feature_sum": -0.3119739129275483,
+              "pooled_feature_l1": 108.45604560175599,
+              "signed_residual_fraction": 0.19876252443050968,
+              "local_l1_residual_fraction": 0.7488763877017439
+            },
+            "refined": {
+              "feature_l1": 132.21183767414644,
+              "residual_l1": 394.2692704309734,
+              "residual_sum": 26.90462948981971,
+              "native_sum": 26.592655576892216,
+              "max_pair_error": 6.661338147750939e-16,
+              "feature_sum": -0.3119739129275034,
+              "pooled_feature_l1": 108.45604560175634,
+              "signed_residual_fraction": 0.19876252443050998,
+              "local_l1_residual_fraction": 0.7488763877017438
+            }
+          },
+          "relative_l1_drift": {
+            "features": 6.24217976000224e-15,
+            "residual": 6.295402659700197e-15
+          },
+          "overlap": {
+            "eligible": 8100,
+            "shared": 0.158,
+            "permuted": 0.02819907940862673,
+            "sign_agreement": 0.4030317237068292
+          }
+        },
+        "untrained1": {
+          "pairs": 8100,
+          "grids": {
+            "primary": {
+              "feature_l1": 129.37894721479097,
+              "residual_l1": 397.6246642907622,
+              "residual_sum": 11.539433971954434,
+              "native_sum": 26.592655576892028,
+              "max_pair_error": 4.440892098500626e-16,
+              "feature_sum": 15.053221604937598,
+              "pooled_feature_l1": 105.64840302086915,
+              "signed_residual_fraction": 0.09846955339453096,
+              "local_l1_residual_fraction": 0.7545008337890153
+            },
+            "refined": {
+              "feature_l1": 129.37894721479134,
+              "residual_l1": 397.62466429076306,
+              "residual_sum": 11.539433971954562,
+              "native_sum": 26.592655576892216,
+              "max_pair_error": 4.996003610813204e-16,
+              "feature_sum": 15.05322160493765,
+              "pooled_feature_l1": 105.64840302086951,
+              "signed_residual_fraction": 0.09846955339453166,
+              "local_l1_residual_fraction": 0.7545008337890152
+            }
+          },
+          "relative_l1_drift": {
+            "features": 6.609042790702945e-15,
+            "residual": 6.440515909898595e-15
+          },
+          "overlap": {
+            "eligible": 8100,
+            "shared": 0.16639506172839505,
+            "permuted": 0.03841681450998324,
+            "sign_agreement": 0.32749666122570115
+          }
+        }
+      },
+      "reductions": {
+        "4": {
+          "primary": {
+            "pca32": 0.1376933856179522,
+            "untrained0": 0.30644978228840347,
+            "untrained1": 0.31230237230848235
+          },
+          "refined": {
+            "pca32": 0.13769338561795164,
+            "untrained0": 0.30644978228840336,
+            "untrained1": 0.3123023723084821
+          }
+        },
+        "6": {
+          "primary": {
+            "pca32": 0.10683035666584584,
+            "untrained0": 0.28162675519807767,
+            "untrained1": 0.28768881671265967
+          },
+          "refined": {
+            "pca32": 0.10683035666584528,
+            "untrained0": 0.28162675519807767,
+            "untrained1": 0.28768881671265945
+          }
+        },
+        "5": {
+          "primary": {
+            "pca32": 0.13901456265432532,
+            "untrained0": 0.3075124003942251,
+            "untrained1": 0.3133560234095184
+          },
+          "refined": {
+            "pca32": 0.13901456265432477,
+            "untrained0": 0.307512400394225,
+            "untrained1": 0.3133560234095182
+          }
+        },
+        "7": {
+          "primary": {
+            "pca32": 0.11064489708503045,
+            "untrained0": 0.2846947768206314,
+            "untrained1": 0.2907309485405438
+          },
+          "refined": {
+            "pca32": 0.11064489708502989,
+            "untrained0": 0.28469477682063127,
+            "untrained1": 0.2907309485405436
+          }
+        }
+      }
+    },
+    "5Z28": {
+      "checks": {
+        "pairs": 10609,
+        "baseline": 0.023324640774491253,
+        "max_pair_error": {
+          "primary": 1.2385925618474403e-15,
+          "refined": 1.9984014443252818e-15
+        },
+        "replay_error": 9.394725656308722e-07
+      },
+      "structure": {
+        "selected": "AB",
+        "assignments": {
+          "AB": {
+            "dockq": 0.015329842627345611,
+            "resolved": 9408,
+            "positives": 77,
+            "prevalence": 0.00818452380952381,
+            "average_precision": 0.02592959028870849
+          },
+          "BA": {
+            "dockq": 0.015316946911845241,
+            "resolved": 9408,
+            "positives": 77,
+            "prevalence": 0.00818452380952381,
+            "average_precision": 0.025856037618493158
+          }
+        }
+      },
+      "metrics": {
+        "4": {
+          "pairs": 10609,
+          "grids": {
+            "primary": {
+              "feature_l1": 1640.8045785501445,
+              "residual_l1": 2250.4009208648094,
+              "residual_sum": -22.813880324656306,
+              "native_sum": -176.29229977087135,
+              "max_pair_error": 1.8388068845354155e-16,
+              "feature_sum": -153.47841944621493,
+              "pooled_feature_l1": 1105.1350380562353,
+              "signed_residual_fraction": 0.020225987146123933,
+              "local_l1_residual_fraction": 0.5783300114073028
+            },
+            "refined": {
+              "feature_l1": 1640.804578550144,
+              "residual_l1": 2250.400920864809,
+              "residual_sum": -22.813880324656303,
+              "native_sum": -176.2922997708712,
+              "max_pair_error": 2.0469737016526324e-16,
+              "feature_sum": -153.4784194462149,
+              "pooled_feature_l1": 1105.1350380562349,
+              "signed_residual_fraction": 0.020225987146123937,
+              "local_l1_residual_fraction": 0.5783300114073028
+            }
+          },
+          "relative_l1_drift": {
+            "features": 2.1086559787421484e-15,
+            "residual": 1.2384374208150293e-15
+          },
+          "overlap": {
+            "eligible": 10609,
+            "shared": 0.1729097935714959,
+            "permuted": 0.0420148625935678,
+            "sign_agreement": 0.27485826428259924
+          }
+        },
+        "5": {
+          "pairs": 10609,
+          "grids": {
+            "primary": {
+              "feature_l1": 1597.4988126988192,
+              "residual_l1": 2264.561088337313,
+              "residual_sum": -48.713933574881366,
+              "native_sum": -176.29229977087135,
+              "max_pair_error": 1.734723475976807e-16,
+              "feature_sum": -127.5783661959899,
+              "pooled_feature_l1": 1117.4067284972095,
+              "signed_residual_fraction": 0.04177435076771654,
+              "local_l1_residual_fraction": 0.5863609437362081
+            },
+            "refined": {
+              "feature_l1": 1597.498812698819,
+              "residual_l1": 2264.5610883373124,
+              "residual_sum": -48.71393357488137,
+              "native_sum": -176.2922997708712,
+              "max_pair_error": 2.220446049250313e-16,
+              "feature_sum": -127.57836619598986,
+              "pooled_feature_l1": 1117.4067284972093,
+              "signed_residual_fraction": 0.04177435076771655,
+              "local_l1_residual_fraction": 0.5863609437362082
+            }
+          },
+          "relative_l1_drift": {
+            "features": 2.1290257164730595e-15,
+            "residual": 1.2436278646104785e-15
+          },
+          "overlap": {
+            "eligible": 10609,
+            "shared": 0.18748232632670375,
+            "permuted": 0.03740199599148407,
+            "sign_agreement": 0.32860734037204625
+          }
+        },
+        "6": {
+          "pairs": 10609,
+          "grids": {
+            "primary": {
+              "feature_l1": 1658.6879501691053,
+              "residual_l1": 2300.0172461646575,
+              "residual_sum": 1.4865029977457263,
+              "native_sum": -176.29229977087135,
+              "max_pair_error": 2.220446049250313e-16,
+              "feature_sum": -177.77880276861706,
+              "pooled_feature_l1": 1124.5877711022933,
+              "signed_residual_fraction": 0.0013200754443429077,
+              "local_l1_residual_fraction": 0.5810024066188991
+            },
+            "refined": {
+              "feature_l1": 1658.6879501691053,
+              "residual_l1": 2300.017246164656,
+              "residual_sum": 1.4865029977457231,
+              "native_sum": -176.2922997708712,
+              "max_pair_error": 2.220446049250313e-16,
+              "feature_sum": -177.77880276861706,
+              "pooled_feature_l1": 1124.5877711022931,
+              "signed_residual_fraction": 0.0013200754443429051,
+              "local_l1_residual_fraction": 0.5810024066188989
+            }
+          },
+          "relative_l1_drift": {
+            "features": 1.972678144809393e-15,
+            "residual": 1.2354311591272943e-15
+          },
+          "overlap": {
+            "eligible": 10609,
+            "shared": 0.23602601564709208,
+            "permuted": 0.07215689408952738,
+            "sign_agreement": 0.5996805111821086
+          }
+        },
+        "7": {
+          "pairs": 10609,
+          "grids": {
+            "primary": {
+              "feature_l1": 1611.7312672391024,
+              "residual_l1": 2318.9386743881537,
+              "residual_sum": -3.04087248078147,
+              "native_sum": -176.29229977087135,
+              "max_pair_error": 1.8388068845354155e-16,
+              "feature_sum": -173.25142729008985,
+              "pooled_feature_l1": 1092.888112541798,
+              "signed_residual_fraction": 0.0027746984725646427,
+              "local_l1_residual_fraction": 0.5899601617092626
+            },
+            "refined": {
+              "feature_l1": 1611.731267239102,
+              "residual_l1": 2318.938674388153,
+              "residual_sum": -3.0408724807814718,
+              "native_sum": -176.2922997708712,
+              "max_pair_error": 2.220446049250313e-16,
+              "feature_sum": -173.2514272900898,
+              "pooled_feature_l1": 1092.8881125417975,
+              "signed_residual_fraction": 0.0027746984725646453,
+              "local_l1_residual_fraction": 0.5899601617092625
+            }
+          },
+          "relative_l1_drift": {
+            "features": 2.055447919231685e-15,
+            "residual": 1.220791827465298e-15
+          },
+          "overlap": {
+            "eligible": 10609,
+            "shared": 0.20535394476387972,
+            "permuted": 0.06472876920439209,
+            "sign_agreement": 0.5766088313595887
+          }
+        },
+        "pca32": {
+          "pairs": 10609,
+          "grids": {
+            "primary": {
+              "feature_l1": 800.9664750885736,
+              "residual_l1": 2107.7224916015866,
+              "residual_sum": 11.362151701787424,
+              "native_sum": -176.29229977087135,
+              "max_pair_error": 1.734723475976807e-16,
+              "feature_sum": -187.65445147265876,
+              "pooled_feature_l1": 247.70764702278527,
+              "signed_residual_fraction": 0.04385749229637907,
+              "local_l1_residual_fraction": 0.7246297269109508
+            },
+            "refined": {
+              "feature_l1": 800.9664750885734,
+              "residual_l1": 2107.7224916015866,
+              "residual_sum": 11.362151701787422,
+              "native_sum": -176.2922997708712,
+              "max_pair_error": 2.42861286636753e-16,
+              "feature_sum": -187.6544514726587,
+              "pooled_feature_l1": 247.70764702278512,
+              "signed_residual_fraction": 0.04385749229637909,
+              "local_l1_residual_fraction": 0.724629726910951
+            }
+          },
+          "relative_l1_drift": {
+            "features": 2.507386964321522e-15,
+            "residual": 1.2436715927593913e-15
+          }
+        },
+        "untrained0": {
+          "pairs": 10609,
+          "grids": {
+            "primary": {
+              "feature_l1": 1298.8228048547767,
+              "residual_l1": 2778.8751979179256,
+              "residual_sum": -164.1048421779344,
+              "native_sum": -176.29229977087135,
+              "max_pair_error": 1.1796119636642288e-16,
+              "feature_sum": -12.187457592936845,
+              "pooled_feature_l1": 1047.9694823763077,
+              "signed_residual_fraction": 0.13539173205264152,
+              "local_l1_residual_fraction": 0.681481364247274
+            },
+            "refined": {
+              "feature_l1": 1298.8228048547767,
+              "residual_l1": 2778.8751979179247,
+              "residual_sum": -164.10484217793436,
+              "native_sum": -176.2922997708712,
+              "max_pair_error": 2.2898349882893854e-16,
+              "feature_sum": -12.187457592936827,
+              "pooled_feature_l1": 1047.9694823763075,
+              "signed_residual_fraction": 0.13539173205264152,
+              "local_l1_residual_fraction": 0.6814813642472739
+            }
+          },
+          "relative_l1_drift": {
+            "features": 1.4515043988373042e-15,
+            "residual": 1.2765843667442065e-15
+          },
+          "overlap": {
+            "eligible": 10609,
+            "shared": 0.17189178998963145,
+            "permuted": 0.030292457684094005,
+            "sign_agreement": 0.22844922132046502
+          }
+        },
+        "untrained1": {
+          "pairs": 10609,
+          "grids": {
+            "primary": {
+              "feature_l1": 1212.325375980629,
+              "residual_l1": 2754.8139526101368,
+              "residual_sum": -141.3993094254783,
+              "native_sum": -176.29229977087135,
+              "max_pair_error": 1.3877787807814457e-16,
+              "feature_sum": -34.892990345393066,
+              "pooled_feature_l1": 1034.803829027617,
+              "signed_residual_fraction": 0.12021674216193823,
+              "local_l1_residual_fraction": 0.6944081678091
+            },
+            "refined": {
+              "feature_l1": 1212.3253759806285,
+              "residual_l1": 2754.8139526101363,
+              "residual_sum": -141.39930942547826,
+              "native_sum": -176.2922997708712,
+              "max_pair_error": 1.8041124150158794e-16,
+              "feature_sum": -34.89299034539305,
+              "pooled_feature_l1": 1034.8038290276168,
+              "signed_residual_fraction": 0.12021674216193823,
+              "local_l1_residual_fraction": 0.6944081678091001
+            }
+          },
+          "relative_l1_drift": {
+            "features": 1.445844887082474e-15,
+            "residual": 1.29114950981123e-15
+          },
+          "overlap": {
+            "eligible": 10609,
+            "shared": 0.11578848147799038,
+            "permuted": 0.01822353749501081,
+            "sign_agreement": 0.32318463041354606
+          }
+        }
+      },
+      "reductions": {
+        "4": {
+          "primary": {
+            "pca32": -0.06769317584821444,
+            "untrained0": 0.190175606824328,
+            "untrained1": 0.1831023947252064
+          },
+          "refined": {
+            "pca32": -0.06769317584821422,
+            "untrained0": 0.19017560682432788,
+            "untrained1": 0.1831023947252064
+          }
+        },
+        "6": {
+          "primary": {
+            "pca32": -0.09123343102770254,
+            "untrained0": 0.1723207836437033,
+            "untrained1": 0.16509162298040758
+          },
+          "refined": {
+            "pca32": -0.0912334310277021,
+            "untrained0": 0.1723207836437035,
+            "untrained1": 0.16509162298040803
+          }
+        },
+        "5": {
+          "primary": {
+            "pca32": -0.07441140727048468,
+            "untrained0": 0.1850799596779168,
+            "untrained1": 0.1779622409013567
+          },
+          "refined": {
+            "pca32": -0.07441140727048445,
+            "untrained0": 0.18507995967791668,
+            "untrained1": 0.17796224090135682
+          }
+        },
+        "7": {
+          "primary": {
+            "pca32": -0.10021062242689793,
+            "untrained0": 0.16551175953291453,
+            "untrained1": 0.1582231271222505
+          },
+          "refined": {
+            "pca32": -0.10021062242689749,
+            "untrained0": 0.16551175953291453,
+            "untrained1": 0.15822312712225073
+          }
+        }
+      }
+    }
+  }
+}

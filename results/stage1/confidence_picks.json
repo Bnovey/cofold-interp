@@ -1,0 +1,690 @@
+{
+  "4DJG": {
+    "4": {
+      "seed": 0,
+      "groups": {
+        "local": [
+          {
+            "feature": 564,
+            "scale": 1.0,
+            "norm": 2726.8234837517493,
+            "local_prediction": -0.006795572549444067
+          },
+          {
+            "feature": 422,
+            "scale": 1.0,
+            "norm": 2834.599734901198,
+            "local_prediction": -0.005054580378524893
+          },
+          {
+            "feature": 566,
+            "scale": 1.0,
+            "norm": 3037.5570153406657,
+            "local_prediction": 0.00434478163886908
+          }
+        ],
+        "ig": [
+          {
+            "feature": 235,
+            "scale": 1.0,
+            "norm": 4400.486672993982,
+            "local_prediction": -0.0013119078743926928
+          },
+          {
+            "feature": 422,
+            "scale": 1.0,
+            "norm": 2834.599734901198,
+            "local_prediction": -0.005054580378524893
+          },
+          {
+            "feature": 15,
+            "scale": 1.0,
+            "norm": 2336.489698577587,
+            "local_prediction": -0.002083429036246143
+          }
+        ],
+        "activity": [
+          {
+            "feature": 304,
+            "scale": 1.0,
+            "norm": 3158.1078316824023,
+            "local_prediction": -0.0036523311083324493
+          },
+          {
+            "feature": 235,
+            "scale": 1.0,
+            "norm": 4400.486672993982,
+            "local_prediction": -0.0013119078743926928
+          },
+          {
+            "feature": 295,
+            "scale": 1.0,
+            "norm": 2816.6272491977365,
+            "local_prediction": 0.0016540343329525832
+          }
+        ],
+        "control": [
+          {
+            "feature": 507,
+            "scale": 0.9716268689348665,
+            "norm": 2726.8234837517493,
+            "local_prediction": 0.0016523815774297736
+          },
+          {
+            "feature": 783,
+            "scale": 0.9582318969339588,
+            "norm": 2834.599734901198,
+            "local_prediction": -0.0025523436456500403
+          },
+          {
+            "feature": 366,
+            "scale": 0.945557139030696,
+            "norm": 3037.5570153406657,
+            "local_prediction": -0.0008536404837445295
+          }
+        ]
+      }
+    },
+    "6": {
+      "seed": 1,
+      "groups": {
+        "local": [
+          {
+            "feature": 213,
+            "scale": 1.0,
+            "norm": 2331.654642142067,
+            "local_prediction": 0.008871854703825477
+          },
+          {
+            "feature": 295,
+            "scale": 1.0,
+            "norm": 3930.1102379029167,
+            "local_prediction": -0.00473462602280327
+          },
+          {
+            "feature": 766,
+            "scale": 1.0,
+            "norm": 3208.139000116471,
+            "local_prediction": -0.004641307136049481
+          }
+        ],
+        "ig": [
+          {
+            "feature": 432,
+            "scale": 1.0,
+            "norm": 2726.8055011158494,
+            "local_prediction": -0.0011979140349978907
+          },
+          {
+            "feature": 240,
+            "scale": 1.0,
+            "norm": 2389.6342642158734,
+            "local_prediction": 0.0012544734826177549
+          },
+          {
+            "feature": 21,
+            "scale": 1.0,
+            "norm": 1916.4654260384698,
+            "local_prediction": -0.002329985990474201
+          }
+        ],
+        "activity": [
+          {
+            "feature": 766,
+            "scale": 1.0,
+            "norm": 3208.139000116471,
+            "local_prediction": -0.004641307136049481
+          },
+          {
+            "feature": 240,
+            "scale": 1.0,
+            "norm": 2389.6342642158734,
+            "local_prediction": 0.0012544734826177549
+          },
+          {
+            "feature": 47,
+            "scale": 1.0,
+            "norm": 3938.9101656201706,
+            "local_prediction": -0.0023891080845860023
+          }
+        ],
+        "control": [
+          {
+            "feature": 607,
+            "scale": 0.9999704711692667,
+            "norm": 2331.654642142067,
+            "local_prediction": 0.0007370759446688203
+          },
+          {
+            "feature": 60,
+            "scale": 1.2965238427251882,
+            "norm": 3930.110237902916,
+            "local_prediction": -0.0010573008134211798
+          },
+          {
+            "feature": 592,
+            "scale": 1.1594722767849148,
+            "norm": 3208.139000116471,
+            "local_prediction": 0.0031716569210568112
+          }
+        ]
+      }
+    }
+  },
+  "1UDV": {
+    "4": {
+      "seed": 0,
+      "groups": {
+        "local": [
+          {
+            "feature": 235,
+            "scale": 1.0,
+            "norm": 4076.988095551597,
+            "local_prediction": -0.017318328100753302
+          },
+          {
+            "feature": 270,
+            "scale": 1.0,
+            "norm": 2914.2600970378357,
+            "local_prediction": -0.013320838422963851
+          },
+          {
+            "feature": 178,
+            "scale": 1.0,
+            "norm": 4411.079311666988,
+            "local_prediction": 0.012820649810549992
+          }
+        ],
+        "ig": [
+          {
+            "feature": 878,
+            "scale": 1.0,
+            "norm": 1247.743495502876,
+            "local_prediction": -0.0007418800939932708
+          },
+          {
+            "feature": 682,
+            "scale": 1.0,
+            "norm": 4608.844159030592,
+            "local_prediction": 0.0004693652135523817
+          },
+          {
+            "feature": 178,
+            "scale": 1.0,
+            "norm": 4411.079311666988,
+            "local_prediction": 0.012820649810549992
+          }
+        ],
+        "activity": [
+          {
+            "feature": 178,
+            "scale": 1.0,
+            "norm": 4411.079311666988,
+            "local_prediction": 0.012820649810549992
+          },
+          {
+            "feature": 295,
+            "scale": 1.0,
+            "norm": 4734.325370683564,
+            "local_prediction": -0.001100579400838076
+          },
+          {
+            "feature": 304,
+            "scale": 1.0,
+            "norm": 5069.160073382683,
+            "local_prediction": -0.00508832954142215
+          }
+        ],
+        "control": [
+          {
+            "feature": 15,
+            "scale": 0.9806253852084997,
+            "norm": 4076.988095551597,
+            "local_prediction": 0.002011676844028577
+          },
+          {
+            "feature": 855,
+            "scale": 0.9984017248145345,
+            "norm": 2914.2600970378357,
+            "local_prediction": -0.0020441821980678927
+          },
+          {
+            "feature": 782,
+            "scale": 1.0533716906320127,
+            "norm": 4411.079311666988,
+            "local_prediction": 0.005294797413069651
+          }
+        ]
+      }
+    },
+    "6": {
+      "seed": 1,
+      "groups": {
+        "local": [
+          {
+            "feature": 403,
+            "scale": 1.0,
+            "norm": 2576.5493503410094,
+            "local_prediction": 0.04123146445571569
+          },
+          {
+            "feature": 811,
+            "scale": 1.0,
+            "norm": 1949.9903981257646,
+            "local_prediction": -0.02638462842545374
+          },
+          {
+            "feature": 59,
+            "scale": 1.0,
+            "norm": 3564.275804226156,
+            "local_prediction": -0.025997116267852574
+          }
+        ],
+        "ig": [
+          {
+            "feature": 432,
+            "scale": 1.0,
+            "norm": 4530.8938168957575,
+            "local_prediction": -0.00015636124059050416
+          },
+          {
+            "feature": 403,
+            "scale": 1.0,
+            "norm": 2576.5493503410094,
+            "local_prediction": 0.04123146445571569
+          },
+          {
+            "feature": 817,
+            "scale": 1.0,
+            "norm": 4577.724552526037,
+            "local_prediction": -0.005188428929028599
+          }
+        ],
+        "activity": [
+          {
+            "feature": 337,
+            "scale": 1.0,
+            "norm": 3829.089801057199,
+            "local_prediction": -0.009493036832271916
+          },
+          {
+            "feature": 59,
+            "scale": 1.0,
+            "norm": 3564.275804226156,
+            "local_prediction": -0.025997116267852574
+          },
+          {
+            "feature": 454,
+            "scale": 1.0,
+            "norm": 4036.8809655541463,
+            "local_prediction": 0.0011942474521064387
+          }
+        ],
+        "control": [
+          {
+            "feature": 769,
+            "scale": 0.989469120515929,
+            "norm": 2576.5493503410094,
+            "local_prediction": -0.0005412630563931272
+          },
+          {
+            "feature": 425,
+            "scale": 1.0024180746299405,
+            "norm": 1949.9903981257644,
+            "local_prediction": -0.00016169051261130538
+          },
+          {
+            "feature": 530,
+            "scale": 0.9917493342285494,
+            "norm": 3564.275804226156,
+            "local_prediction": -0.009817370271341492
+          }
+        ]
+      }
+    }
+  },
+  "4RZK": {
+    "4": {
+      "seed": 0,
+      "groups": {
+        "local": [
+          {
+            "feature": 782,
+            "scale": 1.0,
+            "norm": 3738.5971423888295,
+            "local_prediction": 0.041257008785597446
+          },
+          {
+            "feature": 178,
+            "scale": 1.0,
+            "norm": 5381.327340349919,
+            "local_prediction": 0.028150403073135086
+          },
+          {
+            "feature": 761,
+            "scale": 1.0,
+            "norm": 4726.5655079940825,
+            "local_prediction": -0.025918242429155348
+          }
+        ],
+        "ig": [
+          {
+            "feature": 235,
+            "scale": 1.0,
+            "norm": 8781.313577596484,
+            "local_prediction": -0.01848489601234398
+          },
+          {
+            "feature": 782,
+            "scale": 1.0,
+            "norm": 3738.5971423888295,
+            "local_prediction": 0.041257008785597446
+          },
+          {
+            "feature": 761,
+            "scale": 1.0,
+            "norm": 4726.5655079940825,
+            "local_prediction": -0.025918242429155348
+          }
+        ],
+        "activity": [
+          {
+            "feature": 304,
+            "scale": 1.0,
+            "norm": 7348.79496403797,
+            "local_prediction": -0.011518767631049908
+          },
+          {
+            "feature": 235,
+            "scale": 1.0,
+            "norm": 8781.313577596484,
+            "local_prediction": -0.01848489601234398
+          },
+          {
+            "feature": 178,
+            "scale": 1.0,
+            "norm": 5381.327340349919,
+            "local_prediction": 0.028150403073135086
+          }
+        ],
+        "control": [
+          {
+            "feature": 456,
+            "scale": 1.0275359262458774,
+            "norm": 3738.5971423888295,
+            "local_prediction": -0.00130989728288975
+          },
+          {
+            "feature": 245,
+            "scale": 0.9706122846444801,
+            "norm": 5381.327340349919,
+            "local_prediction": -0.0024138172794971996
+          },
+          {
+            "feature": 297,
+            "scale": 0.975176692683731,
+            "norm": 4726.5655079940825,
+            "local_prediction": 0.01126773834057268
+          }
+        ]
+      }
+    },
+    "6": {
+      "seed": 1,
+      "groups": {
+        "local": [
+          {
+            "feature": 602,
+            "scale": 1.0,
+            "norm": 2677.157706778311,
+            "local_prediction": -0.01705966739033779
+          },
+          {
+            "feature": 47,
+            "scale": 1.0,
+            "norm": 7333.711977935946,
+            "local_prediction": -0.01580054558128238
+          },
+          {
+            "feature": 577,
+            "scale": 1.0,
+            "norm": 2708.309531820461,
+            "local_prediction": -0.014874163078591095
+          }
+        ],
+        "ig": [
+          {
+            "feature": 47,
+            "scale": 1.0,
+            "norm": 7333.711977935946,
+            "local_prediction": -0.01580054558128238
+          },
+          {
+            "feature": 766,
+            "scale": 1.0,
+            "norm": 4991.450693587961,
+            "local_prediction": -0.008383519198884878
+          },
+          {
+            "feature": 232,
+            "scale": 1.0,
+            "norm": 4360.573700854151,
+            "local_prediction": -0.009949710497054003
+          }
+        ],
+        "activity": [
+          {
+            "feature": 337,
+            "scale": 1.0,
+            "norm": 5670.369121340876,
+            "local_prediction": 0.012359171348872924
+          },
+          {
+            "feature": 296,
+            "scale": 1.0,
+            "norm": 6200.805279599567,
+            "local_prediction": 8.305080270613391e-06
+          },
+          {
+            "feature": 240,
+            "scale": 1.0,
+            "norm": 5762.7416532542165,
+            "local_prediction": 0.00702110221868861
+          }
+        ],
+        "control": [
+          {
+            "feature": 307,
+            "scale": 0.9940501084553065,
+            "norm": 2677.157706778311,
+            "local_prediction": -0.0003537755514714102
+          },
+          {
+            "feature": 60,
+            "scale": 1.1530836792459795,
+            "norm": 7333.711977935946,
+            "local_prediction": -0.006082601900519072
+          },
+          {
+            "feature": 219,
+            "scale": 0.9945117081982471,
+            "norm": 2708.309531820461,
+            "local_prediction": -0.0015540480955616807
+          }
+        ]
+      }
+    }
+  },
+  "5Z28": {
+    "4": {
+      "seed": 0,
+      "groups": {
+        "local": [
+          {
+            "feature": 784,
+            "scale": 1.0,
+            "norm": 1942.663029790563,
+            "local_prediction": -0.013527210979729904
+          },
+          {
+            "feature": 481,
+            "scale": 1.0,
+            "norm": 1535.1113068547422,
+            "local_prediction": 0.009432662401196279
+          },
+          {
+            "feature": 103,
+            "scale": 1.0,
+            "norm": 2046.763971567861,
+            "local_prediction": -0.007250789803929022
+          }
+        ],
+        "ig": [
+          {
+            "feature": 288,
+            "scale": 1.0,
+            "norm": 3660.2717441315813,
+            "local_prediction": -0.0014615151328585324
+          },
+          {
+            "feature": 682,
+            "scale": 1.0,
+            "norm": 6405.218008355603,
+            "local_prediction": 0.0002043866536612806
+          },
+          {
+            "feature": 109,
+            "scale": 1.0,
+            "norm": 6015.265107910923,
+            "local_prediction": 0.0058191647839193885
+          }
+        ],
+        "activity": [
+          {
+            "feature": 304,
+            "scale": 1.0,
+            "norm": 7170.209301564754,
+            "local_prediction": -0.0036274816569795455
+          },
+          {
+            "feature": 178,
+            "scale": 1.0,
+            "norm": 6448.988561068117,
+            "local_prediction": -0.0019159379196501615
+          },
+          {
+            "feature": 295,
+            "scale": 1.0,
+            "norm": 5778.118215896827,
+            "local_prediction": -0.005910935294998409
+          }
+        ],
+        "control": [
+          {
+            "feature": 293,
+            "scale": 1.0023387388071827,
+            "norm": 1942.6630297905633,
+            "local_prediction": -0.0021169197386390966
+          },
+          {
+            "feature": 13,
+            "scale": 1.0111061090136582,
+            "norm": 1535.1113068547422,
+            "local_prediction": 1.1055588690341717e-05
+          },
+          {
+            "feature": 193,
+            "scale": 0.9982387725728731,
+            "norm": 2046.763971567861,
+            "local_prediction": -8.623838278013536e-06
+          }
+        ]
+      }
+    },
+    "6": {
+      "seed": 1,
+      "groups": {
+        "local": [
+          {
+            "feature": 59,
+            "scale": 1.0,
+            "norm": 6185.845364215337,
+            "local_prediction": -0.010804611859881592
+          },
+          {
+            "feature": 766,
+            "scale": 1.0,
+            "norm": 2468.6623305904177,
+            "local_prediction": -0.008153448645396924
+          },
+          {
+            "feature": 530,
+            "scale": 1.0,
+            "norm": 4409.5860909728135,
+            "local_prediction": -0.007816331505403399
+          }
+        ],
+        "ig": [
+          {
+            "feature": 817,
+            "scale": 1.0,
+            "norm": 6238.1659174580545,
+            "local_prediction": -0.0022486077565985847
+          },
+          {
+            "feature": 296,
+            "scale": 1.0,
+            "norm": 6296.111894388707,
+            "local_prediction": 0.0018861728817654573
+          },
+          {
+            "feature": 193,
+            "scale": 1.0,
+            "norm": 4518.761196849149,
+            "local_prediction": -0.000722462628186973
+          }
+        ],
+        "activity": [
+          {
+            "feature": 337,
+            "scale": 1.0,
+            "norm": 7032.694993493582,
+            "local_prediction": -0.001649517347143876
+          },
+          {
+            "feature": 296,
+            "scale": 1.0,
+            "norm": 6296.111894388707,
+            "local_prediction": 0.0018861728817654573
+          },
+          {
+            "feature": 313,
+            "scale": 1.0,
+            "norm": 4484.871999609796,
+            "local_prediction": -0.001145215877939981
+          }
+        ],
+        "control": [
+          {
+            "feature": 457,
+            "scale": 1.123599538836968,
+            "norm": 6185.845364215337,
+            "local_prediction": -0.0015294098245323556
+          },
+          {
+            "feature": 86,
+            "scale": 0.9980269466601025,
+            "norm": 2468.6623305904177,
+            "local_prediction": -0.001224207139628082
+          },
+          {
+            "feature": 787,
+            "scale": 0.9774494968166166,
+            "norm": 4409.5860909728135,
+            "local_prediction": 0.0046628771074873334
+          }
+        ]
+      }
+    }
+  }
+}

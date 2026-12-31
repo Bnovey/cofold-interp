@@ -87,7 +87,7 @@ tested. Its residual can still reflect distance, burial and other aspects
 of geometry. It is inappropriate to label that residual as chemistry
 or as evidence that the model understands physical binding.
 
-## Paused after the primary ipTM decision · 2026-12-30 UTC
+## Primary ipTM decision · 2026-12-30 UTC
 
 The small-dimer residual branch passed its prospective numerical and
 ranking criteria. All three cases passed on both grids. Refined grid
@@ -129,35 +129,43 @@ ipTM checks used 216, 168 and 312 quadrature nodes respectively. The
 CPU analysis process reached a high-water mark of 1,441 MiB on macOS.
 This covers the head analysis and excludes the separate capture process.
 
-### Pause and handoff
+## Secondary gPDE check · 2026-12-31 UTC
 
-The runner was stopped as it entered gPDE on 2ZTA. No secondary score
-finished. No SAE was trained. The [provenance record](../results/step5/dimers.json.prov.json)
-identifies the five captures, checkpoint, seed, split and analysis files
-by digest. Its Git revision is the parent of the uncommitted work used
-for the experiment. The input hashes identify the exact analysis versions.
+The resumed run passed native replay, integration and split-map checks on
+all three dimers. Each used 120 quadrature nodes. The combined span is
+the same eight directions used for ipTM. Results below use the refined grid.
 
-On 2026-12-31 UTC the saved ipTM reports passed a separate verification
-against all five cached captures. The check reproduced the probe metrics,
-validated the recorded integration grids and score accounting, and confirmed
-the residual decision. It used no new model inference. To verify only this
-checkpoint in the pinned environment with the local captures available, run
+| Dimer | gPDE (Å) | Residual pair credit | Residual variance ratio | Seconds |
+|---|---:|---:|---:|---:|
+| 2ZTA | 0.381 | 49.35% | 0.782 | 49 |
+| 1AFO | 0.459 | 34.17% | 0.605 | 82 |
+| 1ROP | 1.507 | 34.95% | 0.460 | 276 |
 
-```sh
-python scripts/22_verify_dimers.py --iptm-only
-```
+The largest refined global error was below 0.000124%, the largest summed
+absolute local error below 0.000583% and the largest relative split-map
+drift below 0.174%. gPDE includes within-chain pairs and weights errors
+by predicted contacts. These results are secondary and do not change the
+ipTM decision. Neither score identifies what the residual represents.
 
-When the study resumes, use the following commands from the repository
-root in the original workspace. The first skips completed scores after
-checking the inputs and saved probe measurements. The second requires
-both scores for every held-out case.
+### Verification and handoff
+
+The [provenance record](../results/step5/dimers.json.prov.json) identifies
+the captures, checkpoint, seed, split and analysis files by digest. The
+run resumed from the ipTM checkpoint in commit `f3a1393`. Removing the
+three new gPDE entries reproduces that entire JSON report. The independent
+[verification script](../scripts/22_verify_dimers.py) checked both scores
+against all five captures, reproduced probe measurements and validated
+the integration grids, split accounting and primary decision.
+
+To resume a partial report or recheck the completed one in this workspace,
+run the following commands from the repository root. The first skips
+completed scores after checking the inputs. The second requires all six
+records. For a fresh environment see [Reproduction](#reproduction).
 
 ```sh
 results/step5/run scripts/20_dimer_ig.py --resume
 results/step5/run scripts/22_verify_dimers.py
 ```
 
-The local environment launcher, model weights, captures and raw data are
-excluded from Git. For a fresh environment see [Reproduction](#reproduction).
-The full run updates the report paths in place. The paused version remains
-available in Git.
+The [Stage 1 pilot](STAGE1_SAE.md) reuses the same captures and split.
+The local launcher, weights, captures and raw data are excluded from Git.

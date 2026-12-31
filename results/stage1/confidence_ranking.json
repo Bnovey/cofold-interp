@@ -1,0 +1,1077 @@
+{
+  "summary": {
+    "mean_abs": {
+      "local": 0.012585939218600592,
+      "ig": 0.009132933802902699,
+      "activity": 0.009891901165246964,
+      "control": 0.004079800099134445
+    },
+    "by_case": {
+      "4DJG": {
+        "local": 0.005512585242589315,
+        "ig": 0.0022838513056437173,
+        "activity": 0.002987086772918701,
+        "control": 0.0016168653964996338
+      },
+      "1UDV": {
+        "local": 0.01737319181362788,
+        "ig": 0.013022062679131826,
+        "activity": 0.006425412992636362,
+        "control": 0.00941552221775055
+      },
+      "4RZK": {
+        "local": 0.019910067319869995,
+        "ig": 0.018807778755823772,
+        "activity": 0.02059813340504964,
+        "control": 0.004027773936589559
+      },
+      "5Z28": {
+        "local": 0.007547912498315176,
+        "ig": 0.00241804247101148,
+        "activity": 0.009556971490383148,
+        "control": 0.0012590388456980386
+      }
+    },
+    "local_by_fit": {
+      "ig": {
+        "wins": 7,
+        "ties": 0,
+        "losses": 1
+      },
+      "activity": {
+        "wins": 6,
+        "ties": 0,
+        "losses": 2
+      },
+      "control": {
+        "wins": 7,
+        "ties": 0,
+        "losses": 1
+      }
+    },
+    "local_by_case": {
+      "ig": {
+        "wins": 4,
+        "ties": 0,
+        "losses": 0
+      },
+      "activity": {
+        "wins": 2,
+        "ties": 0,
+        "losses": 2
+      },
+      "control": {
+        "wins": 4,
+        "ties": 0,
+        "losses": 0
+      }
+    },
+    "local_sign": {
+      "correct": 24,
+      "wrong": 0,
+      "unresolved": 0
+    },
+    "overlap": {
+      "local_ig": 6,
+      "local_activity": 4,
+      "local_control": 0,
+      "ig_activity": 5,
+      "ig_control": 0,
+      "activity_control": 0
+    }
+  },
+  "results": {
+    "4DJG": {
+      "4": {
+        "seed": 0,
+        "mean_abs": {
+          "local": 0.004263401031494141,
+          "ig": 0.0031400124231974282,
+          "activity": 0.0030498703320821128,
+          "control": 0.0017919341723124187
+        },
+        "overlap": {
+          "local_ig": 1,
+          "local_activity": 0,
+          "local_control": 0,
+          "ig_activity": 1,
+          "ig_control": 0,
+          "activity_control": 0
+        },
+        "resets": {
+          "local": [
+            {
+              "feature": 564,
+              "scale": 1.0,
+              "norm": 2726.8234837517493,
+              "local_prediction": -0.006795572549444067,
+              "actual": -0.004559874534606934,
+              "local_agrees": true
+            },
+            {
+              "feature": 422,
+              "scale": 1.0,
+              "norm": 2834.599734901198,
+              "local_prediction": -0.005054580378524893,
+              "actual": -0.005330204963684082,
+              "local_agrees": true
+            },
+            {
+              "feature": 566,
+              "scale": 1.0,
+              "norm": 3037.5570153406657,
+              "local_prediction": 0.00434478163886908,
+              "actual": 0.0029001235961914062,
+              "local_agrees": true
+            }
+          ],
+          "ig": [
+            {
+              "feature": 235,
+              "scale": 1.0,
+              "norm": 4400.486672993982,
+              "local_prediction": -0.0013119078743926928,
+              "actual": -0.001995980739593506,
+              "local_agrees": true
+            },
+            {
+              "feature": 422,
+              "scale": 1.0,
+              "norm": 2834.599734901198,
+              "local_prediction": -0.005054580378524893,
+              "actual": -0.005330204963684082,
+              "local_agrees": true
+            },
+            {
+              "feature": 15,
+              "scale": 1.0,
+              "norm": 2336.489698577587,
+              "local_prediction": -0.002083429036246143,
+              "actual": -0.0020938515663146973,
+              "local_agrees": true
+            }
+          ],
+          "activity": [
+            {
+              "feature": 304,
+              "scale": 1.0,
+              "norm": 3158.1078316824023,
+              "local_prediction": -0.0036523311083324493,
+              "actual": -0.003113865852355957,
+              "local_agrees": true
+            },
+            {
+              "feature": 235,
+              "scale": 1.0,
+              "norm": 4400.486672993982,
+              "local_prediction": -0.0013119078743926928,
+              "actual": -0.001995980739593506,
+              "local_agrees": true
+            },
+            {
+              "feature": 295,
+              "scale": 1.0,
+              "norm": 2816.6272491977365,
+              "local_prediction": 0.0016540343329525832,
+              "actual": 0.004039764404296875,
+              "local_agrees": true
+            }
+          ],
+          "control": [
+            {
+              "feature": 507,
+              "scale": 0.9716268689348665,
+              "norm": 2726.8234837517493,
+              "local_prediction": 0.0016523815774297736,
+              "actual": 0.0015839338302612305,
+              "local_agrees": true
+            },
+            {
+              "feature": 783,
+              "scale": 0.9582318969339588,
+              "norm": 2834.599734901198,
+              "local_prediction": -0.0025523436456500403,
+              "actual": -0.002579629421234131,
+              "local_agrees": true
+            },
+            {
+              "feature": 366,
+              "scale": 0.945557139030696,
+              "norm": 3037.5570153406657,
+              "local_prediction": -0.0008536404837445295,
+              "actual": -0.0012122392654418945,
+              "local_agrees": true
+            }
+          ]
+        }
+      },
+      "6": {
+        "seed": 1,
+        "mean_abs": {
+          "local": 0.006761769453684489,
+          "ig": 0.0014276901880900066,
+          "activity": 0.0029243032137552896,
+          "control": 0.0014417966206868489
+        },
+        "overlap": {
+          "local_ig": 0,
+          "local_activity": 1,
+          "local_control": 0,
+          "ig_activity": 1,
+          "ig_control": 0,
+          "activity_control": 0
+        },
+        "resets": {
+          "local": [
+            {
+              "feature": 213,
+              "scale": 1.0,
+              "norm": 2331.654642142067,
+              "local_prediction": 0.008871854703825477,
+              "actual": 0.009424567222595215,
+              "local_agrees": true
+            },
+            {
+              "feature": 295,
+              "scale": 1.0,
+              "norm": 3930.1102379029167,
+              "local_prediction": -0.00473462602280327,
+              "actual": -0.00528872013092041,
+              "local_agrees": true
+            },
+            {
+              "feature": 766,
+              "scale": 1.0,
+              "norm": 3208.139000116471,
+              "local_prediction": -0.004641307136049481,
+              "actual": -0.005572021007537842,
+              "local_agrees": true
+            }
+          ],
+          "ig": [
+            {
+              "feature": 432,
+              "scale": 1.0,
+              "norm": 2726.8055011158494,
+              "local_prediction": -0.0011979140349978907,
+              "actual": -0.0013073086738586426,
+              "local_agrees": true
+            },
+            {
+              "feature": 240,
+              "scale": 1.0,
+              "norm": 2389.6342642158734,
+              "local_prediction": 0.0012544734826177549,
+              "actual": 0.00028967857360839844,
+              "local_agrees": true
+            },
+            {
+              "feature": 21,
+              "scale": 1.0,
+              "norm": 1916.4654260384698,
+              "local_prediction": -0.002329985990474201,
+              "actual": -0.0026860833168029785,
+              "local_agrees": true
+            }
+          ],
+          "activity": [
+            {
+              "feature": 766,
+              "scale": 1.0,
+              "norm": 3208.139000116471,
+              "local_prediction": -0.004641307136049481,
+              "actual": -0.005572021007537842,
+              "local_agrees": true
+            },
+            {
+              "feature": 240,
+              "scale": 1.0,
+              "norm": 2389.6342642158734,
+              "local_prediction": 0.0012544734826177549,
+              "actual": 0.00028967857360839844,
+              "local_agrees": true
+            },
+            {
+              "feature": 47,
+              "scale": 1.0,
+              "norm": 3938.9101656201706,
+              "local_prediction": -0.0023891080845860023,
+              "actual": -0.002911210060119629,
+              "local_agrees": true
+            }
+          ],
+          "control": [
+            {
+              "feature": 607,
+              "scale": 0.9999704711692667,
+              "norm": 2331.654642142067,
+              "local_prediction": 0.0007370759446688203,
+              "actual": 0.0004845261573791504,
+              "local_agrees": true
+            },
+            {
+              "feature": 60,
+              "scale": 1.2965238427251882,
+              "norm": 3930.110237902916,
+              "local_prediction": -0.0010573008134211798,
+              "actual": -0.0008741617202758789,
+              "local_agrees": true
+            },
+            {
+              "feature": 592,
+              "scale": 1.1594722767849148,
+              "norm": 3208.139000116471,
+              "local_prediction": 0.0031716569210568112,
+              "actual": 0.0029667019844055176,
+              "local_agrees": true
+            }
+          ]
+        }
+      }
+    },
+    "1UDV": {
+      "4": {
+        "seed": 0,
+        "mean_abs": {
+          "local": 0.01529418428738912,
+          "ig": 0.00760437548160553,
+          "activity": 0.008489126960436503,
+          "control": 0.016547371943791706
+        },
+        "overlap": {
+          "local_ig": 1,
+          "local_activity": 1,
+          "local_control": 0,
+          "ig_activity": 1,
+          "ig_control": 0,
+          "activity_control": 0
+        },
+        "resets": {
+          "local": [
+            {
+              "feature": 235,
+              "scale": 1.0,
+              "norm": 4076.988095551597,
+              "local_prediction": -0.017318328100753302,
+              "actual": -0.017619669437408447,
+              "local_agrees": true
+            },
+            {
+              "feature": 270,
+              "scale": 1.0,
+              "norm": 2914.2600970378357,
+              "local_prediction": -0.013320838422963851,
+              "actual": -0.006574749946594238,
+              "local_agrees": true
+            },
+            {
+              "feature": 178,
+              "scale": 1.0,
+              "norm": 4411.079311666988,
+              "local_prediction": 0.012820649810549992,
+              "actual": 0.021688133478164673,
+              "local_agrees": true
+            }
+          ],
+          "ig": [
+            {
+              "feature": 878,
+              "scale": 1.0,
+              "norm": 1247.743495502876,
+              "local_prediction": -0.0007418800939932708,
+              "actual": -0.0006580203771591187,
+              "local_agrees": true
+            },
+            {
+              "feature": 682,
+              "scale": 1.0,
+              "norm": 4608.844159030592,
+              "local_prediction": 0.0004693652135523817,
+              "actual": 0.00046697258949279785,
+              "local_agrees": true
+            },
+            {
+              "feature": 178,
+              "scale": 1.0,
+              "norm": 4411.079311666988,
+              "local_prediction": 0.012820649810549992,
+              "actual": 0.021688133478164673,
+              "local_agrees": true
+            }
+          ],
+          "activity": [
+            {
+              "feature": 178,
+              "scale": 1.0,
+              "norm": 4411.079311666988,
+              "local_prediction": 0.012820649810549992,
+              "actual": 0.021688133478164673,
+              "local_agrees": true
+            },
+            {
+              "feature": 295,
+              "scale": 1.0,
+              "norm": 4734.325370683564,
+              "local_prediction": -0.001100579400838076,
+              "actual": -0.00042629241943359375,
+              "local_agrees": true
+            },
+            {
+              "feature": 304,
+              "scale": 1.0,
+              "norm": 5069.160073382683,
+              "local_prediction": -0.00508832954142215,
+              "actual": -0.0033529549837112427,
+              "local_agrees": true
+            }
+          ],
+          "control": [
+            {
+              "feature": 15,
+              "scale": 0.9806253852084997,
+              "norm": 4076.988095551597,
+              "local_prediction": 0.002011676844028577,
+              "actual": 0.0008462816476821899,
+              "local_agrees": true
+            },
+            {
+              "feature": 855,
+              "scale": 0.9984017248145345,
+              "norm": 2914.2600970378357,
+              "local_prediction": -0.0020441821980678927,
+              "actual": -0.0019180476665496826,
+              "local_agrees": true
+            },
+            {
+              "feature": 782,
+              "scale": 1.0533716906320127,
+              "norm": 4411.079311666988,
+              "local_prediction": 0.005294797413069651,
+              "actual": 0.04687778651714325,
+              "local_agrees": true
+            }
+          ]
+        }
+      },
+      "6": {
+        "seed": 1,
+        "mean_abs": {
+          "local": 0.019452199339866638,
+          "ig": 0.018439749876658123,
+          "activity": 0.004361699024836223,
+          "control": 0.002283672491709391
+        },
+        "overlap": {
+          "local_ig": 1,
+          "local_activity": 1,
+          "local_control": 0,
+          "ig_activity": 0,
+          "ig_control": 0,
+          "activity_control": 0
+        },
+        "resets": {
+          "local": [
+            {
+              "feature": 403,
+              "scale": 1.0,
+              "norm": 2576.5493503410094,
+              "local_prediction": 0.04123146445571569,
+              "actual": 0.051261380314826965,
+              "local_agrees": true
+            },
+            {
+              "feature": 811,
+              "scale": 1.0,
+              "norm": 1949.9903981257646,
+              "local_prediction": -0.02638462842545374,
+              "actual": -0.0036812126636505127,
+              "local_agrees": true
+            },
+            {
+              "feature": 59,
+              "scale": 1.0,
+              "norm": 3564.275804226156,
+              "local_prediction": -0.025997116267852574,
+              "actual": -0.0034140050411224365,
+              "local_agrees": true
+            }
+          ],
+          "ig": [
+            {
+              "feature": 432,
+              "scale": 1.0,
+              "norm": 4530.8938168957575,
+              "local_prediction": -0.00015636124059050416,
+              "actual": -0.0004525035619735718,
+              "local_agrees": true
+            },
+            {
+              "feature": 403,
+              "scale": 1.0,
+              "norm": 2576.5493503410094,
+              "local_prediction": 0.04123146445571569,
+              "actual": 0.051261380314826965,
+              "local_agrees": true
+            },
+            {
+              "feature": 817,
+              "scale": 1.0,
+              "norm": 4577.724552526037,
+              "local_prediction": -0.005188428929028599,
+              "actual": -0.003605365753173828,
+              "local_agrees": true
+            }
+          ],
+          "activity": [
+            {
+              "feature": 337,
+              "scale": 1.0,
+              "norm": 3829.089801057199,
+              "local_prediction": -0.009493036832271916,
+              "actual": -0.007649049162864685,
+              "local_agrees": true
+            },
+            {
+              "feature": 59,
+              "scale": 1.0,
+              "norm": 3564.275804226156,
+              "local_prediction": -0.025997116267852574,
+              "actual": -0.0034140050411224365,
+              "local_agrees": true
+            },
+            {
+              "feature": 454,
+              "scale": 1.0,
+              "norm": 4036.8809655541463,
+              "local_prediction": 0.0011942474521064387,
+              "actual": 0.0020220428705215454,
+              "local_agrees": true
+            }
+          ],
+          "control": [
+            {
+              "feature": 769,
+              "scale": 0.989469120515929,
+              "norm": 2576.5493503410094,
+              "local_prediction": -0.0005412630563931272,
+              "actual": -0.00038051605224609375,
+              "local_agrees": true
+            },
+            {
+              "feature": 425,
+              "scale": 1.0024180746299405,
+              "norm": 1949.9903981257644,
+              "local_prediction": -0.00016169051261130538,
+              "actual": -0.00016060471534729004,
+              "local_agrees": true
+            },
+            {
+              "feature": 530,
+              "scale": 0.9917493342285494,
+              "norm": 3564.275804226156,
+              "local_prediction": -0.009817370271341492,
+              "actual": -0.00630989670753479,
+              "local_agrees": true
+            }
+          ]
+        }
+      }
+    },
+    "4RZK": {
+      "4": {
+        "seed": 0,
+        "mean_abs": {
+          "local": 0.029323875904083252,
+          "ig": 0.024282137552897137,
+          "activity": 0.026395678520202637,
+          "control": 0.0058269500732421875
+        },
+        "overlap": {
+          "local_ig": 2,
+          "local_activity": 1,
+          "local_control": 0,
+          "ig_activity": 1,
+          "ig_control": 0,
+          "activity_control": 0
+        },
+        "resets": {
+          "local": [
+            {
+              "feature": 782,
+              "scale": 1.0,
+              "norm": 3738.5971423888295,
+              "local_prediction": 0.041257008785597446,
+              "actual": 0.03448730707168579,
+              "local_agrees": true
+            },
+            {
+              "feature": 178,
+              "scale": 1.0,
+              "norm": 5381.327340349919,
+              "local_prediction": 0.028150403073135086,
+              "actual": 0.04210948944091797,
+              "local_agrees": true
+            },
+            {
+              "feature": 761,
+              "scale": 1.0,
+              "norm": 4726.5655079940825,
+              "local_prediction": -0.025918242429155348,
+              "actual": -0.011374831199645996,
+              "local_agrees": true
+            }
+          ],
+          "ig": [
+            {
+              "feature": 235,
+              "scale": 1.0,
+              "norm": 8781.313577596484,
+              "local_prediction": -0.01848489601234398,
+              "actual": -0.02698427438735962,
+              "local_agrees": true
+            },
+            {
+              "feature": 782,
+              "scale": 1.0,
+              "norm": 3738.5971423888295,
+              "local_prediction": 0.041257008785597446,
+              "actual": 0.03448730707168579,
+              "local_agrees": true
+            },
+            {
+              "feature": 761,
+              "scale": 1.0,
+              "norm": 4726.5655079940825,
+              "local_prediction": -0.025918242429155348,
+              "actual": -0.011374831199645996,
+              "local_agrees": true
+            }
+          ],
+          "activity": [
+            {
+              "feature": 304,
+              "scale": 1.0,
+              "norm": 7348.79496403797,
+              "local_prediction": -0.011518767631049908,
+              "actual": -0.010093271732330322,
+              "local_agrees": true
+            },
+            {
+              "feature": 235,
+              "scale": 1.0,
+              "norm": 8781.313577596484,
+              "local_prediction": -0.01848489601234398,
+              "actual": -0.02698427438735962,
+              "local_agrees": true
+            },
+            {
+              "feature": 178,
+              "scale": 1.0,
+              "norm": 5381.327340349919,
+              "local_prediction": 0.028150403073135086,
+              "actual": 0.04210948944091797,
+              "local_agrees": true
+            }
+          ],
+          "control": [
+            {
+              "feature": 456,
+              "scale": 1.0275359262458774,
+              "norm": 3738.5971423888295,
+              "local_prediction": -0.00130989728288975,
+              "actual": -0.001659393310546875,
+              "local_agrees": true
+            },
+            {
+              "feature": 245,
+              "scale": 0.9706122846444801,
+              "norm": 5381.327340349919,
+              "local_prediction": -0.0024138172794971996,
+              "actual": -0.003010094165802002,
+              "local_agrees": true
+            },
+            {
+              "feature": 297,
+              "scale": 0.975176692683731,
+              "norm": 4726.5655079940825,
+              "local_prediction": 0.01126773834057268,
+              "actual": 0.012811362743377686,
+              "local_agrees": true
+            }
+          ]
+        }
+      },
+      "6": {
+        "seed": 1,
+        "mean_abs": {
+          "local": 0.010496258735656738,
+          "ig": 0.013333419958750406,
+          "activity": 0.014800588289896647,
+          "control": 0.00222859779993693
+        },
+        "overlap": {
+          "local_ig": 1,
+          "local_activity": 0,
+          "local_control": 0,
+          "ig_activity": 0,
+          "ig_control": 0,
+          "activity_control": 0
+        },
+        "resets": {
+          "local": [
+            {
+              "feature": 602,
+              "scale": 1.0,
+              "norm": 2677.157706778311,
+              "local_prediction": -0.01705966739033779,
+              "actual": -0.008001148700714111,
+              "local_agrees": true
+            },
+            {
+              "feature": 47,
+              "scale": 1.0,
+              "norm": 7333.711977935946,
+              "local_prediction": -0.01580054558128238,
+              "actual": -0.019018888473510742,
+              "local_agrees": true
+            },
+            {
+              "feature": 577,
+              "scale": 1.0,
+              "norm": 2708.309531820461,
+              "local_prediction": -0.014874163078591095,
+              "actual": -0.004468739032745361,
+              "local_agrees": true
+            }
+          ],
+          "ig": [
+            {
+              "feature": 47,
+              "scale": 1.0,
+              "norm": 7333.711977935946,
+              "local_prediction": -0.01580054558128238,
+              "actual": -0.019018888473510742,
+              "local_agrees": true
+            },
+            {
+              "feature": 766,
+              "scale": 1.0,
+              "norm": 4991.450693587961,
+              "local_prediction": -0.008383519198884878,
+              "actual": -0.010769248008728027,
+              "local_agrees": true
+            },
+            {
+              "feature": 232,
+              "scale": 1.0,
+              "norm": 4360.573700854151,
+              "local_prediction": -0.009949710497054003,
+              "actual": -0.010212123394012451,
+              "local_agrees": true
+            }
+          ],
+          "activity": [
+            {
+              "feature": 337,
+              "scale": 1.0,
+              "norm": 5670.369121340876,
+              "local_prediction": 0.012359171348872924,
+              "actual": 0.03972727060317993,
+              "local_agrees": true
+            },
+            {
+              "feature": 296,
+              "scale": 1.0,
+              "norm": 6200.805279599567,
+              "local_prediction": 8.305080270613391e-06,
+              "actual": -0.001685500144958496,
+              "local_agrees": null
+            },
+            {
+              "feature": 240,
+              "scale": 1.0,
+              "norm": 5762.7416532542165,
+              "local_prediction": 0.00702110221868861,
+              "actual": 0.0029889941215515137,
+              "local_agrees": true
+            }
+          ],
+          "control": [
+            {
+              "feature": 307,
+              "scale": 0.9940501084553065,
+              "norm": 2677.157706778311,
+              "local_prediction": -0.0003537755514714102,
+              "actual": -0.00032198429107666016,
+              "local_agrees": true
+            },
+            {
+              "feature": 60,
+              "scale": 1.1530836792459795,
+              "norm": 7333.711977935946,
+              "local_prediction": -0.006082601900519072,
+              "actual": -0.005128920078277588,
+              "local_agrees": true
+            },
+            {
+              "feature": 219,
+              "scale": 0.9945117081982471,
+              "norm": 2708.309531820461,
+              "local_prediction": -0.0015540480955616807,
+              "actual": -0.001234889030456543,
+              "local_agrees": true
+            }
+          ]
+        }
+      }
+    },
+    "5Z28": {
+      "4": {
+        "seed": 0,
+        "mean_abs": {
+          "local": 0.007399357855319977,
+          "ig": 0.0032859593629837036,
+          "activity": 0.017534174025058746,
+          "control": 0.0005282262961069742
+        },
+        "overlap": {
+          "local_ig": 0,
+          "local_activity": 0,
+          "local_control": 0,
+          "ig_activity": 0,
+          "ig_control": 0,
+          "activity_control": 0
+        },
+        "resets": {
+          "local": [
+            {
+              "feature": 784,
+              "scale": 1.0,
+              "norm": 1942.663029790563,
+              "local_prediction": -0.013527210979729904,
+              "actual": -0.005842916667461395,
+              "local_agrees": true
+            },
+            {
+              "feature": 481,
+              "scale": 1.0,
+              "norm": 1535.1113068547422,
+              "local_prediction": 0.009432662401196279,
+              "actual": 0.009046435356140137,
+              "local_agrees": true
+            },
+            {
+              "feature": 103,
+              "scale": 1.0,
+              "norm": 2046.763971567861,
+              "local_prediction": -0.007250789803929022,
+              "actual": -0.0073087215423583984,
+              "local_agrees": true
+            }
+          ],
+          "ig": [
+            {
+              "feature": 288,
+              "scale": 1.0,
+              "norm": 3660.2717441315813,
+              "local_prediction": -0.0014615151328585324,
+              "actual": -0.001098141074180603,
+              "local_agrees": true
+            },
+            {
+              "feature": 682,
+              "scale": 1.0,
+              "norm": 6405.218008355603,
+              "local_prediction": 0.0002043866536612806,
+              "actual": 0.0007257461547851562,
+              "local_agrees": true
+            },
+            {
+              "feature": 109,
+              "scale": 1.0,
+              "norm": 6015.265107910923,
+              "local_prediction": 0.0058191647839193885,
+              "actual": 0.008033990859985352,
+              "local_agrees": true
+            }
+          ],
+          "activity": [
+            {
+              "feature": 304,
+              "scale": 1.0,
+              "norm": 7170.209301564754,
+              "local_prediction": -0.0036274816569795455,
+              "actual": -0.0013466253876686096,
+              "local_agrees": true
+            },
+            {
+              "feature": 178,
+              "scale": 1.0,
+              "norm": 6448.988561068117,
+              "local_prediction": -0.0019159379196501615,
+              "actual": 0.04532957077026367,
+              "local_agrees": false
+            },
+            {
+              "feature": 295,
+              "scale": 1.0,
+              "norm": 5778.118215896827,
+              "local_prediction": -0.005910935294998409,
+              "actual": -0.0059263259172439575,
+              "local_agrees": true
+            }
+          ],
+          "control": [
+            {
+              "feature": 293,
+              "scale": 1.0023387388071827,
+              "norm": 1942.6630297905633,
+              "local_prediction": -0.0021169197386390966,
+              "actual": -0.0014848783612251282,
+              "local_agrees": true
+            },
+            {
+              "feature": 13,
+              "scale": 1.0111061090136582,
+              "norm": 1535.1113068547422,
+              "local_prediction": 1.1055588690341717e-05,
+              "actual": 1.064687967300415e-05,
+              "local_agrees": true
+            },
+            {
+              "feature": 193,
+              "scale": 0.9982387725728731,
+              "norm": 2046.763971567861,
+              "local_prediction": -8.623838278013536e-06,
+              "actual": 8.915364742279053e-05,
+              "local_agrees": null
+            }
+          ]
+        }
+      },
+      "6": {
+        "seed": 1,
+        "mean_abs": {
+          "local": 0.007696467141310374,
+          "ig": 0.0015501255790392559,
+          "activity": 0.00157976895570755,
+          "control": 0.001989851395289103
+        },
+        "overlap": {
+          "local_ig": 0,
+          "local_activity": 0,
+          "local_control": 0,
+          "ig_activity": 1,
+          "ig_control": 0,
+          "activity_control": 0
+        },
+        "resets": {
+          "local": [
+            {
+              "feature": 59,
+              "scale": 1.0,
+              "norm": 6185.845364215337,
+              "local_prediction": -0.010804611859881592,
+              "actual": -0.009936198592185974,
+              "local_agrees": true
+            },
+            {
+              "feature": 766,
+              "scale": 1.0,
+              "norm": 2468.6623305904177,
+              "local_prediction": -0.008153448645396924,
+              "actual": -0.006411813199520111,
+              "local_agrees": true
+            },
+            {
+              "feature": 530,
+              "scale": 1.0,
+              "norm": 4409.5860909728135,
+              "local_prediction": -0.007816331505403399,
+              "actual": -0.006741389632225037,
+              "local_agrees": true
+            }
+          ],
+          "ig": [
+            {
+              "feature": 817,
+              "scale": 1.0,
+              "norm": 6238.1659174580545,
+              "local_prediction": -0.0022486077565985847,
+              "actual": -0.0009217336773872375,
+              "local_agrees": true
+            },
+            {
+              "feature": 296,
+              "scale": 1.0,
+              "norm": 6296.111894388707,
+              "local_prediction": 0.0018861728817654573,
+              "actual": 0.003469705581665039,
+              "local_agrees": true
+            },
+            {
+              "feature": 193,
+              "scale": 1.0,
+              "norm": 4518.761196849149,
+              "local_prediction": -0.000722462628186973,
+              "actual": 0.0002589374780654907,
+              "local_agrees": false
+            }
+          ],
+          "activity": [
+            {
+              "feature": 337,
+              "scale": 1.0,
+              "norm": 7032.694993493582,
+              "local_prediction": -0.001649517347143876,
+              "actual": -0.0011902675032615662,
+              "local_agrees": true
+            },
+            {
+              "feature": 296,
+              "scale": 1.0,
+              "norm": 6296.111894388707,
+              "local_prediction": 0.0018861728817654573,
+              "actual": 0.003469705581665039,
+              "local_agrees": true
+            },
+            {
+              "feature": 313,
+              "scale": 1.0,
+              "norm": 4484.871999609796,
+              "local_prediction": -0.001145215877939981,
+              "actual": -7.933378219604492e-05,
+              "local_agrees": true
+            }
+          ],
+          "control": [
+            {
+              "feature": 457,
+              "scale": 1.123599538836968,
+              "norm": 6185.845364215337,
+              "local_prediction": -0.0015294098245323556,
+              "actual": -0.0008441582322120667,
+              "local_agrees": true
+            },
+            {
+              "feature": 86,
+              "scale": 0.9980269466601025,
+              "norm": 2468.6623305904177,
+              "local_prediction": -0.001224207139628082,
+              "actual": -0.001201137900352478,
+              "local_agrees": true
+            },
+            {
+              "feature": 787,
+              "scale": 0.9774494968166166,
+              "norm": 4409.5860909728135,
+              "local_prediction": 0.0046628771074873334,
+              "actual": 0.003924258053302765,
+              "local_agrees": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

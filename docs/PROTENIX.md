@@ -1,9 +1,17 @@
 # What drives Protenix confidence?
 
-**Stage 0, Step 5 paused · 2026-12-30 UTC.** All five scores passed
+**Stage 1 pilot · 2026-12-31 UTC.** All five scores passed
 the numerical checks across four inputs. The [primary ipTM experiment](../notes/STAGE0_DIMERS.md)
 also passed the residual criterion on three held-out dimers. What the
-remaining credit represents is still an open question.
+remaining credit represents is still an open question. The
+[first sparse dictionaries](../notes/STAGE1_SAE.md) reconstructed the
+inputs well overall, but too many features were inactive to pass Gate 1.
+A [smaller dictionary](../notes/STAGE1_AUXK.md) improved feature use.
+On [one development case](../notes/STAGE1_FEATURE_IG.md), positive and
+negative errors largely cancelled. Even untrained dictionaries passed
+the signed error check. In the [four-case validation](../notes/STAGE1_FEATURE_IG.md#confidence-validation-results),
+the trained dictionaries beat untrained controls on every case and
+reduced absolute attribution error versus PCA on three of four.
 
 Our longer-term question is whether two confident predictions can have
 different explanations, and whether those differences help distinguish
@@ -173,8 +181,8 @@ case retained their verified results.
 |---|---|---|
 | 0, Steps 1–3 | Can we read the model and establish experimental baselines? | Adapter and first EGFR benchmark complete |
 | 0, Step 4 | Can we trust the numerical attribution? | Gate A passed on all four inputs |
-| **0, Step 5** | How much confidence comes from features related to geometry and burial? Does the rest carry useful information? | [Dimer ipTM check passed](../notes/STAGE0_DIMERS.md). Dimer gPDE and experimental comparisons pending |
-| 1 | Can sparse autoencoders (SAEs) separate the representations into interpretable features? | Residual criterion met. Training deferred |
+| 0, Step 5 | How much confidence comes from features related to geometry and burial? Does the rest carry useful information? | [Dimer ipTM and gPDE checks passed](../notes/STAGE0_DIMERS.md). Experimental comparisons pending |
+| **1** | Can sparse autoencoders (SAEs) separate the representations into interpretable features? | [Confidence validation mixed](../notes/STAGE1_FEATURE_IG.md#confidence-validation-results). Gate 1 remains open |
 | 2 | Do changes to individual features affect confidence as IG predicts? | Planned |
 | 3 | Can those features flag confident predictions that fail in the lab? | Planned, requires held-out targets |
 | 4 | Do the findings extend to another model? | Optional |

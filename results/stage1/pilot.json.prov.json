@@ -1,0 +1,49 @@
+{
+  "argv": [
+    "scripts/23_sae_pilot.py"
+  ],
+  "arm": {
+    "fit": [
+      "1G6U",
+      "1UTG"
+    ],
+    "model": "protenix_base_default_v1.0.0",
+    "msa_mode": "single",
+    "seed": 0,
+    "test": [
+      "2ZTA",
+      "1AFO",
+      "1ROP"
+    ]
+  },
+  "created_utc": "2026-12-31T02:52:33+00:00",
+  "env": {
+    "boltz": null,
+    "cuda_available": false,
+    "hostname": "Mac",
+    "platform": "macOS-15.5-arm64-arm-64bit",
+    "python": "3.12.6",
+    "torch": "2.7.1"
+  },
+  "git_commit": "f3a1393c7024daae21a9eb7a1f66aab8148159e9",
+  "git_dirty": true,
+  "inputs": {
+    "1AFO": "70d1907bfece9408698829e8d73d1f8917a1aa38cd97012649c0a7441dc6e2b7",
+    "1G6U": "393c714f773ef4d054019885059ef3ab7c8c8aa2a28003695f693e1ef0b9312f",
+    "1ROP": "5c954b8c6e24cc87867d6e361a28f529e64200a399095df7da5242b74139400e",
+    "1UTG": "183db356387ed89dfa5ed74b2afc7023d6cef78f72f4d527b95564d579d3bd3a",
+    "23_sae_pilot.py": "10428b4a6bfc3f9196118ce0a101f1a1e9d65b55b5e62bf5192e23eb65fea668",
+    "2ZTA": "3bdd021e7eb876c90d8bddb3e920c411b09a7f7bda760a51700c638e036b752b",
+    "checkpoint": "2b7d5a8b30494514fc47fd2271a16260528cdba170ba09cc112fdecd8f85ec04",
+    "report": "34caf2d41888d81890ee6d56e9f260277f002f01b4a6d0ad9efd85675b838209",
+    "sae.py": "5e4dbc1bbedd7418dca779ec03849e1083f3f005eb2b8ef6b58f716bdddbac0e",
+    "subspace_ig.py": "a721f8ac3d542b1362e566ecab5c5c90118c91c68ab96ef10b6fb05583d0afe9"
+  },
+  "notes": null,
+  "output": "results/stage1/pilot.json",
+  "params": {
+    "background": 0.05,
+    "cutoff": 15.0
+  },
+  "stage": "stage1_reconstruction_pilot"
+}

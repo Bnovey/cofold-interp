@@ -1,0 +1,38 @@
+{
+  "argv": [
+    "scripts/28_integrate_pair.py"
+  ],
+  "arm": {
+    "code": "1MHO",
+    "model": "protenix_base_default_v1.0.0",
+    "msa_mode": "single",
+    "score": "iptm",
+    "seed": 0
+  },
+  "created_utc": "2026-12-31T05:37:53+00:00",
+  "env": {
+    "boltz": null,
+    "cuda_available": false,
+    "hostname": "Mac",
+    "platform": "macOS-15.5-arm64-arm-64bit",
+    "python": "3.12.6",
+    "torch": "2.7.1"
+  },
+  "git_commit": "f3a1393c7024daae21a9eb7a1f66aab8148159e9",
+  "git_dirty": true,
+  "inputs": {
+    "20_dimer_ig.py": "6a9d842fb883d5a9703df278491c837188eb4c7663dfd5f51e1b179c131e41e7",
+    "28_integrate_pair.py": "7dcfa2420f9e7b38d22b2bd01b33e3b107499fc719fae457da7434488f5e8f13",
+    "capture": "3d9d7e1013142d1b749dd0e573a84cd72e81d7240565d056d8419df9f73045c2",
+    "checkpoint": "2b7d5a8b30494514fc47fd2271a16260528cdba170ba09cc112fdecd8f85ec04",
+    "gradients": "eb9aad60a750a2b2c9a9bcab3e51fdf28886a19f9e32794a126879b08e9cf31e",
+    "protenix_adaptive.py": "e1d4a7c810dcb47e405b7c60bd9c874bcb3fe8f29a34499904d87b263b46df58",
+    "protenix_gate.py": "b34774a9c3eac154dc5dbe8eb3f1142281a9bbdeb5f85b3dce80224b9e495efd",
+    "protenix_gate_a.py": "7a012b1b687978b0e5f40dbab03cc4aa27f8f5bd021472341405063a3b84c782",
+    "protenix_score.py": "470b9dbc1893fa413750ddbb1418f83cb94525af82144998a9e79d92c540bdf1"
+  },
+  "notes": null,
+  "output": "results/stage1/iptm_replay.json",
+  "params": {},
+  "stage": "stage1_iptm_replay"
+}

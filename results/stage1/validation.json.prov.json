@@ -1,0 +1,38 @@
+{
+  "argv": [
+    "scripts/31_panel_validation.py",
+    "--resume"
+  ],
+  "arm": {
+    "model": "protenix_base_default_v1.0.0",
+    "msa_mode": "single",
+    "seed": 0,
+    "split": "validation"
+  },
+  "created_utc": "2026-12-31T05:52:24+00:00",
+  "env": {
+    "boltz": null,
+    "cuda_available": false,
+    "hostname": "Mac",
+    "platform": "macOS-15.5-arm64-arm-64bit",
+    "python": "3.12.6",
+    "torch": "2.7.1"
+  },
+  "git_commit": "f3a1393c7024daae21a9eb7a1f66aab8148159e9",
+  "git_dirty": true,
+  "inputs": {
+    "31_panel_validation.py": "de16853d35ffa471bb7359402fef463a7527be6c6ea311f13afea155c9f87e8f",
+    "auxk.json": "20350df0b453bbfbec7d54b37673b8f5497985eee69caaf0b6bdb881e89dcdf3",
+    "ccd": "920c15c81033f127e5f3401e0edd5236980703e96e2d07dc16c561e455309624",
+    "checkpoint": "2b7d5a8b30494514fc47fd2271a16260528cdba170ba09cc112fdecd8f85ec04",
+    "protenix_score.py": "470b9dbc1893fa413750ddbb1418f83cb94525af82144998a9e79d92c540bdf1",
+    "sae.py": "9e90b75c22f0a4a264792ff8f958ae08e30e0afc170ef19ebf4b000930dc2925",
+    "stage1_panel.json": "3837cfe28280151fabe8dec9c9b55237d26125e15cbb1ffad4a2fa33a85421a9",
+    "subspace_ig.py": "a721f8ac3d542b1362e566ecab5c5c90118c91c68ab96ef10b6fb05583d0afe9",
+    "validation.json": "8997c36ae16205dbb054a57f1bd8cc521ab8c416e7881e235079c49e7a0b669d"
+  },
+  "notes": null,
+  "output": "results/stage1/validation.json",
+  "params": {},
+  "stage": "stage1_validation"
+}

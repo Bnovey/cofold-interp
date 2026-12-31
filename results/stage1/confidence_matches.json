@@ -1,0 +1,2522 @@
+{
+  "4DJG": [
+    {
+      "seed": 0,
+      "query": 564,
+      "methods": [
+        "local"
+      ],
+      "match": 766,
+      "search_r": 0.6344360519938063,
+      "candidates": 609,
+      "runner_up": 607,
+      "gap": 0.021162573924484507,
+      "ambiguous": true,
+      "reverse": 564,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 724,
+          "distance": 0.036523162890210355
+        },
+        {
+          "feature": 351,
+          "distance": 0.04766124688700432
+        },
+        {
+          "feature": 734,
+          "distance": 0.051441755719318256
+        },
+        {
+          "feature": 554,
+          "distance": 0.05821305124357029
+        },
+        {
+          "feature": 736,
+          "distance": 0.06437589929018205
+        },
+        {
+          "feature": 888,
+          "distance": 0.06790285908593231
+        },
+        {
+          "feature": 539,
+          "distance": 0.08401718256886055
+        },
+        {
+          "feature": 60,
+          "distance": 0.09749100891286232
+        },
+        {
+          "feature": 47,
+          "distance": 0.097988363132663
+        },
+        {
+          "feature": 777,
+          "distance": 0.0984797090735512
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "query": 422,
+      "methods": [
+        "local"
+      ],
+      "match": 6,
+      "search_r": 0.4175041449917091,
+      "candidates": 609,
+      "runner_up": 412,
+      "gap": 0.005810427406066965,
+      "ambiguous": true,
+      "reverse": 422,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 459,
+          "distance": 0.0062049112610588165
+        },
+        {
+          "feature": 684,
+          "distance": 0.00936691512436528
+        },
+        {
+          "feature": 143,
+          "distance": 0.011507836247319797
+        },
+        {
+          "feature": 512,
+          "distance": 0.011533357863467259
+        },
+        {
+          "feature": 479,
+          "distance": 0.015712172021319606
+        },
+        {
+          "feature": 477,
+          "distance": 0.01584906020055966
+        },
+        {
+          "feature": 422,
+          "distance": 0.016161685614471847
+        },
+        {
+          "feature": 458,
+          "distance": 0.016271029717492586
+        },
+        {
+          "feature": 291,
+          "distance": 0.01735752391347831
+        },
+        {
+          "feature": 396,
+          "distance": 0.0174580514631018
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "query": 566,
+      "methods": [
+        "local"
+      ],
+      "match": 454,
+      "search_r": 0.8188429095030397,
+      "candidates": 609,
+      "runner_up": 516,
+      "gap": 0.022311321916959503,
+      "ambiguous": true,
+      "reverse": 71,
+      "reciprocal": false,
+      "controls": [
+        {
+          "feature": 836,
+          "distance": 0.03909842590238763
+        },
+        {
+          "feature": 817,
+          "distance": 0.040980144404730724
+        },
+        {
+          "feature": 855,
+          "distance": 0.04238321699484132
+        },
+        {
+          "feature": 126,
+          "distance": 0.04855931651809583
+        },
+        {
+          "feature": 193,
+          "distance": 0.05280021415348033
+        },
+        {
+          "feature": 118,
+          "distance": 0.05381474320885642
+        },
+        {
+          "feature": 295,
+          "distance": 0.056265743523315224
+        },
+        {
+          "feature": 530,
+          "distance": 0.07066328780604587
+        },
+        {
+          "feature": 386,
+          "distance": 0.07339322960366927
+        },
+        {
+          "feature": 539,
+          "distance": 0.08384247819815753
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "query": 304,
+      "methods": [
+        "activity"
+      ],
+      "match": 464,
+      "search_r": 0.9698432089055644,
+      "candidates": 609,
+      "runner_up": 567,
+      "gap": 0.005554756709361008,
+      "ambiguous": true,
+      "reverse": 109,
+      "reciprocal": false,
+      "controls": [
+        {
+          "feature": 592,
+          "distance": 0.006484423279527418
+        },
+        {
+          "feature": 257,
+          "distance": 0.01506553455485358
+        },
+        {
+          "feature": 288,
+          "distance": 0.018169267444984344
+        },
+        {
+          "feature": 240,
+          "distance": 0.019423296782851467
+        },
+        {
+          "feature": 128,
+          "distance": 0.029096136315860426
+        },
+        {
+          "feature": 92,
+          "distance": 0.030485016772549584
+        },
+        {
+          "feature": 296,
+          "distance": 0.038500114648557994
+        },
+        {
+          "feature": 516,
+          "distance": 0.03867236050556452
+        },
+        {
+          "feature": 386,
+          "distance": 0.04093097313827993
+        },
+        {
+          "feature": 887,
+          "distance": 0.047569486391225345
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "query": 235,
+      "methods": [
+        "activity"
+      ],
+      "match": 68,
+      "search_r": 0.6050701159383197,
+      "candidates": 609,
+      "runner_up": 232,
+      "gap": 0.10066603360856274,
+      "ambiguous": false,
+      "reverse": 235,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 426,
+          "distance": 0.016758758484170907
+        },
+        {
+          "feature": 607,
+          "distance": 0.021430269994267084
+        },
+        {
+          "feature": 452,
+          "distance": 0.03079118983614233
+        },
+        {
+          "feature": 54,
+          "distance": 0.03178445339166369
+        },
+        {
+          "feature": 78,
+          "distance": 0.03327350551042215
+        },
+        {
+          "feature": 574,
+          "distance": 0.034258544399343074
+        },
+        {
+          "feature": 230,
+          "distance": 0.03466265877506348
+        },
+        {
+          "feature": 388,
+          "distance": 0.03514426542133843
+        },
+        {
+          "feature": 830,
+          "distance": 0.036617324957760385
+        },
+        {
+          "feature": 851,
+          "distance": 0.03690119769574971
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "query": 295,
+      "methods": [
+        "activity"
+      ],
+      "match": 836,
+      "search_r": 0.8903686033613777,
+      "candidates": 609,
+      "runner_up": 257,
+      "gap": 0.025642186203785555,
+      "ambiguous": true,
+      "reverse": 80,
+      "reciprocal": false,
+      "controls": [
+        {
+          "feature": 817,
+          "distance": 0.007603878205475839
+        },
+        {
+          "feature": 855,
+          "distance": 0.016763912593066355
+        },
+        {
+          "feature": 118,
+          "distance": 0.029892736191473607
+        },
+        {
+          "feature": 454,
+          "distance": 0.03909842590238763
+        },
+        {
+          "feature": 386,
+          "distance": 0.04199027695231042
+        },
+        {
+          "feature": 516,
+          "distance": 0.05202769917560951
+        },
+        {
+          "feature": 193,
+          "distance": 0.055396457783507165
+        },
+        {
+          "feature": 296,
+          "distance": 0.05766700130559179
+        },
+        {
+          "feature": 288,
+          "distance": 0.0588065919202067
+        },
+        {
+          "feature": 295,
+          "distance": 0.06336698324904641
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 213,
+      "methods": [
+        "local"
+      ],
+      "match": 352,
+      "search_r": 0.5739110523586607,
+      "candidates": 629,
+      "runner_up": 895,
+      "gap": 0.04468821862276884,
+      "ambiguous": true,
+      "reverse": 213,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 855,
+          "distance": 0.0504491893331723
+        },
+        {
+          "feature": 802,
+          "distance": 0.0544417279391042
+        },
+        {
+          "feature": 153,
+          "distance": 0.05698638297141869
+        },
+        {
+          "feature": 500,
+          "distance": 0.058535257159604094
+        },
+        {
+          "feature": 214,
+          "distance": 0.0642638925522833
+        },
+        {
+          "feature": 109,
+          "distance": 0.07088117453918667
+        },
+        {
+          "feature": 304,
+          "distance": 0.07430562127743624
+        },
+        {
+          "feature": 245,
+          "distance": 0.0759713793564948
+        },
+        {
+          "feature": 168,
+          "distance": 0.07983536852266614
+        },
+        {
+          "feature": 288,
+          "distance": 0.08276085155094724
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 295,
+      "methods": [
+        "local"
+      ],
+      "match": 792,
+      "search_r": 0.4867160420473684,
+      "candidates": 629,
+      "runner_up": 181,
+      "gap": 0.001308727109235297,
+      "ambiguous": true,
+      "reverse": 295,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 308,
+          "distance": 0.029463896141350716
+        },
+        {
+          "feature": 295,
+          "distance": 0.07434643454850769
+        },
+        {
+          "feature": 197,
+          "distance": 0.07873982231394618
+        },
+        {
+          "feature": 566,
+          "distance": 0.08124017880947575
+        },
+        {
+          "feature": 80,
+          "distance": 0.08445928459244467
+        },
+        {
+          "feature": 751,
+          "distance": 0.08917904310612322
+        },
+        {
+          "feature": 401,
+          "distance": 0.1152750856938019
+        },
+        {
+          "feature": 601,
+          "distance": 0.11771918316692154
+        },
+        {
+          "feature": 186,
+          "distance": 0.12078193275488203
+        },
+        {
+          "feature": 642,
+          "distance": 0.12084486226577158
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 766,
+      "methods": [
+        "local",
+        "activity"
+      ],
+      "match": 564,
+      "search_r": 0.6344360519938063,
+      "candidates": 629,
+      "runner_up": 784,
+      "gap": 0.19567060716165058,
+      "ambiguous": false,
+      "reverse": 766,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 297,
+          "distance": 0.04275724703697358
+        },
+        {
+          "feature": 459,
+          "distance": 0.04686123553486266
+        },
+        {
+          "feature": 377,
+          "distance": 0.0531877832138773
+        },
+        {
+          "feature": 103,
+          "distance": 0.05521980907524155
+        },
+        {
+          "feature": 784,
+          "distance": 0.06202160980788988
+        },
+        {
+          "feature": 569,
+          "distance": 0.06811212505198752
+        },
+        {
+          "feature": 637,
+          "distance": 0.06826133306812797
+        },
+        {
+          "feature": 422,
+          "distance": 0.0788382414988793
+        },
+        {
+          "feature": 489,
+          "distance": 0.0836331546648168
+        },
+        {
+          "feature": 74,
+          "distance": 0.08370825327633973
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 240,
+      "methods": [
+        "activity"
+      ],
+      "match": 316,
+      "search_r": 0.980345904862074,
+      "candidates": 629,
+      "runner_up": 245,
+      "gap": 0.0035034316138101707,
+      "ambiguous": true,
+      "reverse": 240,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 682,
+          "distance": 0.016416904468618685
+        },
+        {
+          "feature": 245,
+          "distance": 0.01641834781574281
+        },
+        {
+          "feature": 304,
+          "distance": 0.018063529763114126
+        },
+        {
+          "feature": 830,
+          "distance": 0.01842030256435108
+        },
+        {
+          "feature": 288,
+          "distance": 0.018586340359240158
+        },
+        {
+          "feature": 109,
+          "distance": 0.018669046460211433
+        },
+        {
+          "feature": 836,
+          "distance": 0.02482340626918682
+        },
+        {
+          "feature": 71,
+          "distance": 0.028429971671109115
+        },
+        {
+          "feature": 15,
+          "distance": 0.031034590427806843
+        },
+        {
+          "feature": 41,
+          "distance": 0.03465283628062427
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 47,
+      "methods": [
+        "activity"
+      ],
+      "match": 366,
+      "search_r": 0.7431429705903178,
+      "candidates": 629,
+      "runner_up": 489,
+      "gap": 0.11553395793915655,
+      "ambiguous": false,
+      "reverse": 47,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 489,
+          "distance": 0.042014807356066185
+        },
+        {
+          "feature": 41,
+          "distance": 0.04722868970324412
+        },
+        {
+          "feature": 15,
+          "distance": 0.05084693555606155
+        },
+        {
+          "feature": 459,
+          "distance": 0.053178880131480866
+        },
+        {
+          "feature": 545,
+          "distance": 0.05373567769624771
+        },
+        {
+          "feature": 836,
+          "distance": 0.05705811971468156
+        },
+        {
+          "feature": 771,
+          "distance": 0.06058719046593469
+        },
+        {
+          "feature": 71,
+          "distance": 0.061805463777779845
+        },
+        {
+          "feature": 181,
+          "distance": 0.06280803017921602
+        },
+        {
+          "feature": 784,
+          "distance": 0.06414578550531196
+        }
+      ]
+    }
+  ],
+  "1UDV": [
+    {
+      "seed": 0,
+      "query": 235,
+      "methods": [
+        "local"
+      ],
+      "match": 68,
+      "search_r": 0.6805190389607602,
+      "candidates": 568,
+      "runner_up": 232,
+      "gap": 0.05283668022812282,
+      "ambiguous": false,
+      "reverse": 235,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 607,
+          "distance": 0.023012143148967587
+        },
+        {
+          "feature": 432,
+          "distance": 0.026667040163438554
+        },
+        {
+          "feature": 426,
+          "distance": 0.028015688512131934
+        },
+        {
+          "feature": 830,
+          "distance": 0.030595064672701844
+        },
+        {
+          "feature": 54,
+          "distance": 0.03556388963048856
+        },
+        {
+          "feature": 804,
+          "distance": 0.03645605724951404
+        },
+        {
+          "feature": 78,
+          "distance": 0.03889196938083678
+        },
+        {
+          "feature": 216,
+          "distance": 0.03937760617572167
+        },
+        {
+          "feature": 574,
+          "distance": 0.03940323303069205
+        },
+        {
+          "feature": 769,
+          "distance": 0.04304620373060993
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "query": 270,
+      "methods": [
+        "local"
+      ],
+      "match": 403,
+      "search_r": 0.912990913753652,
+      "candidates": 568,
+      "runner_up": 170,
+      "gap": 0.012370648448088661,
+      "ambiguous": true,
+      "reverse": 270,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 170,
+          "distance": 0.0019282771297066507
+        },
+        {
+          "feature": 811,
+          "distance": 0.0024658385343490456
+        },
+        {
+          "feature": 673,
+          "distance": 0.0028123490096693764
+        },
+        {
+          "feature": 439,
+          "distance": 0.0028414683922701836
+        },
+        {
+          "feature": 789,
+          "distance": 0.00452150364541916
+        },
+        {
+          "feature": 753,
+          "distance": 0.006619943425516098
+        },
+        {
+          "feature": 827,
+          "distance": 0.009783860555443282
+        },
+        {
+          "feature": 512,
+          "distance": 0.010583543579767457
+        },
+        {
+          "feature": 143,
+          "distance": 0.01129332364444032
+        },
+        {
+          "feature": 291,
+          "distance": 0.01198647708773868
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "query": 178,
+      "methods": [
+        "local",
+        "activity"
+      ],
+      "match": 59,
+      "search_r": 0.8659455504110142,
+      "candidates": 568,
+      "runner_up": 337,
+      "gap": 0.10190934406447805,
+      "ambiguous": false,
+      "reverse": 178,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 337,
+          "distance": 0.0384582302335346
+        },
+        {
+          "feature": 539,
+          "distance": 0.09408717445613378
+        },
+        {
+          "feature": 554,
+          "distance": 0.10553447257371489
+        },
+        {
+          "feature": 777,
+          "distance": 0.10630352107462737
+        },
+        {
+          "feature": 193,
+          "distance": 0.112116835894789
+        },
+        {
+          "feature": 188,
+          "distance": 0.12029157451986593
+        },
+        {
+          "feature": 126,
+          "distance": 0.12535128538681653
+        },
+        {
+          "feature": 295,
+          "distance": 0.13325709635029834
+        },
+        {
+          "feature": 766,
+          "distance": 0.1371718882947048
+        },
+        {
+          "feature": 386,
+          "distance": 0.15925450153068033
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "query": 295,
+      "methods": [
+        "activity"
+      ],
+      "match": 836,
+      "search_r": 0.8691443279666441,
+      "candidates": 568,
+      "runner_up": 257,
+      "gap": 0.033508008811612644,
+      "ambiguous": true,
+      "reverse": 80,
+      "reciprocal": false,
+      "controls": [
+        {
+          "feature": 817,
+          "distance": 0.01575753178332436
+        },
+        {
+          "feature": 386,
+          "distance": 0.0193198029956073
+        },
+        {
+          "feature": 855,
+          "distance": 0.01983692298762585
+        },
+        {
+          "feature": 454,
+          "distance": 0.021345510929904183
+        },
+        {
+          "feature": 118,
+          "distance": 0.04391008689356207
+        },
+        {
+          "feature": 126,
+          "distance": 0.0479646249231801
+        },
+        {
+          "feature": 295,
+          "distance": 0.051794133028413514
+        },
+        {
+          "feature": 516,
+          "distance": 0.05604181309444361
+        },
+        {
+          "feature": 296,
+          "distance": 0.059192373154373666
+        },
+        {
+          "feature": 777,
+          "distance": 0.06588127414440875
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "query": 304,
+      "methods": [
+        "activity"
+      ],
+      "match": 464,
+      "search_r": 0.961167353071891,
+      "candidates": 568,
+      "runner_up": 567,
+      "gap": 0.002608937409158796,
+      "ambiguous": true,
+      "reverse": 109,
+      "reciprocal": false,
+      "controls": [
+        {
+          "feature": 530,
+          "distance": 0.012602732239518133
+        },
+        {
+          "feature": 592,
+          "distance": 0.012928820920980355
+        },
+        {
+          "feature": 257,
+          "distance": 0.015514043337464515
+        },
+        {
+          "feature": 288,
+          "distance": 0.020321946968643395
+        },
+        {
+          "feature": 240,
+          "distance": 0.027402400154982617
+        },
+        {
+          "feature": 221,
+          "distance": 0.029521856075974684
+        },
+        {
+          "feature": 92,
+          "distance": 0.03408210187476831
+        },
+        {
+          "feature": 128,
+          "distance": 0.03681148262770168
+        },
+        {
+          "feature": 516,
+          "distance": 0.0402204309233265
+        },
+        {
+          "feature": 65,
+          "distance": 0.04209037950716068
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 403,
+      "methods": [
+        "local"
+      ],
+      "match": 270,
+      "search_r": 0.912990913753652,
+      "candidates": 588,
+      "runner_up": 117,
+      "gap": 0.013560983804401516,
+      "ambiguous": true,
+      "reverse": 403,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 845,
+          "distance": 0.012918118631781057
+        },
+        {
+          "feature": 765,
+          "distance": 0.013005105022908305
+        },
+        {
+          "feature": 624,
+          "distance": 0.015365036087351056
+        },
+        {
+          "feature": 723,
+          "distance": 0.015733862009263255
+        },
+        {
+          "feature": 174,
+          "distance": 0.016231426923352242
+        },
+        {
+          "feature": 257,
+          "distance": 0.017023762219246136
+        },
+        {
+          "feature": 825,
+          "distance": 0.01724419895963137
+        },
+        {
+          "feature": 573,
+          "distance": 0.01882709499130718
+        },
+        {
+          "feature": 19,
+          "distance": 0.020912202906270595
+        },
+        {
+          "feature": 804,
+          "distance": 0.021473876400921896
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 811,
+      "methods": [
+        "local"
+      ],
+      "match": 270,
+      "search_r": 0.8628867216469649,
+      "candidates": 588,
+      "runner_up": 117,
+      "gap": 0.0508705714696408,
+      "ambiguous": false,
+      "reverse": 403,
+      "reciprocal": false,
+      "controls": [
+        {
+          "feature": 845,
+          "distance": 0.012918118631781057
+        },
+        {
+          "feature": 765,
+          "distance": 0.013005105022908305
+        },
+        {
+          "feature": 624,
+          "distance": 0.015365036087351056
+        },
+        {
+          "feature": 723,
+          "distance": 0.015733862009263255
+        },
+        {
+          "feature": 174,
+          "distance": 0.016231426923352242
+        },
+        {
+          "feature": 257,
+          "distance": 0.017023762219246136
+        },
+        {
+          "feature": 825,
+          "distance": 0.01724419895963137
+        },
+        {
+          "feature": 573,
+          "distance": 0.01882709499130718
+        },
+        {
+          "feature": 19,
+          "distance": 0.020912202906270595
+        },
+        {
+          "feature": 804,
+          "distance": 0.021473876400921896
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 59,
+      "methods": [
+        "local",
+        "activity"
+      ],
+      "match": 178,
+      "search_r": 0.8659455504110142,
+      "candidates": 588,
+      "runner_up": 186,
+      "gap": 0.025136078455642252,
+      "ambiguous": true,
+      "reverse": 59,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 235,
+          "distance": 0.10886754379655052
+        },
+        {
+          "feature": 566,
+          "distance": 0.11234402217343548
+        },
+        {
+          "feature": 295,
+          "distance": 0.11719309587493089
+        },
+        {
+          "feature": 186,
+          "distance": 0.12781597145926227
+        },
+        {
+          "feature": 792,
+          "distance": 0.1540679884393792
+        },
+        {
+          "feature": 308,
+          "distance": 0.1613983876049678
+        },
+        {
+          "feature": 751,
+          "distance": 0.19341939521953236
+        },
+        {
+          "feature": 80,
+          "distance": 0.1966190498593069
+        },
+        {
+          "feature": 197,
+          "distance": 0.20034723856449918
+        },
+        {
+          "feature": 283,
+          "distance": 0.22012054422396532
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 337,
+      "methods": [
+        "activity"
+      ],
+      "match": 186,
+      "search_r": 0.8923360079359246,
+      "candidates": 588,
+      "runner_up": 761,
+      "gap": 0.11120390898343091,
+      "ambiguous": false,
+      "reverse": 337,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 235,
+          "distance": 0.04474413570933879
+        },
+        {
+          "feature": 566,
+          "distance": 0.09177975524177556
+        },
+        {
+          "feature": 295,
+          "distance": 0.09662882894327098
+        },
+        {
+          "feature": 751,
+          "distance": 0.09887705935269164
+        },
+        {
+          "feature": 308,
+          "distance": 0.10173210037607598
+        },
+        {
+          "feature": 401,
+          "distance": 0.10769154967862948
+        },
+        {
+          "feature": 792,
+          "distance": 0.10976601452936759
+        },
+        {
+          "feature": 178,
+          "distance": 0.12781597145926227
+        },
+        {
+          "feature": 197,
+          "distance": 0.14031962290377276
+        },
+        {
+          "feature": 80,
+          "distance": 0.14197994081246176
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 454,
+      "methods": [
+        "activity"
+      ],
+      "match": 71,
+      "search_r": 0.895825775023046,
+      "candidates": 588,
+      "runner_up": 893,
+      "gap": 0.05659379655374641,
+      "ambiguous": false,
+      "reverse": 92,
+      "reciprocal": false,
+      "controls": [
+        {
+          "feature": 836,
+          "distance": 0.008495121715855628
+        },
+        {
+          "feature": 645,
+          "distance": 0.013944874299119165
+        },
+        {
+          "feature": 428,
+          "distance": 0.015439317069685238
+        },
+        {
+          "feature": 830,
+          "distance": 0.01834820280130131
+        },
+        {
+          "feature": 545,
+          "distance": 0.021275046438748956
+        },
+        {
+          "feature": 616,
+          "distance": 0.024158115703667354
+        },
+        {
+          "feature": 581,
+          "distance": 0.025496851652313107
+        },
+        {
+          "feature": 15,
+          "distance": 0.028238617449751275
+        },
+        {
+          "feature": 316,
+          "distance": 0.029045439828432898
+        },
+        {
+          "feature": 242,
+          "distance": 0.03322059257960369
+        }
+      ]
+    }
+  ],
+  "4RZK": [
+    {
+      "seed": 0,
+      "query": 782,
+      "methods": [
+        "local"
+      ],
+      "match": 349,
+      "search_r": 0.8646042377965905,
+      "candidates": 568,
+      "runner_up": 577,
+      "gap": 0.04512434387530306,
+      "ambiguous": true,
+      "reverse": 293,
+      "reciprocal": false,
+      "controls": [
+        {
+          "feature": 566,
+          "distance": 0.017543681531001314
+        },
+        {
+          "feature": 20,
+          "distance": 0.021839457092101017
+        },
+        {
+          "feature": 172,
+          "distance": 0.026241255933523003
+        },
+        {
+          "feature": 775,
+          "distance": 0.026821227280333638
+        },
+        {
+          "feature": 406,
+          "distance": 0.02989182766507514
+        },
+        {
+          "feature": 263,
+          "distance": 0.033130102314465254
+        },
+        {
+          "feature": 441,
+          "distance": 0.03380346860824197
+        },
+        {
+          "feature": 239,
+          "distance": 0.03403933842500712
+        },
+        {
+          "feature": 577,
+          "distance": 0.034247490987107033
+        },
+        {
+          "feature": 36,
+          "distance": 0.035307151124145085
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "query": 178,
+      "methods": [
+        "local",
+        "activity"
+      ],
+      "match": 59,
+      "search_r": 0.879291928779843,
+      "candidates": 568,
+      "runner_up": 337,
+      "gap": 0.13724178448798852,
+      "ambiguous": false,
+      "reverse": 178,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 337,
+          "distance": 0.0419094925185581
+        },
+        {
+          "feature": 539,
+          "distance": 0.13793944271423605
+        },
+        {
+          "feature": 554,
+          "distance": 0.1466840642462133
+        },
+        {
+          "feature": 188,
+          "distance": 0.15039841922033656
+        },
+        {
+          "feature": 295,
+          "distance": 0.15156490239590406
+        },
+        {
+          "feature": 777,
+          "distance": 0.1604080541099562
+        },
+        {
+          "feature": 766,
+          "distance": 0.16509381848704138
+        },
+        {
+          "feature": 126,
+          "distance": 0.17900301234276994
+        },
+        {
+          "feature": 193,
+          "distance": 0.1893366422853651
+        },
+        {
+          "feature": 221,
+          "distance": 0.19296866654585754
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "query": 761,
+      "methods": [
+        "local"
+      ],
+      "match": 351,
+      "search_r": 0.8362750240546034,
+      "candidates": 568,
+      "runner_up": 337,
+      "gap": 0.0860899655130507,
+      "ambiguous": false,
+      "reverse": 761,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 734,
+          "distance": 0.021875997604153558
+        },
+        {
+          "feature": 736,
+          "distance": 0.02579601063159394
+        },
+        {
+          "feature": 724,
+          "distance": 0.03186094316232133
+        },
+        {
+          "feature": 60,
+          "distance": 0.05840961324459811
+        },
+        {
+          "feature": 21,
+          "distance": 0.05933124095709481
+        },
+        {
+          "feature": 777,
+          "distance": 0.06072695014524851
+        },
+        {
+          "feature": 888,
+          "distance": 0.06391023924221557
+        },
+        {
+          "feature": 554,
+          "distance": 0.06608202668482842
+        },
+        {
+          "feature": 221,
+          "distance": 0.06696852905057787
+        },
+        {
+          "feature": 500,
+          "distance": 0.08188867107531454
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "query": 304,
+      "methods": [
+        "activity"
+      ],
+      "match": 464,
+      "search_r": 0.9628905337173747,
+      "candidates": 568,
+      "runner_up": 567,
+      "gap": 0.0033955358473318764,
+      "ambiguous": true,
+      "reverse": 109,
+      "reciprocal": false,
+      "controls": [
+        {
+          "feature": 592,
+          "distance": 0.013304421696748059
+        },
+        {
+          "feature": 257,
+          "distance": 0.01531926626157674
+        },
+        {
+          "feature": 288,
+          "distance": 0.021855971489594377
+        },
+        {
+          "feature": 240,
+          "distance": 0.02545615162980888
+        },
+        {
+          "feature": 516,
+          "distance": 0.028748242600677376
+        },
+        {
+          "feature": 128,
+          "distance": 0.030910838509836124
+        },
+        {
+          "feature": 65,
+          "distance": 0.031458892804365646
+        },
+        {
+          "feature": 92,
+          "distance": 0.032535461777054415
+        },
+        {
+          "feature": 787,
+          "distance": 0.03910533966606875
+        },
+        {
+          "feature": 296,
+          "distance": 0.050319458647389174
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "query": 235,
+      "methods": [
+        "activity"
+      ],
+      "match": 68,
+      "search_r": 0.635988402874335,
+      "candidates": 568,
+      "runner_up": 530,
+      "gap": 0.12594881178162942,
+      "ambiguous": false,
+      "reverse": 235,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 607,
+          "distance": 0.012907459708636293
+        },
+        {
+          "feature": 830,
+          "distance": 0.020790124894449213
+        },
+        {
+          "feature": 384,
+          "distance": 0.02639338391575448
+        },
+        {
+          "feature": 230,
+          "distance": 0.029260267560706446
+        },
+        {
+          "feature": 88,
+          "distance": 0.029770675977343022
+        },
+        {
+          "feature": 216,
+          "distance": 0.03206417202168097
+        },
+        {
+          "feature": 54,
+          "distance": 0.03243712159240882
+        },
+        {
+          "feature": 78,
+          "distance": 0.03247866110980853
+        },
+        {
+          "feature": 426,
+          "distance": 0.03362331822800415
+        },
+        {
+          "feature": 804,
+          "distance": 0.03536155563038731
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 602,
+      "methods": [
+        "local"
+      ],
+      "match": 210,
+      "search_r": 0.37517411216762303,
+      "candidates": 592,
+      "runner_up": 628,
+      "gap": 0.01827030478522329,
+      "ambiguous": true,
+      "reverse": 602,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 646,
+          "distance": 0.006746133208630087
+        },
+        {
+          "feature": 140,
+          "distance": 0.007293074334204383
+        },
+        {
+          "feature": 845,
+          "distance": 0.007459143244313747
+        },
+        {
+          "feature": 619,
+          "distance": 0.008764383660160966
+        },
+        {
+          "feature": 142,
+          "distance": 0.009294180910452116
+        },
+        {
+          "feature": 829,
+          "distance": 0.00939743917938998
+        },
+        {
+          "feature": 218,
+          "distance": 0.009604998113946198
+        },
+        {
+          "feature": 357,
+          "distance": 0.009693747329055378
+        },
+        {
+          "feature": 552,
+          "distance": 0.009847569991815238
+        },
+        {
+          "feature": 101,
+          "distance": 0.009960299905748623
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 47,
+      "methods": [
+        "local"
+      ],
+      "match": 366,
+      "search_r": 0.7601686795098864,
+      "candidates": 592,
+      "runner_up": 489,
+      "gap": 0.1276461500789825,
+      "ambiguous": false,
+      "reverse": 47,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 181,
+          "distance": 0.016506665945159482
+        },
+        {
+          "feature": 41,
+          "distance": 0.030962177053184464
+        },
+        {
+          "feature": 489,
+          "distance": 0.052114613769975164
+        },
+        {
+          "feature": 784,
+          "distance": 0.05642956871324047
+        },
+        {
+          "feature": 682,
+          "distance": 0.056703983411662884
+        },
+        {
+          "feature": 15,
+          "distance": 0.05704987830814961
+        },
+        {
+          "feature": 121,
+          "distance": 0.057753897315993265
+        },
+        {
+          "feature": 422,
+          "distance": 0.05826980584009678
+        },
+        {
+          "feature": 377,
+          "distance": 0.0594555946761171
+        },
+        {
+          "feature": 399,
+          "distance": 0.06287983662143411
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 577,
+      "methods": [
+        "local"
+      ],
+      "match": 474,
+      "search_r": 0.9055442946319999,
+      "candidates": 592,
+      "runner_up": 782,
+      "gap": 0.08606440071071253,
+      "ambiguous": false,
+      "reverse": 349,
+      "reciprocal": false,
+      "controls": [
+        {
+          "feature": 579,
+          "distance": 0.0035988922015846143
+        },
+        {
+          "feature": 782,
+          "distance": 0.005874559716902587
+        },
+        {
+          "feature": 879,
+          "distance": 0.012059380610082203
+        },
+        {
+          "feature": 826,
+          "distance": 0.015537933195051425
+        },
+        {
+          "feature": 765,
+          "distance": 0.01882338082970051
+        },
+        {
+          "feature": 723,
+          "distance": 0.01946608575399304
+        },
+        {
+          "feature": 293,
+          "distance": 0.02131095913029162
+        },
+        {
+          "feature": 481,
+          "distance": 0.022205285475769453
+        },
+        {
+          "feature": 53,
+          "distance": 0.022488853522369946
+        },
+        {
+          "feature": 51,
+          "distance": 0.024442419106111907
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 337,
+      "methods": [
+        "activity"
+      ],
+      "match": 186,
+      "search_r": 0.8905841767503416,
+      "candidates": 592,
+      "runner_up": 761,
+      "gap": 0.14039911820878892,
+      "ambiguous": false,
+      "reverse": 337,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 308,
+          "distance": 0.0752510150390311
+        },
+        {
+          "feature": 235,
+          "distance": 0.09218479587040464
+        },
+        {
+          "feature": 792,
+          "distance": 0.10171275920921276
+        },
+        {
+          "feature": 178,
+          "distance": 0.1262908153783542
+        },
+        {
+          "feature": 295,
+          "distance": 0.13727554447727627
+        },
+        {
+          "feature": 566,
+          "distance": 0.1495866554803974
+        },
+        {
+          "feature": 751,
+          "distance": 0.15488266616024546
+        },
+        {
+          "feature": 401,
+          "distance": 0.16108659582101395
+        },
+        {
+          "feature": 601,
+          "distance": 0.16480993839836436
+        },
+        {
+          "feature": 197,
+          "distance": 0.18079769000986104
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 296,
+      "methods": [
+        "activity"
+      ],
+      "match": 15,
+      "search_r": 0.8709887478145942,
+      "candidates": 592,
+      "runner_up": 80,
+      "gap": 0.00021929243589902114,
+      "ambiguous": true,
+      "reverse": 257,
+      "reciprocal": false,
+      "controls": [
+        {
+          "feature": 214,
+          "distance": 0.019293062568739947
+        },
+        {
+          "feature": 682,
+          "distance": 0.02104217216465727
+        },
+        {
+          "feature": 71,
+          "distance": 0.025625733170165265
+        },
+        {
+          "feature": 836,
+          "distance": 0.02629349851340088
+        },
+        {
+          "feature": 616,
+          "distance": 0.029245622021498757
+        },
+        {
+          "feature": 645,
+          "distance": 0.03314692517319132
+        },
+        {
+          "feature": 316,
+          "distance": 0.03397210716874238
+        },
+        {
+          "feature": 830,
+          "distance": 0.03404443591015957
+        },
+        {
+          "feature": 545,
+          "distance": 0.03568115219769344
+        },
+        {
+          "feature": 304,
+          "distance": 0.0358911173510822
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 240,
+      "methods": [
+        "activity"
+      ],
+      "match": 316,
+      "search_r": 0.9816860962312943,
+      "candidates": 592,
+      "runner_up": 245,
+      "gap": 0.009784952611860298,
+      "ambiguous": true,
+      "reverse": 240,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 830,
+          "distance": 0.015373802333021797
+        },
+        {
+          "feature": 288,
+          "distance": 0.015390510982855233
+        },
+        {
+          "feature": 245,
+          "distance": 0.01886824676136825
+        },
+        {
+          "feature": 304,
+          "distance": 0.021787276932374117
+        },
+        {
+          "feature": 214,
+          "distance": 0.022933376265108316
+        },
+        {
+          "feature": 109,
+          "distance": 0.023555710326576152
+        },
+        {
+          "feature": 645,
+          "distance": 0.024499228096509156
+        },
+        {
+          "feature": 616,
+          "distance": 0.024974157686433934
+        },
+        {
+          "feature": 836,
+          "distance": 0.026216328201638665
+        },
+        {
+          "feature": 71,
+          "distance": 0.02708832265851993
+        }
+      ]
+    }
+  ],
+  "5Z28": [
+    {
+      "seed": 0,
+      "query": 784,
+      "methods": [
+        "local"
+      ],
+      "match": 78,
+      "search_r": 0.7352886875103084,
+      "candidates": 592,
+      "runner_up": 137,
+      "gap": 0.2703508923952748,
+      "ambiguous": false,
+      "reverse": 784,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 321,
+          "distance": 0.009257817616681513
+        },
+        {
+          "feature": 647,
+          "distance": 0.013442750765007977
+        },
+        {
+          "feature": 230,
+          "distance": 0.013791993222025187
+        },
+        {
+          "feature": 602,
+          "distance": 0.02385072419591379
+        },
+        {
+          "feature": 426,
+          "distance": 0.024455338585529948
+        },
+        {
+          "feature": 54,
+          "distance": 0.026814843699658166
+        },
+        {
+          "feature": 366,
+          "distance": 0.02729825470542967
+        },
+        {
+          "feature": 66,
+          "distance": 0.028026717962102852
+        },
+        {
+          "feature": 413,
+          "distance": 0.028765068968927023
+        },
+        {
+          "feature": 567,
+          "distance": 0.0297859037757455
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "query": 481,
+      "methods": [
+        "local"
+      ],
+      "match": 78,
+      "search_r": 0.7268102131068183,
+      "candidates": 592,
+      "runner_up": 137,
+      "gap": 0.3160070908818001,
+      "ambiguous": false,
+      "reverse": 784,
+      "reciprocal": false,
+      "controls": [
+        {
+          "feature": 321,
+          "distance": 0.009257817616681513
+        },
+        {
+          "feature": 647,
+          "distance": 0.013442750765007977
+        },
+        {
+          "feature": 230,
+          "distance": 0.013791993222025187
+        },
+        {
+          "feature": 602,
+          "distance": 0.02385072419591379
+        },
+        {
+          "feature": 426,
+          "distance": 0.024455338585529948
+        },
+        {
+          "feature": 54,
+          "distance": 0.026814843699658166
+        },
+        {
+          "feature": 366,
+          "distance": 0.02729825470542967
+        },
+        {
+          "feature": 66,
+          "distance": 0.028026717962102852
+        },
+        {
+          "feature": 413,
+          "distance": 0.028765068968927023
+        },
+        {
+          "feature": 567,
+          "distance": 0.0297859037757455
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "query": 103,
+      "methods": [
+        "local"
+      ],
+      "match": 554,
+      "search_r": 0.47488055691371606,
+      "candidates": 592,
+      "runner_up": 530,
+      "gap": 0.04053305837810878,
+      "ambiguous": true,
+      "reverse": 507,
+      "reciprocal": false,
+      "controls": [
+        {
+          "feature": 188,
+          "distance": 0.016967668441821054
+        },
+        {
+          "feature": 539,
+          "distance": 0.017566709750919025
+        },
+        {
+          "feature": 777,
+          "distance": 0.045221953197149924
+        },
+        {
+          "feature": 126,
+          "distance": 0.05216281173900322
+        },
+        {
+          "feature": 295,
+          "distance": 0.06255410706066665
+        },
+        {
+          "feature": 724,
+          "distance": 0.07040958583175623
+        },
+        {
+          "feature": 766,
+          "distance": 0.07449491986280486
+        },
+        {
+          "feature": 193,
+          "distance": 0.0765242897661698
+        },
+        {
+          "feature": 351,
+          "distance": 0.07802981579315209
+        },
+        {
+          "feature": 734,
+          "distance": 0.08388001160101816
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "query": 304,
+      "methods": [
+        "activity"
+      ],
+      "match": 464,
+      "search_r": 0.9663071836297282,
+      "candidates": 592,
+      "runner_up": 567,
+      "gap": 0.0016416487097701271,
+      "ambiguous": true,
+      "reverse": 109,
+      "reciprocal": false,
+      "controls": [
+        {
+          "feature": 257,
+          "distance": 0.006324386729600839
+        },
+        {
+          "feature": 288,
+          "distance": 0.0077515927630918595
+        },
+        {
+          "feature": 574,
+          "distance": 0.00844067174067245
+        },
+        {
+          "feature": 92,
+          "distance": 0.00886800243765512
+        },
+        {
+          "feature": 592,
+          "distance": 0.009572142402864886
+        },
+        {
+          "feature": 787,
+          "distance": 0.01421610632237851
+        },
+        {
+          "feature": 240,
+          "distance": 0.01945697669215404
+        },
+        {
+          "feature": 426,
+          "distance": 0.02092386612472109
+        },
+        {
+          "feature": 128,
+          "distance": 0.02403134202672741
+        },
+        {
+          "feature": 68,
+          "distance": 0.029708494791491874
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "query": 178,
+      "methods": [
+        "activity"
+      ],
+      "match": 59,
+      "search_r": 0.8431194948279889,
+      "candidates": 592,
+      "runner_up": 337,
+      "gap": 0.13804906801661,
+      "ambiguous": false,
+      "reverse": 178,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 337,
+          "distance": 0.03380219795113008
+        },
+        {
+          "feature": 188,
+          "distance": 0.14577451886707646
+        },
+        {
+          "feature": 766,
+          "distance": 0.14765832133364223
+        },
+        {
+          "feature": 554,
+          "distance": 0.1627421873088975
+        },
+        {
+          "feature": 539,
+          "distance": 0.18030889705981654
+        },
+        {
+          "feature": 777,
+          "distance": 0.18319047795460708
+        },
+        {
+          "feature": 126,
+          "distance": 0.21490499904790072
+        },
+        {
+          "feature": 295,
+          "distance": 0.22529629436956414
+        },
+        {
+          "feature": 724,
+          "distance": 0.23315177314065375
+        },
+        {
+          "feature": 734,
+          "distance": 0.23887906883374685
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "query": 295,
+      "methods": [
+        "activity"
+      ],
+      "match": 836,
+      "search_r": 0.8645882100398093,
+      "candidates": 592,
+      "runner_up": 257,
+      "gap": 0.021678196950668194,
+      "ambiguous": true,
+      "reverse": 80,
+      "reciprocal": false,
+      "controls": [
+        {
+          "feature": 817,
+          "distance": 0.01489535779381243
+        },
+        {
+          "feature": 855,
+          "distance": 0.01652706387431821
+        },
+        {
+          "feature": 386,
+          "distance": 0.030771169162099165
+        },
+        {
+          "feature": 21,
+          "distance": 0.03160705875488245
+        },
+        {
+          "feature": 454,
+          "distance": 0.033004363824359666
+        },
+        {
+          "feature": 118,
+          "distance": 0.03762642653997939
+        },
+        {
+          "feature": 524,
+          "distance": 0.043446243812480585
+        },
+        {
+          "feature": 296,
+          "distance": 0.054099278113474945
+        },
+        {
+          "feature": 193,
+          "distance": 0.06036452618510804
+        },
+        {
+          "feature": 516,
+          "distance": 0.06185671911011861
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 59,
+      "methods": [
+        "local"
+      ],
+      "match": 178,
+      "search_r": 0.8431194948279889,
+      "candidates": 606,
+      "runner_up": 186,
+      "gap": 0.034448234375806575,
+      "ambiguous": true,
+      "reverse": 59,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 186,
+          "distance": 0.10712998369068473
+        },
+        {
+          "feature": 235,
+          "distance": 0.15081078191881173
+        },
+        {
+          "feature": 308,
+          "distance": 0.19016829653222608
+        },
+        {
+          "feature": 295,
+          "distance": 0.190294246768947
+        },
+        {
+          "feature": 792,
+          "distance": 0.2106248387754779
+        },
+        {
+          "feature": 566,
+          "distance": 0.22223393813341205
+        },
+        {
+          "feature": 601,
+          "distance": 0.27789711853728566
+        },
+        {
+          "feature": 751,
+          "distance": 0.28422356868023385
+        },
+        {
+          "feature": 761,
+          "distance": 0.28559326317416694
+        },
+        {
+          "feature": 564,
+          "distance": 0.2898823910995063
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 766,
+      "methods": [
+        "local"
+      ],
+      "match": 564,
+      "search_r": 0.7359702864574275,
+      "candidates": 606,
+      "runner_up": 459,
+      "gap": 0.22598886222440817,
+      "ambiguous": false,
+      "reverse": 766,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 459,
+          "distance": 0.03175565677539697
+        },
+        {
+          "feature": 80,
+          "distance": 0.049246934271675126
+        },
+        {
+          "feature": 103,
+          "distance": 0.057811474319648115
+        },
+        {
+          "feature": 197,
+          "distance": 0.06021733589530152
+        },
+        {
+          "feature": 401,
+          "distance": 0.060403973868829695
+        },
+        {
+          "feature": 566,
+          "distance": 0.06764845296609423
+        },
+        {
+          "feature": 751,
+          "distance": 0.06809718533840459
+        },
+        {
+          "feature": 377,
+          "distance": 0.08924158289793105
+        },
+        {
+          "feature": 283,
+          "distance": 0.09491481906653709
+        },
+        {
+          "feature": 642,
+          "distance": 0.09549311260569576
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 530,
+      "methods": [
+        "local"
+      ],
+      "match": 287,
+      "search_r": 0.6012686803702877,
+      "candidates": 606,
+      "runner_up": 235,
+      "gap": 0.11000175483087332,
+      "ambiguous": false,
+      "reverse": 530,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 642,
+          "distance": 0.026480181880643522
+        },
+        {
+          "feature": 377,
+          "distance": 0.03292108161744498
+        },
+        {
+          "feature": 297,
+          "distance": 0.041600387792471466
+        },
+        {
+          "feature": 569,
+          "distance": 0.04887621484729398
+        },
+        {
+          "feature": 422,
+          "distance": 0.05182111234817
+        },
+        {
+          "feature": 637,
+          "distance": 0.056067994489711975
+        },
+        {
+          "feature": 74,
+          "distance": 0.06617424959053751
+        },
+        {
+          "feature": 489,
+          "distance": 0.06850588912915323
+        },
+        {
+          "feature": 500,
+          "distance": 0.07212942837373042
+        },
+        {
+          "feature": 682,
+          "distance": 0.07283990678634177
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 337,
+      "methods": [
+        "activity"
+      ],
+      "match": 186,
+      "search_r": 0.8653222426202368,
+      "candidates": 606,
+      "runner_up": 761,
+      "gap": 0.14704949889547758,
+      "ambiguous": false,
+      "reverse": 337,
+      "reciprocal": true,
+      "controls": [
+        {
+          "feature": 308,
+          "distance": 0.08303831284154135
+        },
+        {
+          "feature": 295,
+          "distance": 0.08316426307826225
+        },
+        {
+          "feature": 792,
+          "distance": 0.10349485508479318
+        },
+        {
+          "feature": 178,
+          "distance": 0.10712998369068473
+        },
+        {
+          "feature": 235,
+          "distance": 0.10737336160017753
+        },
+        {
+          "feature": 566,
+          "distance": 0.11510395444272731
+        },
+        {
+          "feature": 601,
+          "distance": 0.17076713484660092
+        },
+        {
+          "feature": 751,
+          "distance": 0.1770935849895491
+        },
+        {
+          "feature": 761,
+          "distance": 0.1784632794834822
+        },
+        {
+          "feature": 564,
+          "distance": 0.1827524074088215
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 296,
+      "methods": [
+        "activity"
+      ],
+      "match": 15,
+      "search_r": 0.9173304647050354,
+      "candidates": 606,
+      "runner_up": 80,
+      "gap": 0.03475329835204144,
+      "ambiguous": true,
+      "reverse": 257,
+      "reciprocal": false,
+      "controls": [
+        {
+          "feature": 500,
+          "distance": 0.0034206119263286336
+        },
+        {
+          "feature": 304,
+          "distance": 0.015089760517242451
+        },
+        {
+          "feature": 682,
+          "distance": 0.016247088830257217
+        },
+        {
+          "feature": 245,
+          "distance": 0.01707947161099928
+        },
+        {
+          "feature": 545,
+          "distance": 0.01792397770457148
+        },
+        {
+          "feature": 855,
+          "distance": 0.01812536734336422
+        },
+        {
+          "feature": 109,
+          "distance": 0.018744679723344437
+        },
+        {
+          "feature": 836,
+          "distance": 0.021489659316383983
+        },
+        {
+          "feature": 71,
+          "distance": 0.027725952255831715
+        },
+        {
+          "feature": 763,
+          "distance": 0.027927950740456477
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "query": 313,
+      "methods": [
+        "activity"
+      ],
+      "match": 501,
+      "search_r": 0.29478290792089257,
+      "candidates": 606,
+      "runner_up": 252,
+      "gap": 0.05756796006511186,
+      "ambiguous": false,
+      "reverse": 559,
+      "reciprocal": false,
+      "controls": [
+        {
+          "feature": 191,
+          "distance": 0.002302804396808675
+        },
+        {
+          "feature": 654,
+          "distance": 0.0029163388724201315
+        },
+        {
+          "feature": 586,
+          "distance": 0.0029428726702061306
+        },
+        {
+          "feature": 503,
+          "distance": 0.0032747969905208793
+        },
+        {
+          "feature": 709,
+          "distance": 0.0034696604830752736
+        },
+        {
+          "feature": 21,
+          "distance": 0.003498830382109927
+        },
+        {
+          "feature": 635,
+          "distance": 0.003507097091088768
+        },
+        {
+          "feature": 809,
+          "distance": 0.0035427358147344344
+        },
+        {
+          "feature": 664,
+          "distance": 0.0036574689790662258
+        },
+        {
+          "feature": 333,
+          "distance": 0.0037709317221388612
+        }
+      ]
+    }
+  ]
+}

@@ -3,12 +3,19 @@
 Original plan dated 2026-12-27, based on `6aacd73`.
 See the [model diagram and roadmap](../docs/PROTENIX.md) for an introduction.
 
-## Current investigation · Stage 0, Step 5
+## Current investigation · Stage 1 pilot
 
-**Paused 2026-12-30 UTC.** The [small-dimer ipTM test](STAGE0_DIMERS.md)
+**Priority update · confidence first.** Finish the confidence study before
+any further contact analysis. The initial contact pilot remains exploratory.
+Compare reconstruction methods to quantify the cost of using a sparse
+dictionary. Assess interpretability separately by testing feature meaning,
+reproducibility and actual effects on ipTM. The original gates and their
+recorded outcomes remain unchanged.
+
+**2026-12-31 UTC.** The [small-dimer ipTM test](STAGE0_DIMERS.md)
 passed the residual criterion for Gate 0 branch (b). This is a limited
-feasibility result. Secondary gPDE checks and the native Protenix
-binding comparison are unfinished. See the [expanded cohort audit](BINDER_BASELINES.md#step-5-expansion--watson-assay-audit).
+feasibility result. The three secondary gPDE checks passed. The native
+Protenix binding comparison is unfinished. See the [expanded cohort audit](BINDER_BASELINES.md#step-5-expansion--watson-assay-audit).
 
 **What does Protenix use when it gives a complex high confidence?** Start
 with a narrower question. How much of the change in ipTM can we trace to
@@ -25,8 +32,17 @@ when the model is equally confident?
   changed the absolute residual fraction by at most 1.12 percentage points.
   In particular the distance probe generalized poorly to 1ROP cross-chain
   pairs. The residual may still contain unmeasured geometry.
-- **The binding question remains open.** No SAE has been trained. Generation
-  studies and publication work are deferred. The [broader framework](../docs/MODEL_EVALUATION.md)
+- **The [first SAE pilot](STAGE1_SAE.md) missed Gate 1.** Both dictionaries
+  cleared the overall reconstruction threshold on each held-out dimer, but
+  92.8% of single features and 63.5% of joint features were inactive on the
+  training data.
+- **[The smaller crosscoder](STAGE1_AUXK.md) improved feature use.**
+  Its [first attribution check](STAGE1_FEATURE_IG.md) found that even the
+  untrained controls passed the original signed criterion on 1MHO.
+  About 53% of the trained dictionaries' absolute attribution remained
+  in the error term before cancellation. Gate 1 remains open.
+- **The binding question remains open.** Generation studies and publication
+  work are deferred. The [broader framework](../docs/MODEL_EVALUATION.md)
   is background for later stages.
 
 See [next actions](#9-immediate-next-steps). Sections 1–5 preserve the
@@ -501,6 +517,10 @@ analysis of `s` and `z`. Freeze the comparisons before evaluating them.
 **Cost:** **~$15–30 A100** | **Goal:** Train clean, generalizable sparse
 dictionaries on Protenix-v1 representations.
 
+The [local pilot](STAGE1_SAE.md) is an additional implementation check
+using the five existing base-v1 captures. The planned larger study and its
+quality thresholds below remain unchanged.
+
 1. **Harvesting corpus (~500–1,000 diverse complexes, frozen forward passes):**
    - Mix of:
      - Natural PPIs (DIPS / PDB heterodimers, excluding held-out SKEMPI test
@@ -682,8 +702,56 @@ Original estimate of total GPU spend: **~$55–95**, with clear kill gates at **
   and the residual decision on both grids. [Branch (b) passed](STAGE0_DIMERS.md).
 - [x] Audit the additional assay cohort for exact sequence duplicates and
   differences in experimental protocol.
-- [ ] When work resumes, finish the three secondary gPDE checks and verify
-  the full report. The paused checkpoint preserves all three ipTM results.
+- [x] Finish the three secondary gPDE checks and verify the full report.
+  The three original ipTM results are unchanged.
+- [x] Train the local single SAE and joint crosscoder on two dimers and
+  evaluate on the three held-out dimers against PCA.
+- [x] [Compare encoder normalization and matched training samples](STAGE1_USAGE.md)
+  using only the two development dimers.
+- [x] [Compare AuxK, dictionary width and active count](STAGE1_AUXK.md)
+  with 1ARR added to the fit and 1MHO reserved for development validation.
+  Carry forward 896 features with 32 active, with and without AuxK.
+- [x] [Check 1MHO attribution](STAGE1_FEATURE_IG.md) against untrained
+  dictionaries and PCA. Verify the residual through the full decoder.
+- [x] Prepare [24 new dimers](stage1_panel.json) with separate fit,
+  validation and test splits.
+- [x] [Replicate overall reconstruction](STAGE1_FEATURE_IG.md#validation-results)
+  on four new validation dimers with all four frozen dictionaries.
+  Overall R² cleared 0.85 in every case. Pair R² ranged from 0.682 to 0.835.
+- [x] **[Confidence attribution complete](STAGE1_FEATURE_IG.md#confidence-validation-results).**
+  Mixed result. Both ordinary seeds beat untrained controls on all four
+  cases and beat PCA on three. PCA had lower absolute error on 5Z28.
+  Keep the comparison with contacts exploratory.
+- [x] **[Contact attribution pilot complete](STAGE1_CONTACTS.md).**
+  Compare 29,334 cross-chain pairs and check experimental interfaces.
+  Untrained controls also showed overlap between both outputs.
+- [x] [Compare individual feature resets against matched controls and
+  activation ranking](STAGE1_CONFIDENCE_CHECKS.md). The top IG group beat
+  activation ranking in two of eight case and seed combinations.
+- [x] [Test direction at three reset sizes](CONFIDENCE_DIRECTION.md).
+  Local gradients got 23/24 full reset directions right on existing IG
+  picks. No observed frame switch explained a direction miss.
+- [x] [Rank features with local gradients before changing them](CONFIDENCE_RANKING.md).
+  Averaged over seeds, local picks beat IG and size-matched random
+  controls on all four development complexes and activation on two.
+- [x] [Compare confidence features across fits](CONFIDENCE_MATCHING.md).
+  Activation patterns repeated for 19 of 24 local picks, with eight clear
+  matches. First-residue type helped explain eight picks. Half of the
+  16 distinct repeated pairs had opposite reset effects. Keep the effect
+  of an individual feature specific to its trained dictionary.
+- [x] [Investigate the 16 remaining confidence picks](CONFIDENCE_PATTERNS.md).
+  Seven passed the map prediction check and four had a narrower recurring
+  preference. Five remain open. Predicted and shifted maps each won three
+  confidence comparisons with one tie.
+- [ ] If refitting, track training inactivity and pair reconstruction on
+  the broader development sample. Keep the four test cases reserved until
+  both protocols and the dictionary choice are fixed.
+- [ ] Lock the confidence model, baseline, controls and evaluation criteria.
+  Report effects by independent complex, including unresolved comparisons.
+  Do not treat an exploratory intervention on four cases as Gate 2.
+- [ ] **On hold until confidence work is complete.** Resume contact analysis
+  with controls for shared activation changes and separate observed contacts
+  from the more numerous distant pairs.
 - [ ] Before testing branch (a), freeze target splits, matching, effect
   thresholds and uncertainty rules. Screen with native Protenix scores
   and evaluate IG on eligible matched pairs.

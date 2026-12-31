@@ -1,7 +1,6 @@
 {
   "argv": [
-    "scripts/22_verify_dimers.py",
-    "--iptm-only"
+    "scripts/22_verify_dimers.py"
   ],
   "arm": {
     "fit": [
@@ -18,7 +17,7 @@
       "1ROP"
     ]
   },
-  "created_utc": "2026-12-31T02:38:27+00:00",
+  "created_utc": "2026-12-31T02:52:04+00:00",
   "env": {
     "boltz": null,
     "cuda_available": false,
@@ -27,15 +26,15 @@
     "python": "3.12.6",
     "torch": "2.7.1"
   },
-  "git_commit": "c96e070fa672f564cf45bbbc050c51af4c13ae8a",
+  "git_commit": "f3a1393c7024daae21a9eb7a1f66aab8148159e9",
   "git_dirty": true,
   "inputs": {
-    "report": "1c1fe219ca5350276b96dc76d63f6bcb026a9165a1cce5093455bd67d2541fec"
+    "report": "34caf2d41888d81890ee6d56e9f260277f002f01b4a6d0ad9efd85675b838209"
   },
   "notes": null,
   "output": "results/step5/cross_chain.json",
   "params": {
-    "iptm_only": true
+    "iptm_only": false
   },
   "stage": "dimer_probe_sensitivity"
 }

@@ -1,0 +1,61 @@
+{
+  "argv": [
+    "scripts/38_confidence_ranking.py"
+  ],
+  "arm": {
+    "features": 896,
+    "k": 32,
+    "method": "baseline_reset",
+    "model": "protenix_base_default_v1.0.0",
+    "msa_mode": "single",
+    "ranking": "local",
+    "score": "iptm",
+    "seed": 0,
+    "seed_control": 137,
+    "split": "validation",
+    "top": 3
+  },
+  "created_utc": "2026-12-31T19:25:01+00:00",
+  "env": {
+    "boltz": null,
+    "cuda_available": false,
+    "hostname": "Bowmans-MacBook-Air-2.local",
+    "platform": "macOS-15.5-arm64-arm-64bit",
+    "python": "3.12.6",
+    "torch": "2.7.1"
+  },
+  "git_commit": "f3a1393c7024daae21a9eb7a1f66aab8148159e9",
+  "git_dirty": true,
+  "inputs": {
+    "1UDV": "58b1db66bb14f0afd64c0fa8c23dcf0e9308f4495e28ca66cfd74ac59d1fb4d9",
+    "20_dimer_ig.py": "6a9d842fb883d5a9703df278491c837188eb4c7663dfd5f51e1b179c131e41e7",
+    "28_integrate_pair.py": "7dcfa2420f9e7b38d22b2bd01b33e3b107499fc719fae457da7434488f5e8f13",
+    "31_panel_validation.py": "de16853d35ffa471bb7359402fef463a7527be6c6ea311f13afea155c9f87e8f",
+    "33_validation_iptm.py": "698a5e531330e78cf33fa3e54745e6cf9a6822361b893208da96b84ee0725f32",
+    "34_validation_features.py": "5d563159bfc8bd90cdd773d98215af0cec537540716d590c8688b2e44e53b498",
+    "36_confidence_checks.py": "6c08038685b64315f8039f9dc9f176039415ef8995fa23a5f2f916c5035fccd5",
+    "37_confidence_direction.py": "f0f4f34af3d8d165c54bddc6dff1183e923ba01ed480a0d405e7733c603e9339",
+    "38_confidence_ranking.py": "316b605f2290a94b405b415acd7c1fd6a3467a73c293ee2fd7aa889694f4920b",
+    "4DJG": "5283f3ac145ab4ba6b013f4529e6508a9405725bb7e7fc687e8a3370681c3c3a",
+    "4RZK": "15249bdd30dd2a81af3756c1904250611b0f872cd767948ea230cf284767787f",
+    "5Z28": "587aa83fd152e54ce5695e5ecb2a093a8fd93030f9e8888b27a263f8d9057015",
+    "CONFIDENCE_RANKING_PROTOCOL.md": "d5a26125c2fbb131ba16ce70017b594a2977ccfefd95ff0e010e008c101c6777",
+    "auxk.json": "20350df0b453bbfbec7d54b37673b8f5497985eee69caaf0b6bdb881e89dcdf3",
+    "checkpoint": "2b7d5a8b30494514fc47fd2271a16260528cdba170ba09cc112fdecd8f85ec04",
+    "confidence_checks.json": "6de6fccea3b4149fc1922660b788699af64de9213ab559f67cf81743a83a7f62",
+    "confidence_direction.json": "44f5c8aa86492230e1459c4e0c918ef7bf9cff5c333ea31fb3248500dd56e96d",
+    "protenix_adaptive.py": "e1d4a7c810dcb47e405b7c60bd9c874bcb3fe8f29a34499904d87b263b46df58",
+    "protenix_gate.py": "b34774a9c3eac154dc5dbe8eb3f1142281a9bbdeb5f85b3dce80224b9e495efd",
+    "protenix_gate_a.py": "7a012b1b687978b0e5f40dbab03cc4aa27f8f5bd021472341405063a3b84c782",
+    "protenix_score.py": "470b9dbc1893fa413750ddbb1418f83cb94525af82144998a9e79d92c540bdf1",
+    "sae.py": "9e90b75c22f0a4a264792ff8f958ae08e30e0afc170ef19ebf4b000930dc2925",
+    "stage1_panel.json": "3837cfe28280151fabe8dec9c9b55237d26125e15cbb1ffad4a2fa33a85421a9",
+    "validation.json": "6cce8b1a5a449c31b0fe7bddcf391f2ffc606b109d3bf20f73b086b964ea17df"
+  },
+  "notes": null,
+  "output": "results/stage1/confidence_picks.json",
+  "params": {
+    "threshold": 1e-05
+  },
+  "stage": "stage1_confidence_picks"
+}

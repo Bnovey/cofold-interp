@@ -1,0 +1,409 @@
+{
+  "previous": [
+    {
+      "code": "1AFO",
+      "pfam": [
+        "PF01102"
+      ],
+      "uniprot": [
+        "P02724"
+      ],
+      "cluster30": "8448_30"
+    },
+    {
+      "code": "1ARR",
+      "pfam": [
+        "PF03869"
+      ],
+      "uniprot": [
+        "P03050"
+      ],
+      "cluster30": "16661_30"
+    },
+    {
+      "code": "1G6U",
+      "pfam": [],
+      "uniprot": [],
+      "cluster30": "27688_30"
+    },
+    {
+      "code": "1MHO",
+      "pfam": [
+        "PF00036",
+        "PF01023"
+      ],
+      "uniprot": [
+        "P02638"
+      ],
+      "cluster30": "1543_30"
+    },
+    {
+      "code": "1ROP",
+      "pfam": [
+        "PF01815"
+      ],
+      "uniprot": [
+        "P03051"
+      ],
+      "cluster30": "10214_30"
+    },
+    {
+      "code": "1UTG",
+      "pfam": [
+        "PF01099"
+      ],
+      "uniprot": [
+        "P02779"
+      ],
+      "cluster30": "16589_30"
+    },
+    {
+      "code": "2ZTA",
+      "pfam": [
+        "PF07716"
+      ],
+      "uniprot": [
+        "P03069"
+      ],
+      "cluster30": "2392_30"
+    }
+  ],
+  "entries": [
+    {
+      "code": "4J8C",
+      "pfam": [
+        "PF18253"
+      ],
+      "uniprot": [
+        "P50503"
+      ],
+      "cluster30": "7592_30",
+      "name": "Hsc70-interacting protein",
+      "length": 46,
+      "sha256": "90bcf6c021dd6e6c240f896472bb7677b4a9f281d2e08b890af569ea85a96ede",
+      "split": "fit"
+    },
+    {
+      "code": "4DJG",
+      "pfam": [
+        "PF16712"
+      ],
+      "uniprot": [
+        "O48791"
+      ],
+      "cluster30": "8971_30",
+      "name": "Plectin-related protein",
+      "length": 52,
+      "sha256": "87b812e33720e17709a4b3073ef53b18f6104c5c0f085bcb4b45c2aa502a1255",
+      "split": "validation"
+    },
+    {
+      "code": "4GOD",
+      "pfam": [
+        "PF16546"
+      ],
+      "uniprot": [
+        "O43765"
+      ],
+      "cluster30": "46314_30",
+      "name": "Small glutamine-rich tetratricopeptide repeat-containing protein alpha",
+      "length": 52,
+      "sha256": "68582f6d94d3d8e9ab2f391a78b5651e9376936f73ed13ac3af8156f83d0b799",
+      "split": "fit"
+    },
+    {
+      "code": "3FF5",
+      "pfam": [
+        "PF04695"
+      ],
+      "uniprot": [
+        "Q642G4"
+      ],
+      "cluster30": "22923_30",
+      "name": "Peroxisomal biogenesis factor 14",
+      "length": 54,
+      "sha256": "41b221ddc90e342f206d571f582ab3dcc0aa3f836d66accd344234e6c0c4bc57",
+      "split": "fit"
+    },
+    {
+      "code": "1ZUY",
+      "pfam": [
+        "PF00018"
+      ],
+      "uniprot": [
+        "Q04439"
+      ],
+      "cluster30": "12260_30",
+      "name": "Myosin-5 isoform",
+      "length": 58,
+      "sha256": "c1514afd7821dcdb63e6a983439b1250b3c9e98c0f845052365bdd4619074621",
+      "split": "test"
+    },
+    {
+      "code": "4YNH",
+      "pfam": [
+        "PF21518"
+      ],
+      "uniprot": [
+        "Q20010"
+      ],
+      "cluster30": "52840_30",
+      "name": "Spindle assembly abnormal protein 5",
+      "length": 60,
+      "sha256": "e178a0011a075af5f2a6090cd132be20ef0097ab85b23eb4cf27b0a88bac95a7",
+      "split": "fit"
+    },
+    {
+      "code": "6J4K",
+      "pfam": [
+        "PF00249"
+      ],
+      "uniprot": [
+        "Q94CL7"
+      ],
+      "cluster30": "28457_30",
+      "name": "Protein PHOSPHATE STARVATION RESPONSE 1",
+      "length": 60,
+      "sha256": "3e386291e3eb36ad554317f231de53eb4f588f6a61c244b00ae356db9c0e07bc",
+      "split": "fit"
+    },
+    {
+      "code": "6PCE",
+      "pfam": [
+        "PF02297"
+      ],
+      "uniprot": [
+        "Q5JTJ3"
+      ],
+      "cluster30": "21774_30",
+      "name": "Cytochrome c oxidase assembly factor 6 homolog",
+      "length": 70,
+      "sha256": "baece91c7a8324af37f348fcfb8734d4876668ee73ee0e3d21820f9a48e37615",
+      "split": "fit"
+    },
+    {
+      "code": "5D3A",
+      "pfam": [
+        "PF23203"
+      ],
+      "uniprot": [
+        "Q7Z4S6"
+      ],
+      "cluster30": "6068_30",
+      "name": "Kinesin-like protein KIF21A",
+      "length": 82,
+      "sha256": "6097bdfdebc915befe9847ae2f402db0a944691a7f79663fac39864bdba373de",
+      "split": "fit"
+    },
+    {
+      "code": "1MU4",
+      "pfam": [
+        "PF00381"
+      ],
+      "uniprot": [
+        "O06976"
+      ],
+      "cluster30": "2900_30",
+      "name": "HPr-like protein crh",
+      "length": 87,
+      "sha256": "dea7504e02a3bd269323a7c0e3885bfc1843b95ac390e59ee7d4e3172d610a5e",
+      "split": "fit"
+    },
+    {
+      "code": "6GDJ",
+      "pfam": [
+        "PF31872"
+      ],
+      "uniprot": [
+        "Q9USP7"
+      ],
+      "cluster30": "89162_30",
+      "name": "Mto2",
+      "length": 88,
+      "sha256": "e14c511d719b39497e201ed5eaeefc37a6a572a621cc4b26556474e2c772a0eb",
+      "split": "test"
+    },
+    {
+      "code": "1UDV",
+      "pfam": [
+        "PF01918"
+      ],
+      "uniprot": [
+        "Q97ZF4"
+      ],
+      "cluster30": "28671_30",
+      "name": "DNA binding protein SSO10b",
+      "length": 89,
+      "sha256": "c6a7cd629d71f45ba28dab217e748d4df7bc72d5765e3cba6b1990462d7022d1",
+      "split": "validation"
+    },
+    {
+      "code": "1B8Z",
+      "pfam": [
+        "PF00216"
+      ],
+      "uniprot": [
+        "P36206"
+      ],
+      "cluster30": "644_30",
+      "name": "PROTEIN (HISTONELIKE PROTEIN HU)",
+      "length": 90,
+      "sha256": "1a6005699ba02bc8a1a44e20bdb7c6e422bd639985baf484b38a7deedd1c9ea3",
+      "split": "test"
+    },
+    {
+      "code": "2D8D",
+      "pfam": [
+        "PF01817"
+      ],
+      "uniprot": [
+        "Q5SLA5"
+      ],
+      "cluster30": "22168_30",
+      "name": "phospho-2-dehydro-3-deoxyheptonate aldolase/chorismate mutase",
+      "length": 90,
+      "sha256": "5fe48161a706c91f574b536b25b1bdd03ab1e81ed961d814886d50e57cf313d1",
+      "split": "fit"
+    },
+    {
+      "code": "4RZK",
+      "pfam": [
+        "PF00011"
+      ],
+      "uniprot": [
+        "Q97W19"
+      ],
+      "cluster30": "15261_30",
+      "name": "Small heat shock protein hsp20 family",
+      "length": 90,
+      "sha256": "e3100a5085fe111f12ffdf3031c05bbd16e2c08351ed7882c46e1015b49fe8b4",
+      "split": "validation"
+    },
+    {
+      "code": "4PUH",
+      "pfam": [
+        "PF01722"
+      ],
+      "uniprot": [
+        "Q9FIC3"
+      ],
+      "cluster30": "26176_30",
+      "name": "At5g09830",
+      "length": 93,
+      "sha256": "591d576c1ab6a541d5c6fbbe2f45c95d34f685edcd11a198c4ddf7e1867fbb2f",
+      "split": "fit"
+    },
+    {
+      "code": "1WZ3",
+      "pfam": [
+        "PF04110"
+      ],
+      "uniprot": [
+        "Q9LVK3"
+      ],
+      "cluster30": "8691_30",
+      "name": "autophagy 12b",
+      "length": 96,
+      "sha256": "4a3794267b7f4b26e29bf14ef2df6dfed47ef78499cd7924d10fe7cf6b69c2c7",
+      "split": "fit"
+    },
+    {
+      "code": "2HKN",
+      "pfam": [
+        "PF01302"
+      ],
+      "uniprot": [
+        "Q14203"
+      ],
+      "cluster30": "4549_30",
+      "name": "Dynactin-1",
+      "length": 97,
+      "sha256": "4f30c0f5e701cf2d989ad8af85a21c0b4abb904af2b5134fa94e416e08a8adbc",
+      "split": "fit"
+    },
+    {
+      "code": "1QC7",
+      "pfam": [
+        "PF01706"
+      ],
+      "uniprot": [
+        "Q9WY63"
+      ],
+      "cluster30": "3872_30",
+      "name": "PROTEIN (FLIG)",
+      "length": 101,
+      "sha256": "6ae0f4a1e8988daf4a7fea5bd332757f2118854be42696918cfc4484c43d3533",
+      "split": "fit"
+    },
+    {
+      "code": "3U1C",
+      "pfam": [
+        "PF00261"
+      ],
+      "uniprot": [
+        "P04268"
+      ],
+      "cluster30": "8109_30",
+      "name": "Tropomyosin alpha-1 chain",
+      "length": 101,
+      "sha256": "dc691ed95e600b1a304d0d0b74999ea04caaeebe80251cd37dbd1723f613a70e",
+      "split": "test"
+    },
+    {
+      "code": "5MPY",
+      "pfam": [
+        "PF21864"
+      ],
+      "uniprot": [
+        "Q9LPZ1"
+      ],
+      "cluster30": "20630_30",
+      "name": "Multiple organellar RNA editing factor 9, chloroplastic",
+      "length": 101,
+      "sha256": "e13013be9d27c7fa77536aa98375ae087cffe62b3a3058cbbdd84ccb555b5c22",
+      "split": "fit"
+    },
+    {
+      "code": "4MT8",
+      "pfam": [
+        "PF00512"
+      ],
+      "uniprot": [
+        "Q38846"
+      ],
+      "cluster30": "4003_30",
+      "name": "Ethylene response sensor 1",
+      "length": 102,
+      "sha256": "19547d388a9f932aff9497453cdb8fa6746032e1f074bfe1416dd397e10cd9f6",
+      "split": "fit"
+    },
+    {
+      "code": "5Z28",
+      "pfam": [
+        "PF25813"
+      ],
+      "uniprot": [
+        "Q5CCK4"
+      ],
+      "cluster30": "7948_30",
+      "name": "B3 domain-containing transcription repressor VAL2",
+      "length": 103,
+      "sha256": "bb0bad8fe3a4e6bc0f3205f15c15e1f0952b1cb9387a532ea939e38beaa2f4d1",
+      "split": "validation"
+    },
+    {
+      "code": "2DCT",
+      "pfam": [
+        "PF07883"
+      ],
+      "uniprot": [
+        "Q5SM39"
+      ],
+      "cluster30": "71861_30",
+      "name": "hypothetical protein TTHA0104",
+      "length": 105,
+      "sha256": "5ae1b32633d1a324c044820f58e9200f570a53a292d190a7bd9b5d552492b1fe",
+      "split": "fit"
+    }
+  ]
+}

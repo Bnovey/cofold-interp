@@ -1,9 +1,10 @@
 # Stage 0 · Protenix confidence head and IG validation
 
-**Current decision, 2026-12-30 UTC.** [Gate A passed](#four-case-validation-results).
+**Current decision, 2026-12-31 UTC.** [Gate A passed](#four-case-validation-results).
 All eight new checks and 12 unchanged controls passed. The [Step 5 CPU check](#step-5-local-subspace-check)
-and [primary dimer experiment](STAGE0_DIMERS.md) passed. The dimer study
-paused on entry to the secondary gPDE check.
+and [primary dimer experiment](STAGE0_DIMERS.md) passed. All three secondary
+gPDE checks passed. The [Stage 1 reconstruction pilot](STAGE1_SAE.md)
+identified low feature use as the next obstacle.
 The [introductory guide](../docs/PROTENIX.md) explains the model, the
 scores and the distinction between completeness and stable attributions.
 

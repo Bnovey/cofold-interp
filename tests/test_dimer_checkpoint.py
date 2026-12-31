@@ -9,7 +9,7 @@ from igv.protenix_gate import ATOL, LIMIT, MIN_SPAN, RTOL
 from igv.subspace_ig import projection_status
 
 
-def test_primary_dimer_checkpoint():
+def test_dimer_checkpoint():
     path = Path(__file__).resolve().parents[1] / "results/step5/dimers.json"
     report = json.loads(path.read_text())
     results = report["results"]
@@ -17,6 +17,15 @@ def test_primary_dimer_checkpoint():
     assert residual_decision(results, tuple(lengths)) == report["residual_branch"]
     assert report["residual_branch"]["status"] == "PASS"
     for code, length in lengths.items():
-        row = results[code]["iptm"]
-        verify_pass(row["native"], "iptm", LIMIT, MIN_SPAN, ATOL, RTOL, frame_tokens=length)
-        assert projection_status(row["native"]) == row["split_status"] == "PASS"
+        for score in ("iptm", "gpde"):
+            row = results[code][score]
+            verify_pass(
+                row["native"],
+                score,
+                LIMIT,
+                MIN_SPAN,
+                ATOL,
+                RTOL,
+                frame_tokens=length if score == "iptm" else None,
+            )
+            assert projection_status(row["native"]) == row["split_status"] == "PASS"

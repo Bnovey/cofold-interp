@@ -1,0 +1,29 @@
+{
+  "argv": [
+    "scripts/30_prepare_panel.py"
+  ],
+  "arm": {
+    "model": "protenix_base_default_v1.0.0",
+    "msa_mode": "single"
+  },
+  "created_utc": "2026-12-31T05:13:24+00:00",
+  "env": {
+    "boltz": null,
+    "cuda_available": false,
+    "hostname": "Mac",
+    "platform": "macOS-15.5-arm64-arm-64bit",
+    "python": "3.12.6",
+    "torch": "2.7.1"
+  },
+  "git_commit": "f3a1393c7024daae21a9eb7a1f66aab8148159e9",
+  "git_dirty": true,
+  "inputs": {
+    "ccd": "920c15c81033f127e5f3401e0edd5236980703e96e2d07dc16c561e455309624",
+    "manifest": "3837cfe28280151fabe8dec9c9b55237d26125e15cbb1ffad4a2fa33a85421a9",
+    "script": "d38a2877e22b476661c7c16e165bca977dc8e21656ac32940ba954437bd3be4f"
+  },
+  "notes": null,
+  "output": "results/stage1/panel.json",
+  "params": {},
+  "stage": "stage1_panel_preflight"
+}

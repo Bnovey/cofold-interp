@@ -1,0 +1,55 @@
+{
+  "argv": [
+    "scripts/26_sae_auxk.py",
+    "evaluate"
+  ],
+  "arm": {
+    "fit": [
+      "1G6U",
+      "1UTG",
+      "1ARR"
+    ],
+    "model": "protenix_base_default_v1.0.0",
+    "msa_mode": "single",
+    "seed": 0,
+    "validation": "1MHO"
+  },
+  "created_utc": "2026-12-31T04:20:42+00:00",
+  "env": {
+    "boltz": null,
+    "cuda_available": false,
+    "hostname": "Mac",
+    "platform": "macOS-15.5-arm64-arm-64bit",
+    "python": "3.12.6",
+    "torch": "2.7.1"
+  },
+  "git_commit": "f3a1393c7024daae21a9eb7a1f66aab8148159e9",
+  "git_dirty": true,
+  "inputs": {
+    "19_capture_dimers.py": "ab44590d1dfc5d660dc29eeb644051aaca3e07b874687acafd1d16deda1f4327",
+    "1ARR": "bb3c273aa6a4b41e9a666fded8ab753bd584fb694218073175a62fa595132351",
+    "1G6U": "393c714f773ef4d054019885059ef3ab7c8c8aa2a28003695f693e1ef0b9312f",
+    "1MHO": "3d9d7e1013142d1b749dd0e573a84cd72e81d7240565d056d8419df9f73045c2",
+    "1UTG": "183db356387ed89dfa5ed74b2afc7023d6cef78f72f4d527b95564d579d3bd3a",
+    "23_sae_pilot.py": "10428b4a6bfc3f9196118ce0a101f1a1e9d65b55b5e62bf5192e23eb65fea668",
+    "26_sae_auxk.py": "1b7f1bdd2ad34393fa96363e67c70c34348705ac79fefb250ac423df61ef1278",
+    "sae.py": "9e90b75c22f0a4a264792ff8f958ae08e30e0afc170ef19ebf4b000930dc2925"
+  },
+  "notes": null,
+  "output": "results/stage1/auxk.json",
+  "params": {
+    "aux_weight": 0.03125,
+    "batch_size": 256,
+    "draw_seed": 73,
+    "epochs": 8,
+    "inactive_batches": 8,
+    "lr": 0.001,
+    "rows_per_dimer": 2048,
+    "streams": {
+      "s_i": 384,
+      "s_j": 384,
+      "z": 128
+    }
+  },
+  "stage": "stage1_auxk_auxk"
+}
